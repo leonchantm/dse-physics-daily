@@ -1,0 +1,100 @@
+{
+  "date": "2026-11-29",
+  "news": [
+    {
+      "title": "昆士蘭大學：用 1.8 噸升降機配重同重力儀，以每分鐘 1 bit 穿過約 0.7 m 磚牆傳送「Gravity」一字",
+      "summary": "昆士蘭大學（UQ）物理學家用引力嚟傳訊息：喺 Parnell 大樓入面，佢哋把一部 1950 年代升降機嘅 $1.8$ 噸配重，喺兩個樓層之間嚟回移動，分別代表二進制嘅 0 同 1。隔住一道磚牆、放喺隔壁洗手間地板上嘅重力儀，偵測到引力場嘅微小變化，成功譯出英文詞「Gravity」。論文刊於《Science Advances》，實驗把訊息傳送咗大約 $0.7\\ \\mathrm{m}$，速率只有每分鐘 $1$ bit；「Gravity」編成 $49$ bit，用咗接近一個鐘。Charles Woffinden 指出，同無線電波或者 Wi-Fi 唔同，引力訊號唔可以靠普通物料擋住，因為質量冇負值，亦冇類似法拉第籠嘅「引力屏蔽」。團隊用現成嘅彈簧式重力儀已經證明，資訊可以編碼喺牛頓引力場再喺另一端讀返出嚟——佢哋強調呢度用嘅唔係引力波，而係附近質量郁動造成嘅準靜態引力場變化。Matthew Davis 話，而家呢套系統遠遠未夠實用；不過模型顯示，若用量子傳感器，喺相當進取嘅假設之下，傳送距離或可達約 $500\\ \\mathrm{m}$，速率約每分鐘 $15$ bit。呢個諗法原本嚟自一個「唔使接觸嘅地磅」項目：量度貨車對重力儀嘅微弱引力，就可以估到車嘅質量。配重質量由尺寸估算為 $1800 \\pm 200\\ \\mathrm{kg}$。",
+      "topic": "力和運動（萬有引力）",
+      "source_name": "The University of Queensland",
+      "source_url": "https://news.uq.edu.au/2026-11-uq-researchers-send-unblockable-message-using-gravity",
+      "source_date": "19/11",
+      "links": [
+        {
+          "label": "Science Advances paper",
+          "url": "https://www.science.org/doi/10.1126/sciadv.aee0802"
+        },
+        {
+          "label": "The Guardian report",
+          "url": "https://www.theguardian.com/science/2026/nov/20/scientists-communicate-using-gravity-elevator-brick-wall-bathroom-experiment"
+        }
+      ]
+    },
+    {
+      "title": "西弗吉尼亞大學：實驗室磁重聯實驗顯示，低混雜漂移波約 2 μs 內把磁能交給電子",
+      "summary": "西弗吉尼亞大學 Sonu Yadav 團隊喺《Physical Review Letters》報告，首次直接觀察到磁重聯期間電子點樣獲得能量。磁重聯係等離子體入面磁力線斷開再重新接駁、釋放大量磁能嘅過程，會驅動太陽閃焰，實驗室亦可以重現。團隊用接近 $5\\ \\mathrm{m}$ 長嘅 PHASMA 真空室，造出兩條磁化氦等離子體柱，再把它哋推埋一齊觸發重聯。因為每次合併幾乎一模一樣，佢哋可以重複實驗：有啲輪次用電探針量度波，有啲輪次用激光散射量電子速率，再同「低混雜漂移波」嘅理論預測比較。呢類波會喺密度急降嘅重聯邊界形成。觀測顯示，隨住波增強，會多出一簇速率同呢啲波沿磁場傳播速率相符嘅電子；大約兩微秒之內，呢啲峰值會攤平成電子速率分佈入面嘅平台，而且喺邊界兩個唔同位置都見到同樣特徵。結果顯示呢啲波扮演中介，把磁能交給電子，為波驅動嘅電子加熱理論提供可以對標嘅實驗基準，亦有助解釋太空船喺重聯現場附近嘅量度。",
+      "topic": "電和磁（磁場）、力和運動（動能）",
+      "source_name": "West Virginia University / Physical Review Letters",
+      "source_url": "https://phys.org/news/2026-11-lab-electrons-gain-energy-magnetic.html",
+      "source_date": "28/11",
+      "links": [
+        {
+          "label": "Physical Review Letters paper",
+          "url": "https://doi.org/10.1103/w5l7-jc9r"
+        }
+      ]
+    },
+    {
+      "title": "萊斯大學／首爾大學：28 km 光纖 DAS 捕捉加州 2 級地震分兩段破裂，相隔只有 42 ms",
+      "summary": "萊斯大學 Jonathan Ajo-Franklin、而家喺華盛頓大學嘅 Sangwoo Han，同首爾大學金榮熙（YoungHee Kim）團隊，用「分布式聲學傳感」（DAS），喺加州 Brawley 地震帶沿住斷層鋪設嘅 $28\\ \\mathrm{km}$ 光纖電纜上量度地震，論文刊於《Science》。三個鐘內錄到 $16$ 次細地震，最大只有黎克特制 $2$ 級。出乎意料，呢場 $2$ 級地震喺斷層兩個唔同位置分兩階段破裂，相隔只有 $42$ 毫秒；呢個時間差要靠 DAS 沿光纖好密嘅測點先捉到。金榮熙指出，數據顯示第一次破裂觸發咗第二次，兩個位置雖然分開但好近；呢 $16$ 次地震亦可能互相牽連。以往以為細地震係由一點向外、好似水波咁平滑擴展嘅圓形破裂，但今次見到嘅係「碎片式」破裂，同該區一啲大地震相似，只係以前儀器嘅時間解像度唔夠睇清楚細地震。全球每年大約有 $16$ 場 $7$ 級或以上大地震，細地震就有數以萬計；如果細地震都有類似嘅複雜破裂，就可以成為研究大地震嘅豐富數據來源。",
+      "topic": "波動（機械波、地震波）",
+      "source_name": "Rice University / Science",
+      "source_url": "https://news.rice.edu/news/2026/new-technology-unearths-surprising-complexity-small-earthquakes",
+      "source_date": "26/11",
+      "links": [
+        {
+          "label": "Science paper",
+          "url": "https://www.science.org/doi/10.1126/science.aei0507"
+        },
+        {
+          "label": "Phys.org report",
+          "url": "https://phys.org/news/2026-11-fiber-optic-unearths-complexity-small.html"
+        }
+      ]
+    },
+    {
+      "title": "事件視界望遠鏡：3C 279 最內側噴流喺亞秒差距尺度向地球彎曲，下游顯得更亮、視移動更慢",
+      "summary": "事件視界望遠鏡（EHT）合作團隊分析 2021 年觀測，以前所未有嘅細節睇清楚耀變體 3C 279 最內側噴流喺亞秒差距尺度嘅動態同幾何，論文刊於《Astronomy & Astrophysics》。3C 279 距離大約 $538$ 百萬光年，中央超大質量黑洞約 $800$ 百萬倍太陽質量（銀河系中心人馬座 A* 大約 $4.3$ 百萬倍）。今次係至今公布過最大嘅 EHT 陣列，新增亞利桑那州 Kitt Peak 嘅 $12\\ \\mathrm{m}$ 望遠鏡同法國阿爾卑斯山嘅 NOEMA 干涉儀，提供關鍵嘅中等基線。結果顯示噴流喺呢啲尺度向地球方向彎曲：等離子體以接近光速流動，輻射會集中喺運動方向，彎向地球之後下游會顯得更亮，同時喺天上嘅視移動會變慢——好似一架車幾乎正面駛來，即使行得快，左右移位都好少。影像亦顯示內側噴流方向會隨時間改變，而且靠近噴流底部嘅一啲特徵，視速率已經同更下游嘅相若，暗示噴流可能喺靠近底部嘅短距離內已經加速到接近光速。帶領研究嘅國家射電天文台（NRAO）科學家 Hendrik Müller 話，呢篇論文只係開始，之後幾年會有更多唔同年份同頻率嘅結果。",
+      "topic": "波動（電磁波、光速）、天文學",
+      "source_name": "Event Horizon Telescope Collaboration / Phys.org",
+      "source_url": "https://phys.org/news/2026-11-event-horizon-telescope-views-dynamics.html",
+      "source_date": "27/11",
+      "links": [
+        {
+          "label": "Universe Today report",
+          "url": "https://www.universetoday.com/articles/the-event-horizon-telescope-views-the-dynamics-and-geometry-of-a-black-hole-jet-in-extreme-detailele"
+        },
+        {
+          "label": "Astronomy & Astrophysics paper",
+          "url": "https://www.aanda.org/articles/aa/full_html/2026/09/aa60360-26/aa60360-26.html"
+        }
+      ]
+    },
+    {
+      "title": "NASA 費米／馬克斯·普朗克所：新演算法快約一百萬倍，發現每秒自轉 261 次嘅脈衝星 PSR J1622−7204",
+      "summary": "一個國際團隊利用 NASA 費米伽馬射線太空望遠鏡嘅公開數據，以及魏茨曼科學研究院 Dotan Gazith、Barak Zackay 從密碼學借嚟嘅「格」（lattice）演算法，令搜尋脈衝星快咗大約一百萬倍。馬克斯·普朗克重力物理研究所（AEI）Daniel Pook-Kolb 等人用 15 年費米數據，只相當於標準處理器 $10$ 個鐘嘅計算時間，就發現咗孤立脈衝星 PSR J1622−7204，佢每秒自轉 $261$ 次。舊方法用盡大約 $600$ 處理器年都搵唔到佢。費米衛星每 $3$ 個鐘掃完整個天空一次，但每顆脈衝星只有極少量光子，而且要同時猜準自轉速率、減速快慢同天球位置，組合數目大到以往要靠 Einstein@Home 志願者電腦，通常要用相當於數百年嘅計算先找到一顆（該計劃已發現超過 $80$ 顆）。新方法每次試跑大約 $5$ 分鐘就可以喺普通手提電腦上完成；確認候選之後再代入完整數據，訊號強到唔可能係巧合。下一步係搵雙星系統入面嘅脈衝星，傳統方法幾乎冇辦法處理伴星重力造成嘅訊號畸變。Colin Clark 估計，數據入面可能仲有數十甚至數百顆尚未找到嘅脈衝星。論文於 11 月 19 日刊於《Physical Review Letters》。",
+      "topic": "力和運動（圓周運動）、波動（電磁波）、放射現象和核能",
+      "source_name": "NASA Science / Max Planck Institute for Gravitational Physics",
+      "source_url": "https://science.nasa.gov/open-science/fermi-data-pulsar-discovery/",
+      "source_date": "19/11",
+      "links": [
+        {
+          "label": "AEI news release",
+          "url": "https://www.aei.mpg.de/1483164/finding-gamma-ray-pulsars-a-million-times-faster"
+        },
+        {
+          "label": "Physical Review Letters paper",
+          "url": "https://doi.org/10.1103/vlt2-xzgk"
+        }
+      ]
+    }
+  ],
+  "question": {
+    "based_on": 1,
+    "topic": "mechanics",
+    "story": "昆士蘭大學：用 1.8 噸升降機配重同重力儀，以每分鐘 1 bit 穿過約 0.7 m 磚牆傳送「Gravity」一字",
+    "question_en": "Researchers at the University of Queensland used a $1.80 \\times 10^{3}\\ \\mathrm{kg}$ elevator counterweight and a spring-based gravimeter to send a binary message through a brick wall. The message travelled a distance of $0.700\\ \\mathrm{m}$. They transmitted the English word \"Gravity\", encoded as $49$ bits, at a rate of $1.00$ bit per minute.\n\nGiven:\n- $G = 6.67 \\times 10^{-11}\\ \\mathrm{N\\ m^{2}\\ kg^{-2}}$\n- $g = 9.81\\ \\mathrm{m\\ s^{-2}}$\n\n(a) Calculate the weight of the counterweight. (2 marks)\n\n(b) In a simplified model, treat the counterweight as a point mass $0.700\\ \\mathrm{m}$ from the gravimeter. Calculate the gravitational field strength due to the counterweight at the gravimeter. (2 marks)\n\n(c) Calculate the ratio of the field strength in (b) to the Earth's gravitational field strength $g$. Suggest why a very sensitive gravimeter is needed to detect the signal. (2 marks)\n\n(d) Calculate the time taken to send the $49$-bit message, in seconds. (1 mark)\n\n(e) Modelling suggests that, with quantum sensors, a data rate of $15.0$ bits per minute may be possible. Calculate the time needed to send the same $49$-bit message at this rate, in seconds. (1 mark)\n\n(f) A simple model of the gravimeter is a mass attached to a vertical spring. When the counterweight moves closer, the local gravitational field at the gravimeter increases slightly. State and explain the effect on the equilibrium extension of the spring. (2 marks)\n\n(g) Explain why a gravitational signal can pass through a brick wall, whereas a radio or Wi-Fi signal may be blocked. (2 marks)",
+    "question_zh": "昆士蘭大學嘅研究人員用質量為 $1.80 \\times 10^{3}\\ \\mathrm{kg}$ 嘅升降機配重，以及一個彈簧式重力儀，穿過磚牆傳送一個二進制訊息。訊息傳送咗 $0.700\\ \\mathrm{m}$。佢哋把英文詞 \"Gravity\" 編成 $49$ bit，以每分鐘 $1.00$ bit 嘅速率傳送。\n\n已知：\n- $G = 6.67 \\times 10^{-11}\\ \\mathrm{N\\ m^{2}\\ kg^{-2}}$\n- $g = 9.81\\ \\mathrm{m\\ s^{-2}}$\n\n(a) 計算配重嘅重量。（2 分）\n\n(b) 喺一個簡化模型之中，把配重視為距離重力儀 $0.700\\ \\mathrm{m}$ 嘅質點。計算配重喺重力儀位置產生嘅重力場強度。（2 分）\n\n(c) 計算 (b) 所得場強度與地球重力場強度 $g$ 之比。提出一個理由，解釋點解需要非常靈敏嘅重力儀先可以偵測到呢個訊號。（2 分）\n\n(d) 計算傳送呢個 $49$ bit 訊息所需時間，以秒為單位。（1 分）\n\n(e) 模型估計，若用量子傳感器，傳送速率可達每分鐘 $15.0$ bit。計算以呢個速率傳送同一個 $49$ bit 訊息所需時間，以秒為單位。（1 分）\n\n(f) 重力儀嘅一個簡單模型，係一個連喺豎直彈簧上嘅質量。當配重移近時，重力儀位置嘅局部重力場會稍微增強。陳述並解釋呢件事對彈簧平衡伸長嘅影響。（2 分）\n\n(g) 解釋點解引力訊號可以穿過磚牆，而無線電或者 Wi-Fi 訊號則可能被擋住。（2 分）",
+    "answer_en": "(a)\n- $W = mg = 1.80 \\times 10^{3} \\times 9.81$ (1M)\n- $W = 1.77 \\times 10^{4}\\ \\mathrm{N}$ (1A)\n\n(b)\n- $g' = \\frac{GM}{r^{2}} = \\frac{6.67 \\times 10^{-11} \\times 1.80 \\times 10^{3}}{(0.700)^{2}}$ (1M)\n- $g' = 2.45 \\times 10^{-7}\\ \\mathrm{N\\ kg^{-1}}$ (or $\\mathrm{m\\ s^{-2}}$) (1A)\n\n(c)\n- $\\dfrac{g'}{g} = \\dfrac{2.45 \\times 10^{-7}}{9.81} = 2.50 \\times 10^{-8}$ (1A)\n- The field due to the counterweight is only a tiny fraction of $g$ / the signal is extremely small, so a very sensitive detector is required. (1)\n\n(d)\n- $t = 49.0 \\times 60 = 2940\\ \\mathrm{s}$ (or $2.94 \\times 10^{3}\\ \\mathrm{s}$) (1A)\n\n(e)\n- $t = (49.0 / 15.0) \\times 60 = 196\\ \\mathrm{s}$ (1A)\n\n(f)\n- The downward gravitational force on the mass increases / the local gravitational field strength increases. (1)\n- The equilibrium extension of the spring therefore increases (since $k\\Delta x = mg_{\\mathrm{local}}$). (1)\n\n(g)\n- Gravitational fields cannot be screened or shielded by ordinary materials / there is no negative mass. (1)\n- Radio or Wi-Fi signals are electromagnetic waves and can be absorbed, reflected or attenuated by a wall or by conducting materials. (1)",
+    "answer_zh": "(a)\n- $W = mg = 1.80 \\times 10^{3} \\times 9.81$（1M）\n- $W = 1.77 \\times 10^{4}\\ \\mathrm{N}$（1A）\n\n(b)\n- $g' = \\frac{GM}{r^{2}} = \\frac{6.67 \\times 10^{-11} \\times 1.80 \\times 10^{3}}{(0.700)^{2}}$（1M）\n- $g' = 2.45 \\times 10^{-7}\\ \\mathrm{N\\ kg^{-1}}$（或 $\\mathrm{m\\ s^{-2}}$）（1A）\n\n(c)\n- $\\dfrac{g'}{g} = \\dfrac{2.45 \\times 10^{-7}}{9.81} = 2.50 \\times 10^{-8}$（1A）\n- 配重產生嘅場只佔 $g$ 極小一部分／訊號極弱，所以需要非常靈敏嘅探測器。（1）\n\n(d)\n- $t = 49.0 \\times 60 = 2940\\ \\mathrm{s}$（或 $2.94 \\times 10^{3}\\ \\mathrm{s}$）（1A）\n\n(e)\n- $t = (49.0 / 15.0) \\times 60 = 196\\ \\mathrm{s}$（1A）\n\n(f)\n- 作用喺質量上嘅向下引力增加／局部重力場強度增加。（1）\n- 因此彈簧嘅平衡伸長會增加（因為 $k\\Delta x = mg_{\\mathrm{local}}$）。（1）\n\n(g)\n- 引力場唔可以被普通物料屏蔽／質量冇負值。（1）\n- 無線電或者 Wi-Fi 訊號係電磁波，可以被牆壁或者導電物料吸收、反射或衰減。（1）"
+  }
+}
