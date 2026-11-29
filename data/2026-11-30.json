@@ -1,0 +1,92 @@
+{
+  "date": "2026-11-30",
+  "news": [
+    {
+      "title": "德克薩斯大學奧斯汀分校／韋伯望遠鏡：遠星系 AzTEC-1 或藏住一對超大質量黑洞，寬氫α線相對星系藍移約 1245 km/s",
+      "summary": "德克薩斯大學奧斯汀分校 Jed McKinney 團隊用詹姆斯·韋伯太空望遠鏡（JWST）光譜研究遠星系 AzTEC-1，論文於 10 月 30 日刊於《The Astrophysical Journal Letters》。AzTEC-1 嘅宇宙學紅移為 $z = 4.34$，相當於大爆炸之後大約 $14$ 億年嘅樣貌；佢係 COSMOS 天區入面一顆好光嘅毫米波星系，形成恆星嘅速率約為每年 $1170$ 個太陽質量。譜線比例顯示中央有正在吸積氣體嘅活躍黑洞；把窄線同寬線成分分開之後，團隊發現寬嘅氫α成分相對星系系統速度藍移咗 $1245\\ \\mathrm{km\\ s^{-1}}$，而且線寬（FWHM）大約 $2500\\ \\mathrm{km\\ s^{-1}}$，顯示氣體喺黑洞周圍急速旋轉。根據寬線亮度，發射區細過大約 $675$ 秒差距（約 $2200$ 光年），產生呢條線嘅黑洞質量約為 $1.60 \\times 10^{8}$ 個太陽質量。團隊提出三種解釋：噴出氣體嘅風、一對緊密雙黑洞入面正在吸積嘅成員正朝地球方向公轉（可能相距少過數光年）、或者合併之後被「踢走」嘅黑洞。因為未見到延伸嘅外流氣體，而且被踢走嘅黑洞位置亦唔符合預期，團隊較傾向雙黑洞情景。星系大部分恆星係 $1$ 至 $4$ 億年前形成，可能由星系合併觸發；中央厚氣體或會拖慢兩顆黑洞互相靠近，而家可能正處於最後接近合併嘅階段。",
+      "topic": "波動（多普勒效應、紅移）、力和運動（萬有引力、圓周運動）、天文學",
+      "source_name": "University of Texas at Austin / JWST / Phys.org",
+      "source_url": "https://phys.org/news/2026-11-distant-galaxy-host-supermassive-black.html",
+      "source_date": "29/11",
+      "links": [
+        {
+          "label": "The Astrophysical Journal Letters paper",
+          "url": "https://doi.org/10.3847/2041-8213/aea0cd"
+        },
+        {
+          "label": "arXiv preprint",
+          "url": "https://arxiv.org/abs/2609.01711"
+        }
+      ]
+    },
+    {
+      "title": "理化學研究所／巴黎－薩克雷大學：提出用約 1 萬粒超冷氦原子自由落體，檢驗量子「到達時間」爭議",
+      "summary": "日本理化學研究所 Pascal Naidon、Lucas Happ 同法國巴黎－薩克雷大學 Denis Boiron，喺《Physical Review Letters》接受發表嘅論文入面，提出一個用而家技術就做得到嘅實驗，去檢驗量子力學入面爭論數十年嘅「到達時間」問題：粒子由發出到抵達探測器，唔同理論對到達時間嘅機率分佈有唔同預測。方案會用大約 $10\\,000$ 粒冷卻到接近絕對零度、形成玻色－愛因斯坦凝聚態嘅氦-4 原子。兩束相交激光先把原子雲困住，關掉激光之後，原子雲會喺重力之下下落，同時向旁邊擴展。垂直探測器放喺陷阱下方 $45\\ \\mathrm{cm}$ 處，用來記錄沿水平方向到達嘅原子；之後把探測器移到唔同水平距離重複實驗，量嘅唔係單一原子嘅到達時刻，而係到達通量隨位置點樣改變。計算顯示，呢個設計可以把研究入面四個理論預測至少分成三組，有機會排除其中三個，或者把可能性收窄到兩個。同以往要把探測器放得好近源頭、容易干擾系統嘅方案相比，今次原子可以先行一段相當距離先被探測。",
+      "topic": "力和運動（自由落體）、原子世界（量子態）",
+      "source_name": "RIKEN / Université Paris-Saclay / Phys.org",
+      "source_url": "https://phys.org/news/2026-11-ultracold-atoms-decades-debate-quantum.html",
+      "source_date": "29/11",
+      "links": [
+        {
+          "label": "arXiv preprint",
+          "url": "https://arxiv.org/abs/2606.20278"
+        },
+        {
+          "label": "Physical Review Letters (accepted)",
+          "url": "https://doi.org/10.1103/683f-3qxt"
+        }
+      ]
+    },
+    {
+      "title": "卡內基梅隆大學：擠壓岩石會沿縱向裂開，因為承壓板阻止兩端向外擴展，內部出現約為外加壓力 1% 嘅張力",
+      "summary": "卡內基梅隆大學 Maryam Khodadad、Kaushik Dayal 同合作者喺 11 月 6 日出版嘅《Physical Review Letters》提出，點解陶瓷、岩石、混凝土呢啲脆性物料被兩塊板由兩端擠壓時，往往會沿長度方向裂開。佢哋由薄膜被夾住兩端再拉伸時會起皺得到啟發：夾具阻止薄膜橫向收縮。逆向嚟睇，固體被承壓板夾住壓縮時，兩端唔能夠向外擴展，內部就會出現一塊張力區。模擬顯示呢團張力大約只有外加壓力嘅 $1\\%$，但脆性物料好唔耐拉；呢個百分比只取決於樣本嘅長寬比例，以及物料受壓時橫向擴展嘅程度。團隊把模型同岩鹽、花崗岩同先進陶瓷等六種脆性物料嘅已發表實驗數據比較：模型假設完美無缺陷固體，所以會高估強度，因此每種物料只容許一個擬合修正因子；趨勢本身並唔係擬合出來，模型仍然跟到量度結果。研究亦重現到側向再加壓會提高抗裂強度。Khodadad 指出，實驗室測到嘅抗壓強度唔單止係物料本身嘅性質，仲同樣本形狀同夾持方式有關。",
+      "topic": "力和運動（力、壓力、形變）",
+      "source_name": "Carnegie Mellon University / Physical Review Letters",
+      "source_url": "https://phys.org/news/2026-11-why-squeezing-a-rock-can.html",
+      "source_date": "28/11",
+      "links": [
+        {
+          "label": "Physical Review Letters paper",
+          "url": "https://doi.org/10.1103/j8x1-hy4t"
+        }
+      ]
+    },
+    {
+      "title": "紐約州立大學水牛城分校：預測六方氮化硼 10 種原子缺陷嘅「光學指紋」，有啲可令二倍或三倍頻率嘅光大幅增強",
+      "summary": "紐約州立大學水牛城分校 Vasili Perebeinos、Paras N. Prasad 團隊用電腦模擬，預測咗六方氮化硼（h-BN）入面 10 種已知原子缺陷嘅光學指紋。h-BN 嘅硼同氮原子排成蜂巢結構；缺陷好難直接辨認，但會改變物料點樣同光相互作用，形成可以量度嘅特徵。團隊檢視缺硼、缺氮，以及碳原子佔據呢啲位置嘅缺陷，計算激光照射時產生嘅光強度同偏振。結果顯示，有啲缺陷可以大幅增強頻率為入射激光兩倍甚至三倍嘅光，而且訊號強弱取決於偏振，令呢啲指紋可能更容易喺實驗入面偵測到。原子種類相同都唔等於指紋相同：兩種都含四粒碳原子但排列唔同嘅構型，一種會喺兩個偏振方向產生強訊號，另一種就只喺一個方向好強。h-BN 入面有啲缺陷可以一次過放出一粒光子，呢啲單光子或可用於未來量子通訊同傳感。論文於 10 月 19 日刊於美國化學學會《Nano Letters》；大學新聞稿於 11 月 9 日發布。",
+      "topic": "波動（光、頻率、偏振）、原子世界（光子）",
+      "source_name": "University at Buffalo",
+      "source_url": "https://www.buffalo.edu/news/releases/2026/11/decoding-quantum-materials-optical-fingerprints.html",
+      "source_date": "9/11",
+      "links": [
+        {
+          "label": "ScienceDaily report",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261127203628.htm"
+        }
+      ]
+    },
+    {
+      "title": "美因茨大學團隊：原始黑洞若有無法避免嘅質量分佈，蒸發時產生嘅引力波會比舊模型弱幾個數量級",
+      "summary": "Yann Gouttenoire、Nicholas Leister 同 Pedro Schwaller 喺《Physical Review Letters》報告，早期宇宙若出現極輕嘅原始黑洞，佢哋蒸發時留下嘅引力波訊號，會比一啲舊模型預計嘅弱得多。呢類天體質量低過大約 $10^{9}\\ \\mathrm{g}$（即大約 $1000$ 公噸），按照霍金輻射嘅理論會喺第一批輕原子核形成之前就以輻射形式失去質量並蒸發。若數量夠多，佢哋可以短暫佔去宇宙大部分能量，再把能量交返俾輻射。以往有「捉弄鬼」（poltergeist）機制認為，如果佢哋幾乎同時蒸發，會喺熱輻射入面激發強聲波，從而產生引力波；不過質量一旦有分佈、蒸發時間錯開，訊號就會變弱。今次團隊問：形成過程可唔可以令質量夠接近，去保住強訊號？即使採用物理上允許嘅最窄質量分佈——只保留不可避免嘅較輕端、並盡量截斷較重端——蒸發過渡仍然夠平滑，引力波會被壓低幾個數量級。引力波帶走嘅能量若太多，會同早期宇宙製造輕元素嘅限制衝突；訊號變弱之後，一啲先前被排除嘅質量同豐度組合重新變得可以接受，但亦令未來天文台更難靠蒸發訊號去搜尋呢類天體。",
+      "topic": "放射現象和核能（輻射、質能關係）、天文學",
+      "source_name": "Physical Review Letters / Phys.org",
+      "source_url": "https://phys.org/news/2026-11-tiny-black-holes-early-universe.html",
+      "source_date": "29/11",
+      "links": [
+        {
+          "label": "Physical Review Letters paper",
+          "url": "https://doi.org/10.1103/bgv1-lpq7"
+        }
+      ]
+    }
+  ],
+  "question": {
+    "based_on": 1,
+    "topic": "waves",
+    "story": "德克薩斯大學奧斯汀分校／韋伯望遠鏡：遠星系 AzTEC-1 或藏住一對超大質量黑洞，寬氫α線相對星系藍移約 1245 km/s",
+    "question_en": "Scientists using the James Webb Space Telescope studied the distant galaxy AzTEC-1, which has cosmological redshift $z = 4.34$. A hydrogen-alpha emission line from gas in the galaxy has a rest wavelength of $656.3\\ \\mathrm{nm}$.\n\nA broad component of this line is blueshifted relative to the galaxy at a speed of $1.245 \\times 10^{6}\\ \\mathrm{m\\ s^{-1}}$. In a simplified model, the width of the line corresponds to gas in uniform circular motion about a black hole of mass $1.60 \\times 10^{8}$ solar masses, at speed $2.50 \\times 10^{6}\\ \\mathrm{m\\ s^{-1}}$.\n\nGiven:\n- $c = 3.00 \\times 10^{8}\\ \\mathrm{m\\ s^{-1}}$\n- $G = 6.67 \\times 10^{-11}\\ \\mathrm{N\\ m^{2}\\ kg^{-2}}$\n- $1$ solar mass $= 1.99 \\times 10^{30}\\ \\mathrm{kg}$\n- Cosmological redshift is defined by $z = \\dfrac{\\lambda_{\\mathrm{obs}} - \\lambda_{\\mathrm{rest}}}{\\lambda_{\\mathrm{rest}}}$\n\n(a) Calculate the observed wavelength of the galaxy's hydrogen-alpha line. (2 marks)\n\n(b) State the region of the electromagnetic spectrum in which this observed line lies. Hence explain why an infrared space telescope is suitable for this observation. (2 marks)\n\n(c) Taking the result in (a) as the wavelength of the line in the galaxy, calculate the change in wavelength $\\Delta \\lambda$ of the blueshifted component. Hence calculate the observed wavelength of this component. (3 marks)\n\n(d) Calculate\n(i) the mass of the black hole, in $\\mathrm{kg}$.\n(ii) the orbital radius of the gas. (3 marks)\n\n(e) Calculate the orbital period of the gas. (2 marks)",
+    "question_zh": "科學家利用詹姆斯·韋伯太空望遠鏡研究遙遠星系 AzTEC-1，其宇宙學紅移為 $z = 4.34$。星系入面氣體嘅氫α發射線，靜止波長為 $656.3\\ \\mathrm{nm}$。\n\n呢條線嘅一個寬成分，相對星系以 $1.245 \\times 10^{6}\\ \\mathrm{m\\ s^{-1}}$ 嘅速率藍移。喺一個簡化模型之中，線寬對應氣體繞質量為 $1.60 \\times 10^{8}$ 個太陽質量嘅黑洞做勻速圓周運動，速率為 $2.50 \\times 10^{6}\\ \\mathrm{m\\ s^{-1}}$。\n\n已知：\n- $c = 3.00 \\times 10^{8}\\ \\mathrm{m\\ s^{-1}}$\n- $G = 6.67 \\times 10^{-11}\\ \\mathrm{N\\ m^{2}\\ kg^{-2}}$\n- $1$ 個太陽質量 $= 1.99 \\times 10^{30}\\ \\mathrm{kg}$\n- 宇宙學紅移定義為 $z = \\dfrac{\\lambda_{\\mathrm{obs}} - \\lambda_{\\mathrm{rest}}}{\\lambda_{\\mathrm{rest}}}$\n\n(a) 計算該星系氫α線嘅觀測波長。（2 分）\n\n(b) 寫出呢條觀測到嘅譜線所屬嘅電磁波譜區域。從而解釋點解紅外線太空望遠鏡適合做呢項觀測。（2 分）\n\n(c) 以 (a) 所得結果作為該譜線喺星系入面嘅波長，計算藍移成分嘅波長改變 $\\Delta \\lambda$。從而計算呢個成分嘅觀測波長。（3 分）\n\n(d) 計算\n(i) 黑洞嘅質量，以 $\\mathrm{kg}$ 為單位。\n(ii) 氣體嘅軌道半徑。（3 分）\n\n(e) 計算氣體嘅軌道週期。（2 分）",
+    "answer_en": "(a)\n- $\\lambda_{\\mathrm{obs}} = (1 + z)\\lambda_{\\mathrm{rest}} = 5.34 \\times 656.3$ (1M)\n- $\\lambda_{\\mathrm{obs}} = 3.50 \\times 10^{3}\\ \\mathrm{nm}$ (or $3505\\ \\mathrm{nm}$) (1A)\n\n(b)\n- Infrared (IR) / near-infrared / mid-infrared. (1)\n- The line is redshifted out of the visible region / Earth's atmosphere absorbs infrared radiation, so an infrared telescope in space is needed. (1)\n\n(c)\n- $\\dfrac{\\Delta \\lambda}{\\lambda} = \\dfrac{v}{c} = \\dfrac{1.245 \\times 10^{6}}{3.00 \\times 10^{8}} = 4.15 \\times 10^{-3}$ (1M)\n- $\\Delta \\lambda = 4.15 \\times 10^{-3} \\times 3.50 \\times 10^{3} = 14.5\\ \\mathrm{nm}$ (1A)\n- Blueshift, so $\\lambda' = 3.50 \\times 10^{3} - 14.5 = 3.49 \\times 10^{3}\\ \\mathrm{nm}$ (or $3490\\ \\mathrm{nm}$) (1A)\n\n(d)\n- $M = 1.60 \\times 10^{8} \\times 1.99 \\times 10^{30} = 3.18 \\times 10^{38}\\ \\mathrm{kg}$ (1A)\n- $\\dfrac{GMm}{r^{2}} = \\dfrac{mv^{2}}{r}$ so $r = \\dfrac{GM}{v^{2}} = \\dfrac{6.67 \\times 10^{-11} \\times 3.18 \\times 10^{38}}{(2.50 \\times 10^{6})^{2}}$ (1M)\n- $r = 3.40 \\times 10^{15}\\ \\mathrm{m}$ (accept $3.39 \\times 10^{15}\\ \\mathrm{m}$) (1A)\n\n(e)\n- $T = \\dfrac{2\\pi r}{v} = \\dfrac{2\\pi \\times 3.40 \\times 10^{15}}{2.50 \\times 10^{6}}$ (1M)\n- $T = 8.55 \\times 10^{9}\\ \\mathrm{s}$ (accept $8.54 \\times 10^{9}\\ \\mathrm{s}$) (1A)",
+    "answer_zh": "(a)\n- $\\lambda_{\\mathrm{obs}} = (1 + z)\\lambda_{\\mathrm{rest}} = 5.34 \\times 656.3$（1M）\n- $\\lambda_{\\mathrm{obs}} = 3.50 \\times 10^{3}\\ \\mathrm{nm}$（或 $3505\\ \\mathrm{nm}$）（1A）\n\n(b)\n- 紅外線／近紅外線／中紅外線。（1）\n- 譜線已經紅移出可見光區／地球大氣會吸收紅外輻射，所以需要喺太空用紅外線望遠鏡觀測。（1）\n\n(c)\n- $\\dfrac{\\Delta \\lambda}{\\lambda} = \\dfrac{v}{c} = \\dfrac{1.245 \\times 10^{6}}{3.00 \\times 10^{8}} = 4.15 \\times 10^{-3}$（1M）\n- $\\Delta \\lambda = 4.15 \\times 10^{-3} \\times 3.50 \\times 10^{3} = 14.5\\ \\mathrm{nm}$（1A）\n- 藍移，所以 $\\lambda' = 3.50 \\times 10^{3} - 14.5 = 3.49 \\times 10^{3}\\ \\mathrm{nm}$（或 $3490\\ \\mathrm{nm}$）（1A）\n\n(d)\n- $M = 1.60 \\times 10^{8} \\times 1.99 \\times 10^{30} = 3.18 \\times 10^{38}\\ \\mathrm{kg}$（1A）\n- $\\dfrac{GMm}{r^{2}} = \\dfrac{mv^{2}}{r}$，因此 $r = \\dfrac{GM}{v^{2}} = \\dfrac{6.67 \\times 10^{-11} \\times 3.18 \\times 10^{38}}{(2.50 \\times 10^{6})^{2}}$（1M）\n- $r = 3.40 \\times 10^{15}\\ \\mathrm{m}$（接受 $3.39 \\times 10^{15}\\ \\mathrm{m}$）（1A）\n\n(e)\n- $T = \\dfrac{2\\pi r}{v} = \\dfrac{2\\pi \\times 3.40 \\times 10^{15}}{2.50 \\times 10^{6}}$（1M）\n- $T = 8.55 \\times 10^{9}\\ \\mathrm{s}$（接受 $8.54 \\times 10^{9}\\ \\mathrm{s}$）（1A）"
+  }
+}
