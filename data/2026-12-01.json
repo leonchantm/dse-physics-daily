@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-01",
+  "news": [
+    {
+      "title": "奧斯陸大學／于利希研究中心／中科院：玻璃喺冰上滑大約 1 mm，摩擦熱令預熔膜變厚十倍、黏度降至百分之一",
+      "summary": "奧斯陸大學 Sigbjørn Løland Bore、Henrik Andersen Sveinsson，同于利希研究中心／中科院蘭州化學物理研究所 Bo Persson 合作，用分子動力學模擬加宏觀「閃溫」（flash temperature）熱傳模型，解釋點解冰會咁滑，論文刊於《Physical Review Letters》。團隊模擬一小塊玻璃喺冰上滑動，追蹤原子同分子；早期淨係用納米尺度模擬時，冰反而會隨速率增加而變更唔滑，同實驗相反。納米模擬太細，睇唔到熱量點樣喺接觸點積聚同散走；加入 Persson 嘅閃溫模型之後，預測嘅摩擦力隨速率下降，同玻璃同冰壺喺冰上滑動嘅實驗數據相符。結果把兩個舊理論砌埋一齊：法拉第提出即使低過冰點，冰面都已經有一層液態樣嘅「預熔」薄膜；Bowden 同 Hughes 則認為摩擦熱會產生潤滑。團隊發現預熔膜喺未郁之前已經存在，滑動會令冰面分子結構變得更無序（非晶化），再加上摩擦熱把接觸點加熱到接近熔點，薄膜大約變厚十倍、有效黏度降至約百分之一，摩擦力先會下降。建立呢種低摩擦狀態所需嘅滑動距離大約係 $1\\ \\mathrm{mm}$；Sveinsson 指出，小心行、避免一開始就滑，可以令冰面暫時冇咁滑。對於玻璃–冰接觸，表面通常只係接近但唔會真正到達熔點：因為溫度靠近 $0\\ ^\\circ\\mathrm{C}$ 時摩擦力下降，摩擦生熱亦會一齊減少。作者亦提醒，橡膠輪胎變形時本身都會發熱，有可能令冰真正融化，呢個結果唔可以自動推廣到所有物料。",
+      "topic": "熱和氣體（溫度、熱能）、力和運動（摩擦）",
+      "source_name": "University of Oslo / Forschungszentrum Jülich / Chinese Academy of Sciences / Phys.org",
+      "source_url": "https://phys.org/news/2026-11-ice-slippery-millimeter-slicker.html",
+      "source_date": "30/11",
+      "links": [
+        {
+          "label": "Physical Review Letters paper",
+          "url": "https://doi.org/10.1103/9wv5-ypdm"
+        }
+      ]
+    },
+    {
+      "title": "熱扎諾夫半導體物理研究所：電子「特斯拉閥」反向電阻可高達正向 40 倍，顯示電子可如黏性流體集體流動",
+      "summary": "俄羅斯熱扎諾夫半導體物理研究所 Daniil Sarypov 團隊，把尼古拉·特斯拉 1920 年專利嘅無活動部件流體閥幾何，做進鎵砷化合物界面上嘅二維電子氣通道（闊度只有幾微米），製成「電子特斯拉閥」，論文刊於《Physical Review Letters》。1963 年 Gurzhi 曾經預測，喺足夠純淨、溫度適中嘅窄通道入面，電子彼此碰撞可以密到一齊郁，好似黏性流體。團隊指出，與其追求同某個理論模型嘅定量吻合，不如直接喺電子系統重現特斯拉閥嘅標誌性行為：整流作用會喺流速達到某個閾值之後突然出現。實驗顯示，電流超過閾值之後，反向電阻最高可以去到正向嘅 $40$ 倍，明顯高過典型嘅流體特斯拉閥；溫度升高時，電子–聲子散射增強，集體運動被打斷，整流效應就會減弱。Sarypov 認為，流體閥入面呢種突然整流往往同轉入湍流有關，電子閥出現類似行為，或顯示實驗見到電子湍流。團隊希望日後可以設計依流體力學原理運作嘅新型電子器件。",
+      "topic": "電和磁（電流、電阻）",
+      "source_name": "Rzhanov Institute of Semiconductor Physics / Physical Review Letters / Phys.org",
+      "source_url": "https://phys.org/news/2026-11-electron-tesla-valve-electrons-fluid.html",
+      "source_date": "30/11",
+      "links": [
+        {
+          "label": "Physical Review Letters paper",
+          "url": "https://doi.org/10.1103/bwxl-wwt6"
+        },
+        {
+          "label": "arXiv preprint",
+          "url": "https://arxiv.org/abs/2603.16443"
+        }
+      ]
+    },
+    {
+      "title": "清華大學：一隻光學微梳做到雙梳測距，10 ms 內絕對精度達 20 pm，破光學絕對測距紀錄",
+      "summary": "清華大學精密儀器系精密測試技術及儀器國家重點實驗室鮑成穎（Chengying Bao）團隊，提出用「光學時序調控微梳」（OTEM），令一隻微腔光頻梳可以完成以往要兩隻梳先做到嘅雙梳測量，論文刊於《eLight》。耗散克爾孤子微梳已經可以做芯片級光譜儀、光鐘同激光雷達，但芯片上好難好似光纖梳咁用自參考同反饋環精確控制脈衝時序。團隊用一束輔助激光鎖定其中一條梳齒，形成勢阱困住並引導孤子，再對注入激光做相位調製，就可以控制孤子時序，唔使電子反饋環或者腔體執行器。OTEM 嘅響應帶寬超過 $100\\ \\mathrm{MHz}$，孤子轉換速率達 $31.3\\ \\mathrm{ps\\ \\mu s^{-1}}$，都比現有可編程光纖激光梳高兩個數量級以上。利用干涉相位分析，測距嘅歸一化精度達 $2\\ \\mathrm{pm}\\cdot\\sqrt{\\mathrm{s}}$，積分 $10\\ \\mathrm{ms}$ 之後絕對精度收斂到 $20\\ \\mathrm{pm}$，刷新光學絕對測距紀錄。團隊仲示範咗穿過晃動火焰測距、對反射損耗超過 $50\\ \\mathrm{dB}$ 嘅鋁板做三維成像，以及用光柵把梳在空間上展開、用單一光電探測器做平行測距，靈敏度高達 $2.8\\ \\mathrm{pm\\ /\\sqrt{Hz}}$。作者預期，隨住激光、電光調製同低損耗氮化矽波導嘅集成進步，將來或可做成只用一隻 OTEM 嘅緊湊雙梳計量芯片。",
+      "topic": "波動（光、干涉、電磁波）",
+      "source_name": "Tsinghua University / eLight / Phys.org",
+      "source_url": "https://phys.org/news/2026-11-microcomb-picometer-precision-distance.html",
+      "source_date": "30/11",
+      "links": [
+        {
+          "label": "eLight paper",
+          "url": "https://doi.org/10.1186/s43593-026-00140-1"
+        }
+      ]
+    },
+    {
+      "title": "DGIST／高麗大學：有機光電探測器暗電流降至原先約 1/240，780 nm 近紅外探測率最高提升 8.5 倍",
+      "summary": "大邱慶北科學技術院（DGIST）能源科學工程學系高瑞鎮（Seo-Jin Ko）教授團隊，聯同高麗大學化學系禹翰榮（Han Young Woo）等人，開發出一種靠材料自發分相來抑制漏電嘅有機光電探測器，論文刊於《Advanced Functional Materials》。有機光電探測器可以把光轉成電訊號，質輕柔軟，有望用於穿戴裝置同生物訊號監測，但即使冇光都會流動嘅「暗電流」會掩蓋微弱訊號。團隊製成帶親水寡聚乙二醇側鏈嘅電子受體 YTEG-4F 同 YTEG-4Cl，與電子給體聚合物 PM6 混合，沉積喺氧化鋅電子傳輸層上，再喺 $120\\ ^\\circ\\mathrm{C}$ 熱退火 $10$ 分鐘，令受體較多集中喺底部、給體較多集中喺頂部，形成準平面異質結，減少唔必要嘅電荷注入同漏電。喺 $-0.5\\ \\mathrm{V}$ 偏壓下，兩款器件嘅暗電流分別降至同樣退火處理嘅傳統 Y6 對照器件嘅約 $1/240$ 同 $1/205$；喺近紅外波長 $780\\ \\mathrm{nm}$，以噪聲為基準嘅比探測率分別提高約 $4.2$ 倍同 $8.5$ 倍。團隊仲成功量到脈搏波形，顯示佢有潛力做高靈敏度穿戴傳感器。",
+      "topic": "電和磁（電流）、原子世界（光子、光電效應）",
+      "source_name": "DGIST / Korea University / Advanced Functional Materials / Phys.org",
+      "source_url": "https://phys.org/news/2026-11-highly-sensitive-optical-sensor-boosts.html",
+      "source_date": "30/11",
+      "links": [
+        {
+          "label": "Advanced Functional Materials paper",
+          "url": "https://doi.org/10.1002/adfm.78303"
+        }
+      ]
+    },
+    {
+      "title": "SLAC：首次直接量度高能 X 射線自由電子激光脈衝時長，測得約 170 阿秒",
+      "summary": "美國能源部 SLAC 國家加速器實驗室 Diling Zhu、Yanwen Sun 等，為硬 X 射線自由電子激光（XFEL）脈衝做出第一套可以直接量度時長嘅「秒錶」，論文刊於《Nature》。XFEL 可以用極短嘅高能 X 射線脈衝追蹤原子同分子入面電子嘅運動，但以往即使做得出阿秒級硬 X 射線脈衝，都好難準確知道脈衝到底有幾短。團隊喺 SLAC 嘅直線加速器相干光源（LCLS），用一塊拋光到邊緣、以掠射角放置嘅超平滑反射鏡，把一束脈衝分開成兩份複本：一部分剛好掠過鏡邊，另一部分被反射。之後兩束沿唔同路徑再合併；其中一條路徑上，兩塊反射鏡會以剛體一齊轉動，改變光程從而以阿秒精度延遲其中一束，同時保持合併光束穩定。合併後嘅脈衝打喺鋯樣品上：如果同一粒鋯原子喺極短時間內吸收兩粒 X 射線光子，就會放出另一個能量嘅特徵 X 射線光子。團隊量度呢啲光子數目隨兩束延遲點樣變，從而定出脈衝時長約為 $170$ 阿秒（$170 \\times 10^{-18}\\ \\mathrm{s}$）。Sun 形容呢套裝置等於為物質入面電子嘅自然阿秒時間尺度提供秒錶；Zhu 希望呢個設計可以推廣到包括日本 SACLA 在內嘅其他 XFEL，用來量度同進一步縮短脈衝。研究亦有東京大學、麥吉爾大學同理化學研究所 SPring-8 中心參與。",
+      "topic": "波動（電磁波、X 射線）、原子世界（光子）",
+      "source_name": "SLAC National Accelerator Laboratory / Nature",
+      "source_url": "https://www6.slac.stanford.edu/news/2026-11-30-slac-team-reports-first-direct-measurement-shortest-ever-high-energy-x-ray-pulses",
+      "source_date": "30/11",
+      "links": [
+        {
+          "label": "Nature paper",
+          "url": "https://doi.org/10.1038/s41586-026-11245-5"
+        },
+        {
+          "label": "Phys.org report",
+          "url": "https://phys.org/news/2026-11-team-shortest-high-energy-ray.html"
+        }
+      ]
+    }
+  ],
+  "question": {
+    "based_on": 1,
+    "topic": "heat",
+    "story": "奧斯陸大學／于利希研究中心／中科院：玻璃喺冰上滑大約 1 mm，摩擦熱令預熔膜變厚十倍、黏度降至百分之一",
+    "question_en": "A research team studied why ice is slippery by combining molecular simulations with a model of frictional heating. They found that a thin liquid-like film already exists on the ice surface below $0^{\\circ}\\mathrm{C}$. After a glass block has slid a distance of about $1.0\\ \\mathrm{mm}$, frictional heating makes this film about ten times thicker and about a hundred times less viscous, so the friction decreases. For glass sliding on ice, the surface typically becomes very close to, but stays below, the melting temperature.\n\nA glass block of mass $0.800\\ \\mathrm{kg}$ rests on a horizontal ice surface. During the first $1.00\\ \\mathrm{mm}$ of sliding, take the average coefficient of kinetic friction to be $0.125$.\n\nGiven:\n- $g = 9.81\\ \\mathrm{m\\ s^{-2}}$\n- specific heat capacity of ice $c = 2.10 \\times 10^{3}\\ \\mathrm{J\\ kg^{-1}\\ ^{\\circ}C^{-1}}$\n- specific latent heat of fusion of ice $L_{\\mathrm{f}} = 3.34 \\times 10^{5}\\ \\mathrm{J\\ kg^{-1}}$\n\n(a) Calculate the average kinetic frictional force on the block during this $1.00\\ \\mathrm{mm}$. (2 marks)\n\n(b) Calculate the work done against friction over this distance. State what happens to this energy. (2 marks)\n\n(c) Assume that all of this energy is absorbed by a thin ice film of mass $1.17 \\times 10^{-7}\\ \\mathrm{kg}$ at the contact, initially at $-5.00^{\\circ}\\mathrm{C}$, and that none of the film melts. Calculate the temperature rise of the film. (2 marks)\n\n(d) Using $L_{\\mathrm{f}}$, calculate the mass of ice at $0^{\\circ}\\mathrm{C}$ that could be melted by the energy in (b). Comment on whether this is consistent with melting, if it occurs, being confined to a very thin surface layer. (2 marks)\n\n(e) Explain why, for glass sliding on ice, the surface temperature usually stays just below $0^{\\circ}\\mathrm{C}$ rather than continuing to rise. (2 marks)\n\n(f) Suggest why a person who walks carefully with short steps is less likely to slip on ice. (2 marks)",
+    "question_zh": "一個研究團隊結合分子模擬同摩擦生熱模型，研究冰點解會咁滑。佢哋發現，即使低過 $0^{\\circ}\\mathrm{C}$，冰面已經有一層液態樣嘅薄膜。玻璃塊滑咗大約 $1.0\\ \\mathrm{mm}$ 之後，摩擦熱令呢層膜大約變厚十倍、黏度降至約百分之一，摩擦力因而下降。對於玻璃喺冰上滑動，表面通常只係好接近、但仍然低過熔點。\n\n一塊質量為 $0.800\\ \\mathrm{kg}$ 嘅玻璃塊放喺水平冰面上。喺最初滑動 $1.00\\ \\mathrm{mm}$ 期間，取平均動能摩擦系數為 $0.125$。\n\n已知：\n- $g = 9.81\\ \\mathrm{m\\ s^{-2}}$\n- 冰嘅比熱容 $c = 2.10 \\times 10^{3}\\ \\mathrm{J\\ kg^{-1}\\ ^{\\circ}C^{-1}}$\n- 冰嘅熔化比潛熱 $L_{\\mathrm{f}} = 3.34 \\times 10^{5}\\ \\mathrm{J\\ kg^{-1}}$\n\n(a) 計算喺呢 $1.00\\ \\mathrm{mm}$ 期間，作用喺玻璃塊上嘅平均動能摩擦力。（2 分）\n\n(b) 計算喺呢段距離克服摩擦所做嘅功。說明呢份能量之後變成乜。（2 分）\n\n(c) 假設呢份能量全部被接觸處一塊質量為 $1.17 \\times 10^{-7}\\ \\mathrm{kg}$ 嘅薄冰膜吸收，冰膜初溫為 $-5.00^{\\circ}\\mathrm{C}$，而且沒有融化。計算冰膜嘅溫升。（2 分）\n\n(d) 利用 $L_{\\mathrm{f}}$，計算 (b) 所得能量可以令幾多質量、處於 $0^{\\circ}\\mathrm{C}$ 嘅冰融化。評論呢個結果是否與「即使有融化，亦只限於極薄嘅表面層」相符。（2 分）\n\n(e) 解釋點解玻璃喺冰上滑動時，表面溫度通常會停留喺略低於 $0^{\\circ}\\mathrm{C}$，而唔會繼續上升。（2 分）\n\n(f) 提出一個理由，解釋點解小心行、步幅較短嘅人比較唔容易喺冰上滑倒。（2 分）",
+    "answer_en": "(a)\n- $f = \\mu_k mg = 0.125 \\times 0.800 \\times 9.81$ (1M)\n- $f = 0.981\\ \\mathrm{N}$ (1A)\n\n(b)\n- $W = fd = 0.981 \\times 1.00 \\times 10^{-3} = 9.81 \\times 10^{-4}\\ \\mathrm{J}$ (1A)\n- This energy is transferred to the internal energy of the contact region / dissipated as heat. (1)\n\n(c)\n- $\\Delta T = \\dfrac{Q}{mc} = \\dfrac{9.81 \\times 10^{-4}}{1.17 \\times 10^{-7} \\times 2.10 \\times 10^{3}}$ (1M)\n- $\\Delta T = 3.99^{\\circ}\\mathrm{C}$ (accept $4.00^{\\circ}\\mathrm{C}$) (1A)\n\n(d)\n- $m = \\dfrac{W}{L_{\\mathrm{f}}} = \\dfrac{9.81 \\times 10^{-4}}{3.34 \\times 10^{5}} = 2.94 \\times 10^{-9}\\ \\mathrm{kg}$ (1A)\n- This mass is extremely small, consistent with any melting being limited to a very thin surface layer rather than the bulk of the ice. (1)\n\n(e)\n- As the local temperature approaches $0^{\\circ}\\mathrm{C}$, the film becomes much less viscous and the friction decreases. (1)\n- The reduced friction produces less frictional heating, so the temperature stops rising and typically remains just below the melting point. (1)\n\n(f)\n- The sliding distance of the shoe / foot may remain less than about $1\\ \\mathrm{mm}$. (1)\n- The low-friction film is then not fully established, so the friction stays higher and slipping is less likely. (1)",
+    "answer_zh": "(a)\n- $f = \\mu_k mg = 0.125 \\times 0.800 \\times 9.81$（1M）\n- $f = 0.981\\ \\mathrm{N}$（1A）\n\n(b)\n- $W = fd = 0.981 \\times 1.00 \\times 10^{-3} = 9.81 \\times 10^{-4}\\ \\mathrm{J}$（1A）\n- 呢份能量轉為接觸處嘅內能／以熱能形式耗散。（1）\n\n(c)\n- $\\Delta T = \\dfrac{Q}{mc} = \\dfrac{9.81 \\times 10^{-4}}{1.17 \\times 10^{-7} \\times 2.10 \\times 10^{3}}$（1M）\n- $\\Delta T = 3.99^{\\circ}\\mathrm{C}$（接受 $4.00^{\\circ}\\mathrm{C}$）（1A）\n\n(d)\n- $m = \\dfrac{W}{L_{\\mathrm{f}}} = \\dfrac{9.81 \\times 10^{-4}}{3.34 \\times 10^{5}} = 2.94 \\times 10^{-9}\\ \\mathrm{kg}$（1A）\n- 呢個質量極小，與「即使有融化，亦只限於極薄嘅表面層，而唔係整塊冰」相符。（1）\n\n(e)\n- 當局部溫度接近 $0^{\\circ}\\mathrm{C}$ 時，薄膜黏度大幅下降，摩擦力減小。（1）\n- 較小嘅摩擦力產生較少摩擦熱，所以溫度唔再繼續上升，通常停留喺略低於熔點。（1）\n\n(f)\n- 鞋底／腳嘅滑動距離可能不足大約 $1\\ \\mathrm{mm}$。（1）\n- 低摩擦薄膜因而未完全形成，摩擦力保持較高，較唔容易滑倒。（1）"
+  }
+}
