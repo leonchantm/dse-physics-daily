@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-02",
+  "news": [
+    {
+      "title": "錢德拉 X 射線天文台：第谷超新星衝擊波以約 800 萬 km/h 膨脹，距離修訂為約 9200 光年",
+      "summary": "美國國家航空航天局錢德拉 X 射線天文台（Chandra）聯同地面光學同射電望遠鏡，製成第谷超新星遺蹟嘅新短片，相關光學研究由 Winkler、Putko 同 Blair 等刊於《The Astrophysical Journal》。1572 年丹麥天文學家第谷·布拉赫見到一顆「新星」，當時亮到大約兩星期日間都睇到；而家知道呢次係銀河系入面一顆白矮星，或者兩顆白矮星，嘅爆炸。短片先把 Chandra 嘅 X 射線、VLA 嘅無線電波，同多個光學望遠鏡嘅光疊埋：遺蹟外緣一圈薄而明亮嘅藍色 X 射線就係衝擊波，光學數據則見到綠色絲狀氣流。之後再用 1988、1990、1996、2003、2007、2009 同 2016 年合共七年嘅光學影像，顯示衝擊波以大約 $8 \\times 10^{6}\\ \\mathrm{km\\ h^{-1}}$（約 500 萬英里每小時）向外膨脹。喺呢段接近 30 年嘅時間入面，有啲光學絲明顯減速，同 X 射線觀測相符，可能係衝擊波撞上周圍較密嘅星際氣體，或者白矮星雙星系統早前由伴星風形成嘅氣體殼；如果屬後者，就支持「白矮星從伴星吸積物質至臨界質量先爆炸」呢種解釋。作者量度其中一條絲喺垂直視線方向嘅速度約 $7.6 \\times 10^{6}\\ \\mathrm{km\\ h^{-1}}$（約 470 萬英里每小時），再結合沿視線接近 $8 \\times 10^{6}\\ \\mathrm{km\\ h^{-1}}$ 嘅速度，用幾何方法把距離定為大約 9200 光年，不確定度約 10%；以往估計由約 6500 至 16000 光年不等。更準確嘅距離有助估算當年爆炸有幾猛。",
+      "topic": "力和運動（速率、位移）、波動（電磁波譜：X 射線、可見光、無線電波）、天文學",
+      "source_name": "Chandra X-ray Center / Phys.org",
+      "source_url": "https://phys.org/news/2026-12-video-tracks-tycho-supernova-chandra.html",
+      "source_date": "1/12",
+      "links": [
+        {
+          "label": "Chandra photo release",
+          "url": "https://chandra.harvard.edu/photo/2026/tycho/"
+        },
+        {
+          "label": "The Astrophysical Journal paper",
+          "url": "https://doi.org/10.3847/1538-4357/ae2268"
+        }
+      ]
+    },
+    {
+      "title": "NASA：歐羅巴快船 12 月 3 日掠過地球做重力助推，最接近約 3140 至 3450 km",
+      "summary": "美國國家航空航天局噴氣推進實驗室（JPL）宣布，歐羅巴快船（Europa Clipper）將於 12 月 3 日掠過地球，借助地球引力改變軌跡並加快，再飛向木衛二歐羅巴，探測冰殼底下嘅海洋係咪具備生命所需條件。呢架係 NASA 歷來送入深空最大嘅軌道器，質量約 $6000\\ \\mathrm{kg}$；最接近時距離地球大約 3140 至 3450 km，最接近點喺非洲以西，美國東部時間下午 3:14（世界協調時 20:14，香港時間 12 月 4 日凌晨 4:14）。NASA 指出，2025 年 3 月已經用火星引力減速同改軌道，當時飛過火星表面上方約 884 km；今次則希望借助地球加快同微調軌跡，節省推進劑，目標 2030 年 4 月進入木星軌道，全程旅程約 $2.9 \\times 10^{9}\\ \\mathrm{km}$。九件科學儀器都會喺掠過期間開機，同已知嘅地球數據對校；當中磁力計需要用地球磁場做絕對校準，日後先可以判斷歐羅巴冰殼下面係咪有海洋。NASA 官方稿未公布今次相對太陽嘅具體增速。",
+      "topic": "力和運動（萬有引力、動量）、天文學",
+      "source_name": "NASA Jet Propulsion Laboratory",
+      "source_url": "https://www.jpl.nasa.gov/news/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/",
+      "source_date": "25/11",
+      "links": [
+        {
+          "label": "NASA Science Earth flyby page",
+          "url": "https://science.nasa.gov/mission/europa-clipper/earth-flyby/"
+        },
+        {
+          "label": "NASA December 2026 skywatching tips",
+          "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/"
+        }
+      ]
+    },
+    {
+      "title": "開普敦大學：理論預測未來可喺氦-3、鋰-6 對撞搵噴注淬火，探索最細嘅夸克–膠子等離子體",
+      "summary": "開普敦大學博士生 Coleridge Faraday 同副教授 Will Horowitz 領導嘅研究，獲《Physical Review Letters》接受，探討未來可以喺幾細嘅原子核對撞入面，仍然探測到夸克–膠子等離子體嘅特徵「噴注淬火」，即高動量粒子喺呢種極端物質態入面損失能量。工作建基於歐洲核子研究中心大型強子對撞機近期嘅氧離子對撞：氧原子核只有 16 個核子，已經明顯細過傳統用來研究噴注淬火嘅重核。團隊用理論模型比較「有／冇部分子能量損失」嘅預測，發現鋰-6 可能處於系統大小同實驗靈敏度之間嘅「甜點」，氦-3 則提供較干净嘅環境去尋找部分子能量損失。Faraday 表示，佢哋意外嘅係，即使喺咁細嘅對撞入面，模型仍然預測到可觀而且可以同其他效應分辨開嘅能量損失。Horowitz 指，集體行為以前以為需要數以千計嘅粒子，而家有證據顯示可能只需要少量粒子就出現；呢啲系統嘅溫度大約達一萬億度。研究屬理論預測，真正測量要等未來 LHC 進行氦、鋰等更輕核嘅對撞。",
+      "topic": "放射現象和核能（原子核、高能對撞）",
+      "source_name": "University of Cape Town / Physical Review Letters / Phys.org",
+      "source_url": "https://phys.org/news/2026-12-helium-smallest-collision-probing-quark.html",
+      "source_date": "1/12",
+      "links": [
+        {
+          "label": "Physical Review Letters paper",
+          "url": "https://doi.org/10.1103/ykmp-fy57"
+        },
+        {
+          "label": "arXiv preprint",
+          "url": "https://arxiv.org/abs/2512.17832"
+        }
+      ]
+    },
+    {
+      "title": "芝加哥大學：把 p 型同 n 型量子點並排，中紅外傳感器最多把 70% 入射光轉成電訊號",
+      "summary": "芝加哥大學化學家 Philippe Guyot-Sionnest 實驗室嘅博士後 Ji Yang 等，喺《Nature Photonics》（11 月 27 日刊出）提出用量子點整較平價嘅中紅外傳感器：唔再把材料上下疊成「三文治」，而係把 p 型同 n 型量子點並排。傳統中紅外晶體要喺真空室慢慢生長再鍵合到硅芯片，高階紅外相機可以貴到數萬美元；量子點可以做成「墨水」直接塗喺硅芯片上。紅外光好難搵到又導電又對較長波長透明嘅頂電極，傳統疊層嘅頂電極會擋住超過一半紅外光。新做法先喺金同鉑電極（間隙細過蛛絲）上塗量子點同保護聚合物，再用鹵化汞蒸氣加熱，令金上嘅點變成 n 型、鉑上嘅變成 p 型，電子可以喺好近嘅電極之間交換。器件最多可以把 70% 入射紅外光轉成電訊號，喺約 $-73^{\\circ}\\mathrm{C}$ 運作（傳統頂級傳感器往往要冷到接近 $-200^{\\circ}\\mathrm{C}$），而且超過一年仍然有效。團隊希望繼續提高效率，將來甚至做到唔使冷凍，令紅外探測平價到可以用喺檢測甲烷泄漏、早期山火、夜間駕駛同醫學成像。",
+      "topic": "電和磁（光電效應、電流）、波動（電磁波譜：紅外線）、原子世界（光子）",
+      "source_name": "University of Chicago / Nature Photonics / Phys.org",
+      "source_url": "https://phys.org/news/2026-12-laterally-scientists-inexpensive-infrared-sensor.html",
+      "source_date": "1/12",
+      "links": [
+        {
+          "label": "Nature Photonics paper",
+          "url": "https://doi.org/10.1038/s41566-026-02065-0"
+        }
+      ]
+    },
+    {
+      "title": "Gemini North：1181 年超新星遺蹟 Pa 30 嘅輻射絲原來係一串串巨型氣體結，中央仍有「殭屍星」",
+      "summary": "哈佛－史密森天體物理中心 Tim Cunningham、奧地利科技學院 Ilaria Caiazzo 等，用 Gemini North 望遠鏡得到銀河系唯一已知 Ia 型變種（Type Iax）超新星遺蹟 Pa 30 至今最仔細嘅影像，論文刊於《The Astrophysical Journal》。Pa 30 距離地球約 7500 光年，同一個 1181 年日本、中國同阿拉伯文獻記錄嘅「客星」爆炸有關；同一般會把恆星徹底摧毀嘅超新星唔同，Type Iax 可以留下一顆未完全毀滅嘅「殭屍星」。新影像顯示，原先以為平滑嘅輻射絲，其實係一串串好似珍珠嘅氣體結；每一粒結都闊過海王星軌道大約十倍以上，而且大小出奇地均一。團隊用電離硫（S II）同雙電離氧（O III）嘅發射光線追蹤不同元素，硫觀測見到嘅絲狀結構大約係舊圖嘅十倍。另外，呢顆倖存恆星幾乎仍然留喺星雲正中央；如果爆炸唔對稱，殘餘恆星通常會受到「反衝」而離開原位，呢個結果顯示橫向反衝好細。Cunningham 認為，可靠嘅歷史紀錄大約只有一千年，銀河系可能仲有類似遺蹟未被發現。",
+      "topic": "放射現象和核能（超新星）、波動（光譜）、天文學",
+      "source_name": "Center for Astrophysics | Harvard & Smithsonian / ISTA / The Astrophysical Journal / ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
+      "source_date": "30/11",
+      "links": [
+        {
+          "label": "The Astrophysical Journal paper",
+          "url": "https://doi.org/10.3847/1538-4357/ae9cb2"
+        },
+        {
+          "label": "CfA news release",
+          "url": "https://www.cfa.harvard.edu/news/fireworks-sky-gemini-north-reveals-pearl-knots-remnant-supernova-witnessed-year-1181"
+        }
+      ]
+    }
+  ],
+  "question": {
+    "based_on": 1,
+    "topic": "mechanics",
+    "story": "錢德拉 X 射線天文台：第谷超新星衝擊波以約 800 萬 km/h 膨脹，距離修訂為約 9200 光年",
+    "question_en": "Astronomers combined Chandra X-ray images with optical images taken from 1988 to 2016 to study Tycho's supernova remnant, first seen from Earth in 1572. The blast wave is expanding at about $8.00 \\times 10^{6}\\ \\mathrm{km\\ h^{-1}}$. Combining one filament's motion across the sky with its speed along the line of sight gives a distance of $9.20 \\times 10^{3}$ light-years. Some optical filaments slowed during this period, possibly because the shock encountered denser surrounding gas.\n\nGiven:\n- $1\\ \\mathrm{year} = 3.16 \\times 10^{7}\\ \\mathrm{s}$\n- $1\\ \\mathrm{light\\text{-}year} = 9.46 \\times 10^{15}\\ \\mathrm{m}$\n- speed of light $c = 3.00 \\times 10^{8}\\ \\mathrm{m\\ s^{-1}}$\n- Planck constant $h = 6.63 \\times 10^{-34}\\ \\mathrm{J\\ s}$\n- $1\\ \\mathrm{eV} = 1.60 \\times 10^{-19}\\ \\mathrm{J}$\n\n(a) Express the expansion speed of $8.00 \\times 10^{6}\\ \\mathrm{km\\ h^{-1}}$ in $\\mathrm{m\\ s^{-1}}$. (2 marks)\n\n(b) Assuming this speed remains constant, calculate the distance travelled by the blast wave in $28.0$ years. Give your answer in metres. (2 marks)\n\n(c) Light from the explosion reached Earth in 1572, after travelling $9.20 \\times 10^{3}$ light-years. Estimate the year in which the star actually exploded. (2 marks)\n\n(d) From 1572 to 2026 is $454$ years. If the blast wave had expanded at a constant speed of $8.00 \\times 10^{6}\\ \\mathrm{km\\ h^{-1}}$ since it was first seen, calculate the present radius of the remnant in light-years. (3 marks)\n\n(e) Observations show that some optical filaments slowed down between 1988 and 2016. Explain how this would affect the estimate in (d), and suggest a possible physical reason for the slowing. (2 marks)\n\n(f) Chandra detects X-rays from the thin rim of the remnant. A typical X-ray photon from this rim has energy $1.00\\ \\mathrm{keV}$. Calculate the frequency of this photon. (2 marks)",
+    "question_zh": "天文學家把錢德拉 X 射線影像，同 1988 至 2016 年拍攝嘅光學影像結合，研究 1572 年從地球首次見到嘅第谷超新星遺蹟。衝擊波正以大約 $8.00 \\times 10^{6}\\ \\mathrm{km\\ h^{-1}}$ 膨脹。結合其中一條絲喺天空平面上嘅移動，以及沿視線方向嘅速度，得出距離為 $9.20 \\times 10^{3}$ 光年。喺呢段期間，有啲光學絲減速，可能係因為衝擊波遇到周圍較密嘅氣體。\n\n已知：\n- $1\\ \\mathrm{year} = 3.16 \\times 10^{7}\\ \\mathrm{s}$\n- $1\\ \\mathrm{light\\text{-}year} = 9.46 \\times 10^{15}\\ \\mathrm{m}$\n- 光速 $c = 3.00 \\times 10^{8}\\ \\mathrm{m\\ s^{-1}}$\n- 普朗克常數 $h = 6.63 \\times 10^{-34}\\ \\mathrm{J\\ s}$\n- $1\\ \\mathrm{eV} = 1.60 \\times 10^{-19}\\ \\mathrm{J}$\n\n(a) 把膨脹速率 $8.00 \\times 10^{6}\\ \\mathrm{km\\ h^{-1}}$ 以 $\\mathrm{m\\ s^{-1}}$ 表示。（2 分）\n\n(b) 假設呢個速率保持不變，計算衝擊波喺 $28.0$ 年內走過嘅距離。答案以米為單位。（2 分）\n\n(c) 爆炸發出嘅光經過 $9.20 \\times 10^{3}$ 光年，於 1572 年到達地球。估計恆星實際爆炸嘅年份。（2 分）\n\n(d) 由 1572 年至 2026 年相隔 $454$ 年。若衝擊波由首次被見到以嚟，一直以不變嘅 $8.00 \\times 10^{6}\\ \\mathrm{km\\ h^{-1}}$ 膨脹，計算遺蹟而家嘅半徑，以光年為單位。（3 分）\n\n(e) 觀測顯示，1988 至 2016 年間有啲光學絲減速。解釋呢一點會點樣影響 (d) 嘅估計，並提出一個可能嘅物理原因。（2 分）\n\n(f) 錢德拉探測到遺蹟外緣薄環發出嘅 X 射線。取呢度一粒典型 X 射線光子嘅能量為 $1.00\\ \\mathrm{keV}$。計算呢粒光子嘅頻率。（2 分）",
+    "answer_en": "(a)\n- $v = \\dfrac{8.00 \\times 10^{6} \\times 10^{3}}{3600}$ (1M)\n- $v = 2.22 \\times 10^{6}\\ \\mathrm{m\\ s^{-1}}$ (1A)\n\n(b)\n- $t = 28.0 \\times 3.16 \\times 10^{7} = 8.85 \\times 10^{8}\\ \\mathrm{s}$ (1M)\n- $s = vt = 2.22 \\times 10^{6} \\times 8.85 \\times 10^{8} = 1.96 \\times 10^{15}\\ \\mathrm{m}$ (accept $1.97 \\times 10^{15}\\ \\mathrm{m}$) (1A)\n\n(c)\n- The light travel time is $9.20 \\times 10^{3}$ years. (1M)\n- Year of explosion $= 1572 - 9200 \\approx 7600\\ \\mathrm{BC}$ (accept $7628\\ \\mathrm{BC}$ or $7630\\ \\mathrm{BC}$) (1A)\n\n(d)\n- $t = 454 \\times 3.16 \\times 10^{7} = 1.43 \\times 10^{10}\\ \\mathrm{s}$ (1M)\n- $r = vt = 2.22 \\times 10^{6} \\times 1.43 \\times 10^{10} = 3.18 \\times 10^{16}\\ \\mathrm{m}$ (1M)\n- $r = \\dfrac{3.18 \\times 10^{16}}{9.46 \\times 10^{15}} = 3.36$ light-years (accept $3.37$) (1A)\n\n(e)\n- If the shock has been decelerating, its average speed over $454$ years was higher than the present speed, so the actual radius is larger than the estimate in (d). (1)\n- The blast wave has encountered denser interstellar gas / a preexisting shell of gas. (1)\n\n(f)\n- $E = 1.00 \\times 10^{3} \\times 1.60 \\times 10^{-19} = 1.60 \\times 10^{-16}\\ \\mathrm{J}$ (1M)\n- $f = \\dfrac{E}{h} = \\dfrac{1.60 \\times 10^{-16}}{6.63 \\times 10^{-34}} = 2.41 \\times 10^{17}\\ \\mathrm{Hz}$ (1A)",
+    "answer_zh": "(a)\n- $v = \\dfrac{8.00 \\times 10^{6} \\times 10^{3}}{3600}$（1M）\n- $v = 2.22 \\times 10^{6}\\ \\mathrm{m\\ s^{-1}}$（1A）\n\n(b)\n- $t = 28.0 \\times 3.16 \\times 10^{7} = 8.85 \\times 10^{8}\\ \\mathrm{s}$（1M）\n- $s = vt = 2.22 \\times 10^{6} \\times 8.85 \\times 10^{8} = 1.96 \\times 10^{15}\\ \\mathrm{m}$（接受 $1.97 \\times 10^{15}\\ \\mathrm{m}$）（1A）\n\n(c)\n- 光行時間為 $9.20 \\times 10^{3}$ 年。（1M）\n- 爆炸年份 $= 1572 - 9200 \\approx$ 公元前 $7600$ 年（接受公元前 $7628$ 或 $7630$ 年）（1A）\n\n(d)\n- $t = 454 \\times 3.16 \\times 10^{7} = 1.43 \\times 10^{10}\\ \\mathrm{s}$（1M）\n- $r = vt = 2.22 \\times 10^{6} \\times 1.43 \\times 10^{10} = 3.18 \\times 10^{16}\\ \\mathrm{m}$（1M）\n- $r = \\dfrac{3.18 \\times 10^{16}}{9.46 \\times 10^{15}} = 3.36$ 光年（接受 $3.37$）（1A）\n\n(e)\n- 若衝擊波一直喺減速，454 年間嘅平均速率高過而家嘅速率，所以實際半徑會大過 (d) 嘅估計。（1）\n- 衝擊波遇到較密嘅星際氣體／早前已存在嘅氣體殼。（1）\n\n(f)\n- $E = 1.00 \\times 10^{3} \\times 1.60 \\times 10^{-19} = 1.60 \\times 10^{-16}\\ \\mathrm{J}$（1M）\n- $f = \\dfrac{E}{h} = \\dfrac{1.60 \\times 10^{-16}}{6.63 \\times 10^{-34}} = 2.41 \\times 10^{17}\\ \\mathrm{Hz}$（1A）"
+  }
+}
