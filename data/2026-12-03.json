@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-03",
+  "news": [
+    {
+      "title": "代爾夫特理工大學：首次量到「膨脹衝擊波」，D6 蒸氣入面波速約 50 m/s，高過聲速 45.7 m/s",
+      "summary": "代爾夫特理工大學 Piero Colonna、Chandrasekhar Medipati 同格勒諾布爾 LEGI 嘅 Bertrand Mercier，喺《Nature》（12 月 2 日刊出）報告，首次清楚量到「膨脹衝擊波」（rarefaction shock wave）：壓力會突然下降，而唔係好似超音速飛機音爆嗰種壓縮衝擊波咁突然上升。呢個現象由 Bethe 同 Zel’dovich 喺八十多年前獨立預測，但一直缺乏可靠實驗證據；普通空氣或者水蒸氣理論上唔會出現。團隊用自行建造嘅 ASTER Ludwieg 管，裝住硅氧烷 D6（十二甲基環己硅氧烷，一種矽油）嘅高溫高壓緻密蒸氣。管子長 $3\\ \\mathrm{m}$，內徑 $3\\ \\mathrm{cm}$，三個高頻壓力傳感器距離一端玻璃片 $1.2\\ \\mathrm{m}$、$1.4\\ \\mathrm{m}$ 同 $1.8\\ \\mathrm{m}$。關鍵實驗（測試 2）初始壓強 $9.30\\ \\mathrm{bar}$、溫度 $372.0^{\\circ}\\mathrm{C}$，接近臨界溫度 $372.7^{\\circ}\\mathrm{C}$；未受擾蒸氣嘅聲速為 $45.7\\ \\mathrm{m\\ s^{-1}}$。擊破玻璃片之後，膨脹衝擊波以大約 $50\\ \\mathrm{m\\ s^{-1}}$ 沿管傳播，高過當時聲速，符合「相對於靜止流體係超音速」嘅理論要求；壓力亦出現可重複嘅不連續下降。相比之下，同一溫度但較低壓強（$2.67\\ \\mathrm{bar}$）嘅測試 1，聲速約 $100\\ \\mathrm{m\\ s^{-1}}$，壓力喺大約 $10\\ \\mathrm{ms}$ 內只逐漸下降約 $0.7\\ \\mathrm{bar}$，屬尋常嘅膨脹波扇。團隊指出，呢啲初始狀態都偏離理想氣體定律（測試 2 嘅壓縮因子 $Z = 0.43$）。實驗第一次成功喺 2024 年 7 月，而家正式發表；日後或有助有機朗肯循環渦輪同高溫熱泵等設計，亦修正咗一啲認為膨脹衝擊波不可能存在嘅教科書說法。",
+      "topic": "熱和氣體（氣體定律、聲速）、波動（衝擊波、聲波）",
+      "source_name": "TU Delft / Nature",
+      "source_url": "https://www.tudelft.nl/en/2026/tu-delft/tu-delft-scientists-demonstrate-elusive-physical-phenomenon-predicted-more-than-80-years-ago",
+      "source_date": "2/12",
+      "links": [
+        {
+          "label": "Nature paper",
+          "url": "https://doi.org/10.1038/s41586-026-11310-z"
+        },
+        {
+          "label": "Nature News & Views",
+          "url": "https://www.nature.com/articles/d41586-026-03616-9"
+        }
+      ]
+    },
+    {
+      "title": "ESA 蓋亞望遠鏡發布第四批數據：約 28 億個天體，新發現 23 個休眠黑洞；最近嘅 Gaia BH21 距離約 650 光年",
+      "summary": "歐洲太空總署蓋亞（Gaia）衛星喺 12 月 2 日發布第四批數據（DR4），係呢項為期 11 年巡天任務（2025 年 3 月結束觀測）至今最主要嘅數據發布，涵蓋約 $2.8 \\times 10^{9}$ 個天體（大部分係恆星），並為約 2 億顆恆星提供可靠距離。休眠黑洞唔會吞食周圍物質發出 X 射線，好難直接看見；蓋亞靠伴隨恆星喺引力下出現嘅微小「擺動」來推算黑暗伴星嘅質量。今次目錄新確認 23 個休眠恆星質量黑洞，全部質量大過 5 個太陽質量，連同早前嘅 Gaia BH1、BH2、BH3，總數達 26 個，另外仲公布 111 個候選體。新紀錄包括：最接近地球嘅已知黑洞 Gaia BH21，距離約 650 光年，質量約 10 個太陽質量，伴星係一顆白矮星，係首次確認嘅黑洞–白矮星配對；以及目前銀河系已知最重嘅恆星來源休眠黑洞 Gaia BH15，質量約 37 個太陽質量，距離約 9000 光年，伴星係一顆貧金屬巨星，軌道週期約 7.2 年。報道亦提到數據入面有數千個可能嘅系外行星，當中超過 500 個幾乎可以確認。最後一批數據預計約 2030 年發布。",
+      "topic": "力和運動（萬有引力、圓周運動）、波動（視差、光）、天文學",
+      "source_name": "European Space Agency / The Guardian",
+      "source_url": "https://www.esa.int/media/about-us/directorates/science/gaia/gaia-s-new-data-release-reveals-23-dormant-black-holes",
+      "source_date": "2/12",
+      "links": [
+        {
+          "label": "ESA Gaia DR4 black holes page",
+          "url": "https://www.cosmos.esa.int/web/gaia/dr4-black-holes"
+        },
+        {
+          "label": "The Guardian report",
+          "url": "https://www.theguardian.com/science/2026/dec/02/goldmine-data-gaia-space-telescope-milky-way"
+        }
+      ]
+    },
+    {
+      "title": "勞倫斯伯克利國家實驗室：REBCO 高溫超導偶極磁鐵喺 4.2 K、6.8 kA 下達到約 6 T，孔徑 65 mm",
+      "summary": "美國勞倫斯伯克利國家實驗室（Berkeley Lab）由 Soren Prestemon、Xiaorong Wang、Paolo Ferracin 等領導嘅團隊，喺《Physical Review Accelerators and Beams》報告 C3 原型偶極磁鐵：首次用稀土鋇銅氧（REBCO）高溫超導材料造出 6 特斯拉級偶極磁鐵，亦係首個孔徑達 $65\\ \\mathrm{mm}$ 而達到呢個磁場嘅高溫超導偶極磁鐵。論文報告喺液氦沸點 $4.2\\ \\mathrm{K}$、電流 $6.8\\ \\mathrm{kA}$ 下測得磁場 $5.99\\ \\mathrm{T}$。粒子對撞機用偶極磁鐵令反向高速質子束彎曲；更高磁場有助造更緊湊或者更高能量嘅加速器，亦可能用於聚變裝置。團隊用 Canted-Cosine-Theta 設計，把約 $133\\ \\mathrm{m}$ 嘅 CORC（Conductor on Round Core）圓芯超導線繞喺六層嵌套芯模嘅斜槽入面，並加裝光纖傳感器監察局部發熱。磁鐵經過多次升溫–冷卻循環後性能冇明顯下降。REBCO 可以喺比傳統低溫超導更高嘅磁場同稍高（仍然好低）嘅溫度載流，長遠或有助減低液氦冷卻成本；呢次係證明可以先造出加速器級別嘅 REBCO 偶極磁鐵。",
+      "topic": "電和磁（磁場、電流）、放射現象和核能（粒子加速器）",
+      "source_name": "Lawrence Berkeley National Laboratory / Physical Review Accelerators and Beams / Phys.org",
+      "source_url": "https://phys.org/news/2026-12-magnet.html",
+      "source_date": "2/12",
+      "links": [
+        {
+          "label": "Berkeley Lab news",
+          "url": "https://newscenter.lbl.gov/2026/12/02/the-making-of-a-record-breaking-magnet/"
+        },
+        {
+          "label": "Physical Review Accelerators and Beams paper",
+          "url": "https://doi.org/10.1103/4nhs-bkwh"
+        }
+      ]
+    },
+    {
+      "title": "Zap Energy：剪切流令 Z 箍縮等離子體穩定超過 15 μs；FuZE-3 峰值壓強達 2.4 GPa，電子溫度超過 1 keV",
+      "summary": "美國公司 Zap Energy 喺 12 月 2 日公布，其 Fusion Z-pinch Experiment（FuZE）裝置達到美國能源部里程碑計劃入面兩項等離子體表現指標。Z 箍縮係靠電流本身產生嘅磁場把等離子體壓成幼柱，通常好快就不穩定；Zap 用「剪切流」令外層流得比中心快，從而壓抑不穩定。喺 FuZE-Q 上，湯姆遜散射顯示外層比中心快超過 $3.20 \\times 10^{5}\\ \\mathrm{km\\ h^{-1}}$（20 萬英里每小時），等離子體維持穩定超過 $15\\ \\mathrm{\\mu s}$，遠長過未加穩定嘅 Z 箍縮。相關論文《Measurement of sheared flow coincident with a stable, long-lived plasma in the FuZE-Q Z-pinch device》已於 10 月 23 日刊於《Physics of Plasmas》。另一台 FuZE-3 加多一個電極，用第二次電流脈衝再壓縮等離子體：多個等離子體超過 $1.5\\ \\mathrm{GPa}$ 門檻，最高峰值壓強達 $2.4\\ \\mathrm{GPa}$，電子溫度超過 $1\\ \\mathrm{keV}$（約 $1.16 \\times 10^{7}\\ \\mathrm{K}$），密度大約係先前 FuZE 紀錄嘅 20 倍。公司指有關測量經能源部專家審閱，並連接到直接聚變反應。呢啲仍然係實驗室規模嘅進展，距離商用發電仲有一段路。",
+      "topic": "放射現象和核能（核聚變）、電和磁（磁場）、熱和氣體（溫度、壓強）",
+      "source_name": "Zap Energy / Physics of Plasmas / Phys.org",
+      "source_url": "https://www.zapenergy.com/updates/2026/12/zap-energy-clears-two-milestones-for-fusion-plasma-performance",
+      "source_date": "2/12",
+      "links": [
+        {
+          "label": "Phys.org report",
+          "url": "https://phys.org/news/2026-12-fusion-milestones-plasma-stability-pressure.html"
+        },
+        {
+          "label": "Physics of Plasmas paper",
+          "url": "https://doi.org/10.1063/5.0352311"
+        }
+      ]
+    },
+    {
+      "title": "普林斯頓大學：超薄四苯同酞菁鋅層令鈣鈦礦電池喺 470 nm 收集電荷能力提升約 45%",
+      "summary": "普林斯頓大學 Yutong Ren、Antoine Kahn 等聯同魏茨曼科學研究所同希伯來大學嘅合作者，喺《Joule》（10 月 21 日上線）報告一種幫鈣鈦礦太陽電池更有效利用藍光高能光子嘅方法，普林斯頓工程學院 12 月 1 日發布介紹。市售硅板通常只把大約四分一嘅太陽輻射能轉成電；光子能量只要高過半導體能隙就會被吸收，但多餘能量多數變成熱。團隊唔再只靠多層不同能隙嘅昂貴多結電池，而係喺金屬鹵化物鈣鈦礦吸收層上加兩層超薄有機材料：四苯（tetracene）可以把一粒高能光子嘅能量轉成兩個能量大約減半嘅激子（singlet fission），酞菁鋅則幫手把呢啲能量傳到電池。測試電池喺目標波長 $470\\ \\mathrm{nm}$ 收集電荷嘅能力提升約 45%。研究係原理驗證，並未證明整塊電池嘅光電轉換效率已經提高。作者寫到，原則上「一粒高能光子可以產生兩個都可以參與發電嘅激子」。鈣鈦礦材料較便宜、較容易調校，但耐用性仍然不及硅，團隊下一步會優化器件結構。",
+      "topic": "原子世界（光子、能隙）、電和磁（光電效應）、波動（電磁波譜：可見光）",
+      "source_name": "Princeton Engineering / Joule / Tech Xplore",
+      "source_url": "https://engineering.princeton.edu/news/2026/12/01/squeezing-more-efficiency-solar-powers-upper-regions",
+      "source_date": "1/12",
+      "links": [
+        {
+          "label": "Tech Xplore report",
+          "url": "https://techxplore.com/news/2026-12-ultrathin-layers-perovskite-solar-cell.html"
+        },
+        {
+          "label": "Joule paper",
+          "url": "https://doi.org/10.1016/j.joule.2026.102705"
+        }
+      ]
+    }
+  ],
+  "question": {
+    "based_on": 1,
+    "topic": "heat",
+    "story": "代爾夫特理工大學：首次量到「膨脹衝擊波」，D6 蒸氣入面波速約 50 m/s，高過聲速 45.7 m/s",
+    "question_en": "Researchers at Delft University of Technology have reported the first clear experimental observation of a rarefaction shock wave, in which pressure falls suddenly rather than rises. They used a $3.00\\ \\mathrm{m}$ stainless-steel tube filled with the dense vapour of siloxane $\\mathrm{D_6}$, a silicone oil. In one experiment the initial pressure and temperature of the vapour were $9.30\\ \\mathrm{bar}$ and $372.0^{\\circ}\\mathrm{C}$. Three pressure sensors were placed $1.20\\ \\mathrm{m}$, $1.40\\ \\mathrm{m}$ and $1.80\\ \\mathrm{m}$ from a glass disc at one end of the tube. When the disc was broken, a rarefaction shock wave travelled along the tube at a nearly constant speed of $50.0\\ \\mathrm{m\\ s^{-1}}$. The speed of sound in the undisturbed vapour was $45.7\\ \\mathrm{m\\ s^{-1}}$. In a separate experiment at the same temperature but a lower pressure of $2.67\\ \\mathrm{bar}$, the speed of sound was $100.0\\ \\mathrm{m\\ s^{-1}}$, and the pressure fell gradually rather than as a shock.\n\nGiven:\n- $0^{\\circ}\\mathrm{C} = 273\\ \\mathrm{K}$\n- $1\\ \\mathrm{bar} = 1.00 \\times 10^{5}\\ \\mathrm{Pa}$\n- For an ideal gas, the speed of sound is $c = \\sqrt{\\dfrac{\\gamma RT}{M}}$, where $\\gamma$ and $M$ may be taken as constant for a given gas.\n\n(a) Convert $372.0^{\\circ}\\mathrm{C}$ to kelvin. (1 mark)\n\n(b) Express the initial pressure of $9.30\\ \\mathrm{bar}$ in pascals. (1 mark)\n\n(c) Calculate the time taken for the rarefaction shock wave to travel from the sensor at $1.20\\ \\mathrm{m}$ to the sensor at $1.80\\ \\mathrm{m}$. (2 marks)\n\n(d) Calculate the ratio of the shock-wave speed to the speed of sound in the undisturbed vapour. Hence state whether the shock wave is subsonic or supersonic relative to the undisturbed vapour. (2 marks)\n\n(e) Using the two measured values of the speed of sound at $372.0^{\\circ}\\mathrm{C}$, explain whether the dense vapour behaves as an ideal gas under these conditions. (3 marks)\n\n(f) A conventional sonic boom is produced by a compression shock wave, in which pressure rises suddenly. Contrast this with the rarefaction shock wave observed in the experiment, and suggest why such a rarefaction shock does not form in ordinary air. (2 marks)",
+    "question_zh": "代爾夫特理工大學嘅研究人員報告，首次清楚觀測到膨脹衝擊波，即壓力突然下降而非上升嘅衝擊波。佢哋用一條長 $3.00\\ \\mathrm{m}$ 嘅不銹鋼管，裝滿硅氧烷 $\\mathrm{D_6}$（一種矽油）嘅緻密蒸氣。其中一次實驗，蒸氣嘅初始壓強同溫度分別為 $9.30\\ \\mathrm{bar}$ 同 $372.0^{\\circ}\\mathrm{C}$。三個壓力傳感器分別放喺距離管一端玻璃片 $1.20\\ \\mathrm{m}$、$1.40\\ \\mathrm{m}$ 同 $1.80\\ \\mathrm{m}$ 嘅位置。玻璃片被擊破之後，膨脹衝擊波以接近不變嘅 $50.0\\ \\mathrm{m\\ s^{-1}}$ 沿管傳播。未受擾蒸氣嘅聲速為 $45.7\\ \\mathrm{m\\ s^{-1}}$。另一次實驗喺相同溫度但較低壓強 $2.67\\ \\mathrm{bar}$ 下進行，聲速為 $100.0\\ \\mathrm{m\\ s^{-1}}$，而且壓力係逐漸下降，並冇形成衝擊波。\n\n已知：\n- $0^{\\circ}\\mathrm{C} = 273\\ \\mathrm{K}$\n- $1\\ \\mathrm{bar} = 1.00 \\times 10^{5}\\ \\mathrm{Pa}$\n- 對於理想氣體，聲速為 $c = \\sqrt{\\dfrac{\\gamma RT}{M}}$，其中同一氣體嘅 $\\gamma$ 同 $M$ 可視為常數。\n\n(a) 把 $372.0^{\\circ}\\mathrm{C}$ 轉換為開爾文。（1 分）\n\n(b) 把初始壓強 $9.30\\ \\mathrm{bar}$ 以帕斯卡表示。（1 分）\n\n(c) 計算膨脹衝擊波由 $1.20\\ \\mathrm{m}$ 處嘅傳感器傳至 $1.80\\ \\mathrm{m}$ 處傳感器所需嘅時間。（2 分）\n\n(d) 計算衝擊波速率同未受擾蒸氣聲速嘅比值。由此指出，相對於未受擾蒸氣，呢個衝擊波係亞音速定超音速。（2 分）\n\n(e) 利用 $372.0^{\\circ}\\mathrm{C}$ 下兩次測得嘅聲速，解釋喺呢啲條件下，緻密蒸氣係咪表現得好似理想氣體。（3 分）\n\n(f) 平常嘅音爆由壓縮衝擊波產生，壓力會突然上升。把呢個現象同實驗觀測到嘅膨脹衝擊波作對比，並指出點解普通空氣入面唔會形成咁嘅膨脹衝擊波。（2 分）",
+    "answer_en": "(a)\n- $T = 372.0 + 273 = 645\\ \\mathrm{K}$ (1A)\n\n(b)\n- $P = 9.30 \\times 1.00 \\times 10^{5} = 9.30 \\times 10^{5}\\ \\mathrm{Pa}$ (1A)\n\n(c)\n- $\\Delta x = 1.80 - 1.20 = 0.60\\ \\mathrm{m}$ (1M)\n- $t = \\dfrac{0.60}{50.0} = 1.20 \\times 10^{-2}\\ \\mathrm{s}$ (1A)\n\n(d)\n- $\\dfrac{50.0}{45.7} = 1.09$ (accept $1.094$) (1A)\n- The shock wave is supersonic, because this ratio is greater than $1$ / the shock speed is greater than the speed of sound. (1A)\n\n(e)\n- For an ideal gas, $c$ depends only on $T$ (with $\\gamma$, $R$ and $M$ constant), so $c$ should be the same in both experiments. (1)\n- The measured values $100.0\\ \\mathrm{m\\ s^{-1}}$ and $45.7\\ \\mathrm{m\\ s^{-1}}$ are clearly different at the same temperature. (1)\n- Therefore the dense vapour does not behave as an ideal gas (it is a dense vapour / close to the critical point). (1)\n\n(f)\n- In a rarefaction shock wave the pressure falls suddenly, whereas in a compression shock wave the pressure rises suddenly. (1)\n- Ordinary air behaves approximately as an ideal gas, so expansion waves spread out and do not merge into a shock. (1)",
+    "answer_zh": "(a)\n- $T = 372.0 + 273 = 645\\ \\mathrm{K}$（1A）\n\n(b)\n- $P = 9.30 \\times 1.00 \\times 10^{5} = 9.30 \\times 10^{5}\\ \\mathrm{Pa}$（1A）\n\n(c)\n- $\\Delta x = 1.80 - 1.20 = 0.60\\ \\mathrm{m}$（1M）\n- $t = \\dfrac{0.60}{50.0} = 1.20 \\times 10^{-2}\\ \\mathrm{s}$（1A）\n\n(d)\n- $\\dfrac{50.0}{45.7} = 1.09$（接受 $1.094$）（1A）\n- 衝擊波係超音速，因為呢個比值大於 $1$／衝擊波速率高過聲速。（1A）\n\n(e)\n- 對於理想氣體，$c$ 只取決於 $T$（$\\gamma$、$R$、$M$ 為常數），所以兩次實驗嘅聲速應該相同。（1）\n- 喺相同溫度下，測得嘅 $100.0\\ \\mathrm{m\\ s^{-1}}$ 同 $45.7\\ \\mathrm{m\\ s^{-1}}$ 明顯不同。（1）\n- 因此緻密蒸氣並唔表現得好似理想氣體（佢係緻密蒸氣／接近臨界點）。（1）\n\n(f)\n- 膨脹衝擊波入面壓力突然下降，而壓縮衝擊波入面壓力突然上升。（1）\n- 普通空氣大致表現得好似理想氣體，所以膨脹波會散開，唔會合併成衝擊波。（1）"
+  }
+}
