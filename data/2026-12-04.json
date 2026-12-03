@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-04",
+  "news": [
+    {
+      "title": "布魯克海文國家實驗室：直接等離子體注入令全裸鋰離子同碳離子峰值電流分別達 148 mA 同 135 mA",
+      "summary": "美國布魯克海文國家實驗室（Brookhaven National Laboratory）由 Masahiro Okamura 提出、Madhawa Horana Gamage（先後喺哥倫比亞大學同布魯克海文做博士後，而家喺賓夕法尼亞大學）做第一作者嘅團隊，喺 12 月 3 日公布，並於《iScience》發表：用「直接等離子體注入」（direct plasma injection）令完全剝去電子嘅鋰離子同碳離子，峰值加速電流分別達到 $148\\ \\mathrm{mA}$ 同 $135\\ \\mathrm{mA}$，進入質子注入器常見嘅約 $100\\ \\mathrm{mA}$ 量級，而且超過同一實驗室早前為呢兩種離子創下嘅紀錄四倍以上。重離子原子核帶大量正電荷，彼此強烈排斥，傳統上要先抽出離子、再經低能傳輸線送入加速器，束流往往未加速已經散開；布魯克海文本身嘅電子束離子源都難以穩定超過約 $10\\ \\mathrm{mA}$，而質子機則可常規做到約 $100\\ \\mathrm{mA}$。新方法用激光打固體靶產生等離子體，正離子同電子一齊前進，整體接近電中性；外圍線圈嘅磁場只係徑向約束等離子體，等佢到達射頻四極杆（RFQ）加速器先把離子同電子分開並加速。圖像說明指出，RFQ 電極把離子加速到每個核子 $320\\ \\mathrm{keV}$。電腦模擬同鋰離子實測電流吻合，顯示而家嘅瓶頸已唔再係離子源，而係呢部加速器本身嘅容量。團隊指，更高電流有助未來重離子對撞研究，亦可能令 FLASH 放射治療、硼中子捕獲治療同碳離子治癌裝置做得更細、更便宜；呢啲仍然係實驗室尺度嘅加速器進展。",
+      "topic": "放射現象和核能（原子核、電離）、電和磁（電流、庫侖力）",
+      "source_name": "Brookhaven National Laboratory / iScience",
+      "source_url": "https://www.bnl.gov/newsroom/news.php?a=123247",
+      "source_date": "3/12",
+      "links": [
+        {
+          "label": "LINAC 2026 conference paper",
+          "url": "https://proceedings.jacow.org/linac2026/pdf/WE1A006.pdf"
+        }
+      ]
+    },
+    {
+      "title": "牛津大學／米納斯吉拉斯聯邦大學：理論預測喺量子疊加下，經篩選嘅結果可以出現等效「排斥引力」",
+      "summary": "牛津大學物理學家聯同巴西米納斯吉拉斯聯邦大學（Universidade Federal de Minas Gerais）嘅合作者，12 月 3 日介紹一篇剛刊於《Physical Review A》嘅理論研究，題為《Repulsive gravitational force as a witness of the quantum nature of gravity》。團隊提出，若一粒有引力質量嘅粒子處於兩個位置嘅量子疊加，另一個物體就會同時感受到一強一弱兩種引力拉扯。兩種可能性都屬吸引力，但喺特定量子條件下，佢哋可以干涉；如果只保留引力質量最後處於某一量子態嘅實驗結果，物體感受到嘅淨動量轉移可以指向相反方向，亦即出現等效嘅排斥。共同作者 Vlatko Vedral 強調，呢個效應尚未有實驗觀測，而且引力極弱，要先同其他力分開；佢預期物理學界或可喺 2030 年之前找到方法。關鍵係：把所有結果一齊計算時，引力仍然係吸引，日常生活唔會變成「反重力」。作者認為，若能觀測到呢種經篩選先出現嘅排斥，就會證明引力場本身可以處於量子疊加，呢一點係純經典引力場解釋唔到嘅；同一些舊方案相比，呢個構思只需把一個質量放喺位置疊加，而唔需要兩個。",
+      "topic": "力和運動（萬有引力）、原子世界（量子疊加）",
+      "source_name": "University of Oxford / Physical Review A",
+      "source_url": "https://www.ox.ac.uk/news/2026-12-02-could-gravity-ever-be-flipped-new-study-suggests-it-could-be-possible-in-the",
+      "source_date": "3/12",
+      "links": [
+        {
+          "label": "Physical Review A paper",
+          "url": "https://doi.org/10.1103/df22-8kb6"
+        },
+        {
+          "label": "arXiv preprint",
+          "url": "https://arxiv.org/abs/2602.12266"
+        }
+      ]
+    },
+    {
+      "title": "中國科學技術大學：喺 107 量子比特超導處理器上，實現表面碼邏輯門同邏輯態傳遞",
+      "summary": "中國科學技術大學潘建偉、朱曉波、陳福升等團隊（第一作者林偉平），12 月 3 日喺《Science》（第 394 卷第 6828 期，頁 1115–1120）報告，喺一部有 107 個量子比特嘅超導量子處理器上，實現咗碼距為 3 嘅表面碼（distance-three surface code）邏輯操作。論文寫到，團隊用晶格手術（lattice surgery）同碼變形（code deformation），完成邏輯態傳遞，以及構成 Clifford 生成集嘅邏輯 Hadamard 門、相位門同受控反閘（CNOT），並且全部喺多輪校正子提取同神經網絡解碼之下完成，無需事後篩選（postselection）。《Science》新聞報道指，邏輯量子比特編喺各有 9 個數據量子比特嘅區塊上；其中邏輯 CNOT 嘅保真度可以低至約 55%，只係剛剛足夠證明閘有運作，而且今次尚未證明隨住邏輯比特放大，閘嘅保真度會上升。評論者認為呢一步對超導路線好重要，但中性原子方案早已展示過類似邏輯操作，超導技術暫時仍要追上。呢項工作把超導表面碼實驗，由保護邏輯記憶推進到可以主動做區塊式邏輯運算，距離實用容錯量子計算仍然有一段路。",
+      "topic": "原子世界（量子態、量子比特）、電和磁（超導電路）",
+      "source_name": "Science / University of Science and Technology of China",
+      "source_url": "https://www.science.org/content/article/quantum-computers-made-superconducting-qubits-reach-milestone",
+      "source_date": "3/12",
+      "links": [
+        {
+          "label": "Science paper",
+          "url": "https://www.science.org/doi/10.1126/science.aek2102"
+        }
+      ]
+    },
+    {
+      "title": "埃姆斯國家實驗室：1.8 K 強磁場下，太赫茲顯微鏡令 ZrTe₅ 隱藏嘅量子邊緣通道「亮起」",
+      "summary": "美國能源部埃姆斯國家實驗室（Ames National Laboratory）由 Jigang Wang 領導、Samuel Haeuser 等參與嘅團隊，12 月 3 日介紹兩項用自行研發低溫太赫茲／紅外納米顯微鏡嘅研究。第一篇刊於《Nature Nanotechnology》：團隊把拓撲材料五碲化鋯（$\\mathrm{ZrTe_5}$）冷卻到 $1.8\\ \\mathrm{K}$（約 $-271^{\\circ}\\mathrm{C}$），再加一個大約係普通冰箱磁石一千倍嘅強磁場。$\\mathrm{ZrTe_5}$ 內部係絕緣，但邊緣可以導電；兩條方向相反嘅邊緣通道對光嘅響應平常大致抵消，所以好難直接看見。磁場打破呢種平衡，令邊緣通道喺顯微鏡下「亮起」，而且亮度隨原子層數增加，顯示疊埋幾層之後，每一層仍然各自貢獻邊緣導電。第二篇刊於《Advanced Science》，研究錳氧化物 $\\mathrm{Pr_{2/3}Ca_{1/3}MnO_3}$ 嘅龐磁電阻：磁場可以把材料由絕緣體變成容易導電嘅金屬；顯微鏡顯示，金屬區先喺分散嘅細位置出現，再逐漸擴展到大範圍。呢類觀測有助日後研發自旋電子器件，但本身仍屬基礎物性研究。",
+      "topic": "電和磁（磁場、電流）、波動（電磁波、太赫茲／紅外線）、原子世界",
+      "source_name": "Ames National Laboratory / Nature Nanotechnology / Phys.org",
+      "source_url": "https://phys.org/news/2026-12-microscopy-extreme-conditions-reveals-hidden.html",
+      "source_date": "3/12",
+      "links": [
+        {
+          "label": "Nature Nanotechnology paper",
+          "url": "https://doi.org/10.1038/s41565-026-02193-2"
+        },
+        {
+          "label": "Advanced Science paper",
+          "url": "https://doi.org/10.1002/advs.76799"
+        }
+      ]
+    },
+    {
+      "title": "洛桑聯邦理工學院：超導量子比特喺微波腔陣列入面表現成「巨型原子」，並可引導單光子左右傳播",
+      "summary": "瑞士洛桑聯邦理工學院（EPFL）Hybrid Quantum Circuits Laboratory 由 Pasquale Scarlino 領導、第一作者 Vincent Jouanny，聯同巴勒莫大學等合作者，12 月 3 日喺《Nature Physics》報告，首次喺結構受控嘅「光子浴」（structured photonic bath）入面造出「巨型原子」。普通原子同光大致喺單一點相互作用；巨型原子則喺幾個分開嘅位置同時耦合，唔同路徑可以干涉，從而加強或者幾乎關掉量子比特同某啲光模式嘅耦合。團隊把一顆超導量子比特接到微波腔陣列嘅多個腔，利用院方早前發展嘅超緊湊耦合腔陣列，令呢顆本來普通嘅量子比特自然表現得好像巨型原子。當耦合強度大過相鄰模式之間嘅間隔，系統進入「超強耦合」：量子比特可以同時同幾個光模式相互作用，並且作為橋樑令唔同模式彼此連繫。實驗喺單光子層面量到，振盪頻率並唔會隨耦合不斷加快，而係受腔陣列模式間隔限制。若把量子比特放得唔喺正中，左右兩側唔再對稱，單光子會較傾向向左或者向右傳播，日後或可用於量子資訊路由。",
+      "topic": "波動（電磁波、微波、光子）、原子世界（量子態）、電和磁（超導電路）",
+      "source_name": "EPFL / Nature Physics / Phys.org",
+      "source_url": "https://phys.org/news/2026-12-giant-atom-reshapes-interact.html",
+      "source_date": "3/12",
+      "links": [
+        {
+          "label": "Nature Physics paper",
+          "url": "https://doi.org/10.1038/s41567-026-03481-3"
+        }
+      ]
+    }
+  ],
+  "question": {
+    "based_on": 1,
+    "topic": "radioactivity",
+    "story": "布魯克海文國家實驗室：直接等離子體注入令全裸鋰離子同碳離子峰值電流分別達 148 mA 同 135 mA",
+    "question_en": "Researchers at Brookhaven National Laboratory have produced intense beams of fully stripped lithium and carbon ions, using a radio-frequency quadrupole accelerator. A fully stripped lithium-7 ion is written ${}^{7}_{3}\\mathrm{Li}^{3+}$. The ions were accelerated to a kinetic energy of $320\\ \\mathrm{keV}$ per nucleon. The peak current of the ${}^{7}_{3}\\mathrm{Li}^{3+}$ beam was $148\\ \\mathrm{mA}$.\n\nGiven:\n- $e = 1.60 \\times 10^{-19}\\ \\mathrm{C}$\n- $1\\ \\mathrm{eV} = 1.60 \\times 10^{-19}\\ \\mathrm{J}$\n- $1\\ \\mathrm{keV} = 10^{3}\\ \\mathrm{eV}$\n- $1\\ \\mathrm{MeV} = 10^{6}\\ \\mathrm{eV}$\n- Coulomb's law: $F = \\dfrac{1}{4\\pi\\varepsilon_0}\\dfrac{q_1 q_2}{r^2}$\n\n(a) State the number of protons and the number of neutrons in a ${}^{7}_{3}\\mathrm{Li}$ nucleus. (2 marks)\n\n(b) Explain what is meant by a fully stripped ion. Hence write the charge of a ${}^{7}_{3}\\mathrm{Li}^{3+}$ ion and of a ${}^{12}_{6}\\mathrm{C}^{6+}$ ion in terms of $e$. (2 marks)\n\n(c) Calculate the total kinetic energy of one ${}^{7}_{3}\\mathrm{Li}^{3+}$ ion, in MeV and in joules. (3 marks)\n\n(d) Calculate the number of ${}^{7}_{3}\\mathrm{Li}^{3+}$ ions passing a given point in the beam per second when the current is $148\\ \\mathrm{mA}$. (3 marks)\n\n(e) Two ${}^{12}_{6}\\mathrm{C}^{6+}$ ions are a distance $r$ apart in vacuum. Two ${}^{7}_{3}\\mathrm{Li}^{3+}$ ions are the same distance $r$ apart. Calculate the ratio of the electrostatic repulsive force between the carbon ions to that between the lithium ions. (2 marks)\n\n(f) In a conventional ion source, fully stripped ions travel along a vacuum transport line before entering the accelerator. The Brookhaven team instead kept the ions mixed with electrons in a plasma until the ions entered the accelerator. Explain why a beam of fully stripped ions tends to spread out in the transport line, and why keeping the ions in a plasma can produce a higher beam current. (3 marks)",
+    "question_zh": "布魯克海文國家實驗室嘅研究人員，用射頻四極杆加速器產生咗高強度嘅全裸鋰離子同碳離子束。全裸鋰-7 離子寫成 ${}^{7}_{3}\\mathrm{Li}^{3+}$。離子被加速到每個核子動能 $320\\ \\mathrm{keV}$。${}^{7}_{3}\\mathrm{Li}^{3+}$ 束流嘅峰值電流為 $148\\ \\mathrm{mA}$。\n\n已知：\n- $e = 1.60 \\times 10^{-19}\\ \\mathrm{C}$\n- $1\\ \\mathrm{eV} = 1.60 \\times 10^{-19}\\ \\mathrm{J}$\n- $1\\ \\mathrm{keV} = 10^{3}\\ \\mathrm{eV}$\n- $1\\ \\mathrm{MeV} = 10^{6}\\ \\mathrm{eV}$\n- 庫侖定律：$F = \\dfrac{1}{4\\pi\\varepsilon_0}\\dfrac{q_1 q_2}{r^2}$\n\n(a) 寫出 ${}^{7}_{3}\\mathrm{Li}$ 原子核嘅質子數目同中子數目。（2 分）\n\n(b) 解釋咩叫做全裸離子。由此寫出 ${}^{7}_{3}\\mathrm{Li}^{3+}$ 離子同 ${}^{12}_{6}\\mathrm{C}^{6+}$ 離子嘅電荷（以 $e$ 表示）。（2 分）\n\n(c) 計算一粒 ${}^{7}_{3}\\mathrm{Li}^{3+}$ 離子嘅總動能，分別以 MeV 同焦耳表示。（3 分）\n\n(d) 當電流為 $148\\ \\mathrm{mA}$ 時，計算每秒通過束流某一點嘅 ${}^{7}_{3}\\mathrm{Li}^{3+}$ 離子數目。（3 分）\n\n(e) 兩粒 ${}^{12}_{6}\\mathrm{C}^{6+}$ 離子喺真空中相距 $r$，兩粒 ${}^{7}_{3}\\mathrm{Li}^{3+}$ 離子同樣相距 $r$。計算碳離子之間嘅靜電斥力，同鋰離子之間嘅靜電斥力嘅比值。（2 分）\n\n(f) 傳統離子源會先抽出全裸離子，再經真空傳輸線送入加速器。布魯克海文團隊則令離子同電子一齊留喺等離子體入面，直到進入加速器先分開。解釋點解全裸離子束喺傳輸線入面傾向散開，以及點解把離子留喺等離子體可以產生更高嘅束流電流。（3 分）",
+    "answer_en": "(a)\n- Number of protons = $3$ (1A)\n- Number of neutrons = $7 - 3 = 4$ (1A)\n\n(b)\n- A fully stripped ion is an atom from which all electrons have been removed. (1)\n- Charge of ${}^{7}_{3}\\mathrm{Li}^{3+}$ is $+3e$; charge of ${}^{12}_{6}\\mathrm{C}^{6+}$ is $+6e$. (1)\n\n(c)\n- A ${}^{7}_{3}\\mathrm{Li}$ nucleus has 7 nucleons, so $E = 7 \\times 320\\ \\mathrm{keV} = 2240\\ \\mathrm{keV}$ (1M)\n- $= 2.24\\ \\mathrm{MeV}$ (1A)\n- $E = 2.24 \\times 10^{6} \\times 1.60 \\times 10^{-19} = 3.58 \\times 10^{-13}\\ \\mathrm{J}$ (accept $3.584 \\times 10^{-13}\\ \\mathrm{J}$) (1A)\n\n(d)\n- Charge of one ion $q = 3e = 3 \\times 1.60 \\times 10^{-19} = 4.80 \\times 10^{-19}\\ \\mathrm{C}$ (1M)\n- $I = 148\\ \\mathrm{mA} = 0.148\\ \\mathrm{A}$ (1M)\n- Number per second $n = \\dfrac{I}{q} = \\dfrac{0.148}{4.80 \\times 10^{-19}} = 3.08 \\times 10^{17}\\ \\mathrm{s^{-1}}$ (1A)\n\n(e)\n- At the same $r$, $F \\propto q_1 q_2$ (1M)\n- $\\dfrac{F_{\\mathrm{C}}}{F_{\\mathrm{Li}}} = \\dfrac{(6e)(6e)}{(3e)(3e)} = 4$ (1A)\n\n(f)\n- The fully stripped ions are all positively charged, so they repel one another by the electrostatic / Coulomb force and the beam spreads out. (1)\n- In a plasma the positive ions are mixed with electrons, so the mixture is (approximately) electrically neutral and the net repulsive force is much reduced. (1)\n- The ions can therefore be delivered to the accelerator at a higher number density / current; only then are they separated from the electrons and accelerated. (1)",
+    "answer_zh": "(a)\n- 質子數目 = $3$（1A）\n- 中子數目 = $7 - 3 = 4$（1A）\n\n(b)\n- 全裸離子係指原子嘅所有電子都已被移走。（1）\n- ${}^{7}_{3}\\mathrm{Li}^{3+}$ 嘅電荷為 $+3e$；${}^{12}_{6}\\mathrm{C}^{6+}$ 嘅電荷為 $+6e$。（1）\n\n(c)\n- ${}^{7}_{3}\\mathrm{Li}$ 原子核有 7 個核子，所以 $E = 7 \\times 320\\ \\mathrm{keV} = 2240\\ \\mathrm{keV}$（1M）\n- $= 2.24\\ \\mathrm{MeV}$（1A）\n- $E = 2.24 \\times 10^{6} \\times 1.60 \\times 10^{-19} = 3.58 \\times 10^{-13}\\ \\mathrm{J}$（接受 $3.584 \\times 10^{-13}\\ \\mathrm{J}$）（1A）\n\n(d)\n- 一粒離子嘅電荷 $q = 3e = 3 \\times 1.60 \\times 10^{-19} = 4.80 \\times 10^{-19}\\ \\mathrm{C}$（1M）\n- $I = 148\\ \\mathrm{mA} = 0.148\\ \\mathrm{A}$（1M）\n- 每秒數目 $n = \\dfrac{I}{q} = \\dfrac{0.148}{4.80 \\times 10^{-19}} = 3.08 \\times 10^{17}\\ \\mathrm{s^{-1}}$（1A）\n\n(e)\n- 喺相同 $r$ 之下，$F \\propto q_1 q_2$（1M）\n- $\\dfrac{F_{\\mathrm{C}}}{F_{\\mathrm{Li}}} = \\dfrac{(6e)(6e)}{(3e)(3e)} = 4$（1A）\n\n(f)\n- 全裸離子全部帶正電，會因靜電／庫侖力互相排斥，令束流散開。（1）\n- 喺等離子體入面，正離子同電子混合，整體（近似）電中性，淨排斥力大減。（1）\n- 因此可以以更高嘅數密度／電流把離子送入加速器；到咗嗰時先同電子分開並加速。（1）"
+  }
+}
