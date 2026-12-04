@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-05",
+  "news": [
+    {
+      "title": "洛斯阿拉莫斯國家實驗室：錳摻雜量子點令「熱電子」室溫遷移率約 150 cm² V⁻¹ s⁻¹，漂移距離約 0.15 mm",
+      "summary": "美國洛斯阿拉莫斯國家實驗室（Los Alamos National Laboratory）Victor Klimov 團隊（第一作者 Whi Dong Kim 等），喺《Nature》報告：喺錳（Mn）摻雜嘅 CdSe/CdS 量子點薄膜入面，超快自旋交換可以反覆把已經部分冷卻嘅電子推返高能量、高遷移率嘅傳輸態。用「飛行時間」（time-of-flight）光電導量度，室溫電子遷移率約 $150\\ \\mathrm{cm^2\\ V^{-1}\\ s^{-1}}$，遠高過普通量子點固體常見嘅約 $10$–$20\\ \\mathrm{cm^2\\ V^{-1}\\ s^{-1}}$，接近部分塊狀半導體；用壽命約 $7\\ \\mathrm{ns}$ 同漂移速度約 $21.5\\ \\mathrm{\\mu m\\ ns^{-1}}$（偏壓 $100\\ \\mathrm{V}$）估算，漂移距離約 $0.15\\ \\mathrm{mm}$。裝置係 $70\\ \\mathrm{\\mu m}$ 電極間隙嘅 Auston 開關：漂移時間隨距離線性增加、隨電場增加而縮短，證明係電場驅動嘅漂移主導傳輸。未摻錳嘅對照樣品則主要由複合主導，見唔到清晰嘅跨間隙飛行訊號。呢種機制有助熱載流子喺光電轉換、光化學同快速輻射探測入面走得更遠；研究仍屬實驗室尺度嘅材料物理進展。",
+      "topic": "電和磁（電流、電場、載流子遷移率）、原子世界（量子點、能帶）",
+      "source_name": "Los Alamos National Laboratory / Nature / Phys.org",
+      "source_url": "https://phys.org/news/2026-12-magnetic-dopants-hot-electrons-distance.html",
+      "source_date": "4/12",
+      "links": [
+        {
+          "label": "Nature paper",
+          "url": "https://www.nature.com/articles/s41586-026-11279-9"
+        }
+      ]
+    },
+    {
+      "title": "普渡大學：室溫下喺六方氮化硼糾纏單一電子自旋同碳-13 核自旋，相干時間延至 38 μs",
+      "summary": "美國普渡大學 Tongcang Li 團隊（共同第一作者包括 Saakshi Dikshit），12 月 4 日介紹刊於《Nature Materials》嘅研究：喺超薄六方氮化硼（hBN）入面，令單一電子自旋同單一碳-13 核自旋喺室溫形成貝爾態，並用量子態層析驗證糾纏。電子自旋好似極靈敏嘅「指南針」，可以光學讀出同探測微弱磁場，但室溫相干時間本來只有約 $148\\ \\mathrm{ns}$；團隊用動態去耦合把電子自旋相干時間延長到約 $38\\ \\mathrm{\\mu s}$（約兩個數量級），係 hBN 室溫下量到最長嘅電子自旋相干時間之一，並把核自旋當成長壽量子記憶，令磁場量度時間同頻率解析度大為改善。hBN 可以薄到只有幾層原子，自旋量子比特可以貼近待測材料，有望做納米甚至原子尺度嘅磁力成像，同埋日後嘅量子網絡元件。呢項工作屬基礎量子傳感研究，尚未係即用商品。",
+      "topic": "原子世界（量子糾纏、自旋）、電和磁（磁場、磁力計）",
+      "source_name": "Purdue University / Nature Materials / Phys.org",
+      "source_url": "https://phys.org/news/2026-12-room-temperature-spooky-action-efficient.html",
+      "source_date": "4/12",
+      "links": [
+        {
+          "label": "EurekAlert release",
+          "url": "https://www.eurekalert.org/news-releases/1154423"
+        }
+      ]
+    },
+    {
+      "title": "蔚藍海岸大學／CNRS：半導體激子喺電控晶格形成「超固態晶體」，格點間距約 250 nm",
+      "summary": "法國 CNRS CRHEA（蔚藍海岸大學）François Dubin 團隊聯同斯特拉斯堡大學 ISIS 等，12 月 3 日喺 CNRS 介紹、並刊於《Nature Physics》：用兩層砷化鎵（GaAs）之間嘅偶極激子（電子同電洞各困喺一層），再以微電極造成間距約 $250\\ \\mathrm{nm}$ 嘅電控陷阱晶格，喺約 $10\\ \\mathrm{mK}$ 把激子注入。當晶格填充分數為 $1/4$、$1/3$、$1/2$ 時，激子自發排成每個格點約一粒粒子嘅介觀量子晶體；同時長程量子躍遷令晶體具有宏觀空間相干同超流特徵，亦即理論上自 1960 年代討論嘅「超固態晶體」。空間干涉量度見到跨晶體嘅相位協調，甚至觀察到細小量子渦旋；數值模擬支持喺介觀尺度唔一定要靠缺陷／空位先有超流，但實驗暫時未能完全排除缺陷。呢個平台屬於強相互作用制度下嘅量子多體物理，同早前弱相互作用嘅超冷原子／光流體超固體形成對照。",
+      "topic": "原子世界（量子態、激子）、波動（相干、干涉）",
+      "source_name": "CNRS Physique / Nature Physics / Phys.org",
+      "source_url": "https://www.inp.cnrs.fr/en/cnrsinfo/quantum-supersolid-crystal",
+      "source_date": "3/12",
+      "links": [
+        {
+          "label": "Phys.org feature",
+          "url": "https://phys.org/news/2026-12-physicists-supersolid-crystals-strongly-interacting.html"
+        },
+        {
+          "label": "Nature Physics paper",
+          "url": "https://doi.org/10.1038/s41567-026-03522-x"
+        }
+      ]
+    },
+    {
+      "title": "FAST／馬普射電所：雙中子星 PSR J0653+0443 軌道週期 79 日、離心率近 1，約 25 億年後合併",
+      "summary": "中國 FAST 五百米口徑球面射電望遠鏡發現嘅雙中子星系統 PSR J0653+0443，距離約 4000 光年，位於麒麟座。系統兩顆中子星質量各約 $1.4\\ M_{\\odot}$，軌道週期 $79.084\\ \\mathrm{d}$，軌道離心率 $e\\approx 0.9924$，同時刷新已知雙中子星最長軌道週期同最高離心率紀錄；近日點同遠日點距離相差約 260 倍，近日點相對運動峰值速度約 $1.14\\times 10^{6}\\ \\mathrm{m\\ s^{-1}}$。馬普射電天文研究所長期客座、奧爾堡大學 Thomas M. Tauris 喺《Nature Astronomy》指出，呢種極端軌道可以由普通雙星經歷兩次超新星（第二次帶大反衝速度）形成，唔需要三星系統等「奇特」初始條件。引力波令軌道每圈縮短約 $11\\ \\mathrm{m}$，估計約 $2.5\\ \\mathrm{Gyr}$ 後兩顆中子星會合併；呢類系統可以充當化石，反推數十億年前超新星爆發嘅細節。",
+      "topic": "力和運動（萬有引力、軌道運動）、放射現象和核能（中子星、超新星）",
+      "source_name": "Max Planck Institute for Radio Astronomy / Nature Astronomy",
+      "source_url": "https://www.mpifr-bonn.mpg.de/announcements/2026/extremely-eccentric-double-neutron-stars",
+      "source_date": "4/12",
+      "links": [
+        {
+          "label": "arXiv paper",
+          "url": "https://arxiv.org/abs/2610.29838"
+        }
+      ]
+    },
+    {
+      "title": "東京大學／京都大學：太赫茲渦旋光束把光嘅軌道角動量印上超導 Higgs 模式",
+      "summary": "東京大學 Ryo Shimano 團隊聯同京都大學等（第一作者 Kotaro Tanaka），12 月 3 日刊於《Physical Review Letters》：用帶螺旋波前嘅太赫茲「渦旋光束」打氮化鈮（NbN）超導體，令描述超導強度集體振盪嘅 Higgs 模式跟住光束嘅扭轉方向旋轉；把光嘅扭轉方向反轉，Higgs 模式嘅旋轉方向亦一齊反轉。理論分析顯示，光嘅軌道角動量可以直接傳畀超導凝聚體嘅宏觀量子波。Higgs 模式本身唔帶淨電荷，平常難同光耦合；強太赫茲脈衝先逼出相互作用。呢項示範屬超快光–物質控制嘅基礎研究，展示可以用結構化光束改寫超導體入面數百萬電子一齊振動嘅空間圖案，暫時唔涉及日常電力應用。",
+      "topic": "波動（電磁波、角動量）、電和磁（超導）、原子世界",
+      "source_name": "Physical Review Letters / Phys.org",
+      "source_url": "https://phys.org/news/2026-12-physicists-angular-momentum-superconductor.html",
+      "source_date": "3/12",
+      "links": [
+        {
+          "label": "Physical Review Letters paper",
+          "url": "https://doi.org/10.1103/lwp9-xjym"
+        }
+      ]
+    }
+  ],
+  "question": {
+    "based_on": 1,
+    "topic": "electricity",
+    "story": "洛斯阿拉莫斯國家實驗室：錳摻雜量子點令「熱電子」室溫遷移率約 150 cm² V⁻¹ s⁻¹，漂移距離約 0.15 mm",
+    "question_en": "Researchers at Los Alamos National Laboratory studied hot-electron transport in a manganese-doped quantum-dot film placed in a photoconductive gap between two gold electrodes. The electrode gap is $L = 70\\ \\mathrm{\\mu m}$. When a bias voltage $V = 100\\ \\mathrm{V}$ is applied, time-of-flight measurements give a drift speed $v_{\\mathrm{d}} = 2.15 \\times 10^{4}\\ \\mathrm{m\\ s^{-1}}$ for the hot electrons. The effective lifetime of this high-mobility population is $\\tau = 7.0\\ \\mathrm{ns}$.\n\nGiven:\n- $1\\ \\mathrm{\\mu m} = 10^{-6}\\ \\mathrm{m}$\n- $1\\ \\mathrm{nm} = 10^{-9}\\ \\mathrm{m}$\n- $1\\ \\mathrm{ns} = 10^{-9}\\ \\mathrm{s}$\n- Drift speed: $v_{\\mathrm{d}} = \\mu E$\n- Uniform electric field between parallel electrodes: $E = \\dfrac{V}{L}$\n\n(a) Calculate the electric field $E$ between the electrodes when $V = 100\\ \\mathrm{V}$. (2 marks)\n\n(b) Calculate the electron mobility $\\mu$ in $\\mathrm{m^{2}\\ V^{-1}\\ s^{-1}}$. (2 marks)\n\n(c) Express your answer to (b) in $\\mathrm{cm^{2}\\ V^{-1}\\ s^{-1}}$. (1 mark)\n\n(d) Calculate the time that would be needed for a hot electron drifting at $v_{\\mathrm{d}}$ to cross the full gap $L$. (2 marks)\n\n(e) Calculate the drift range $R = v_{\\mathrm{d}}\\tau$. Hence comment on whether these hot electrons can typically cross the $70\\ \\mathrm{\\mu m}$ gap before the high-mobility population decays. (3 marks)\n\n(f) At a lower bias of $70\\ \\mathrm{V}$, the measured drift speed is $1.53 \\times 10^{4}\\ \\mathrm{m\\ s^{-1}}$. Calculate the ratio of the two drift speeds and the ratio of the two voltages. What does the near equality of these ratios tell you about the transport? (3 marks)\n\n(g) In an undoped quantum-dot film, hot electrons usually cool to the band edge within a few picoseconds and the photocurrent shows no clear time-of-flight signal across the gap. Explain why cooling reduces the collected current, and how manganese doping can increase the distance over which photoelectrons remain highly mobile. (3 marks)",
+    "question_zh": "洛斯阿拉莫斯國家實驗室嘅研究人員，研究錳摻雜量子點薄膜入面嘅熱電子傳輸。薄膜放喺兩塊金電極之間嘅光電導間隙，電極間距 $L = 70\\ \\mathrm{\\mu m}$。當偏壓 $V = 100\\ \\mathrm{V}$ 時，飛行時間量度得出熱電子漂移速率 $v_{\\mathrm{d}} = 2.15 \\times 10^{4}\\ \\mathrm{m\\ s^{-1}}$。呢個高遷移率族群嘅有效壽命 $\\tau = 7.0\\ \\mathrm{ns}$。\n\n已知：\n- $1\\ \\mathrm{\\mu m} = 10^{-6}\\ \\mathrm{m}$\n- $1\\ \\mathrm{nm} = 10^{-9}\\ \\mathrm{m}$\n- $1\\ \\mathrm{ns} = 10^{-9}\\ \\mathrm{s}$\n- 漂移速率：$v_{\\mathrm{d}} = \\mu E$\n- 平行板電極之間嘅均勻電場：$E = \\dfrac{V}{L}$\n\n(a) 當 $V = 100\\ \\mathrm{V}$ 時，計算電極之間嘅電場 $E$。（2 分）\n\n(b) 計算電子遷移率 $\\mu$，單位用 $\\mathrm{m^{2}\\ V^{-1}\\ s^{-1}}$。（2 分）\n\n(c) 把 (b) 嘅答案換成 $\\mathrm{cm^{2}\\ V^{-1}\\ s^{-1}}$。（1 分）\n\n(d) 計算以 $v_{\\mathrm{d}}$ 漂移嘅熱電子橫越整個間隙 $L$ 所需時間。（2 分）\n\n(e) 計算漂移距離 $R = v_{\\mathrm{d}}\\tau$。從而評論呢啲熱電子喺高遷移率族群衰減之前，通常可唔可以橫越 $70\\ \\mathrm{\\mu m}$ 嘅間隙。（3 分）\n\n(f) 喺較低偏壓 $70\\ \\mathrm{V}$ 時，量得漂移速率為 $1.53 \\times 10^{4}\\ \\mathrm{m\\ s^{-1}}$。計算兩個漂移速率嘅比值同兩個電壓嘅比值。呢兩個比值接近相等說明傳輸有咩特徵？（3 分）\n\n(g) 喺未摻錳嘅量子點薄膜入面，熱電子通常喺幾個皮秒內冷卻到能帶邊緣，光電流量度亦見唔到清晰嘅跨間隙飛行時間訊號。解釋點解冷卻會令收集到嘅電流減少，以及錳摻雜點樣可以令光生電子喺更長距離保持高遷移率。（3 分）",
+    "answer_en": "(a)\n- $L = 70\\ \\mathrm{\\mu m} = 7.0 \\times 10^{-5}\\ \\mathrm{m}$ (1M)\n- $E = \\dfrac{V}{L} = \\dfrac{100}{7.0 \\times 10^{-5}} = 1.43 \\times 10^{6}\\ \\mathrm{V\\ m^{-1}}$ (1A)\n\n(b)\n- $\\mu = \\dfrac{v_{\\mathrm{d}}}{E} = \\dfrac{2.15 \\times 10^{4}}{1.43 \\times 10^{6}}$ (1M)\n- $\\mu = 1.50 \\times 10^{-2}\\ \\mathrm{m^{2}\\ V^{-1}\\ s^{-1}}$ (1A)\n\n(c)\n- $1\\ \\mathrm{m^{2}} = 10^{4}\\ \\mathrm{cm^{2}}$, so $\\mu = 1.50 \\times 10^{-2} \\times 10^{4} = 150\\ \\mathrm{cm^{2}\\ V^{-1}\\ s^{-1}}$ (1A)\n\n(d)\n- $t = \\dfrac{L}{v_{\\mathrm{d}}} = \\dfrac{7.0 \\times 10^{-5}}{2.15 \\times 10^{4}}$ (1M)\n- $t = 3.26 \\times 10^{-9}\\ \\mathrm{s} = 3.26\\ \\mathrm{ns}$ (1A)\n\n(e)\n- $R = v_{\\mathrm{d}}\\tau = (2.15 \\times 10^{4})(7.0 \\times 10^{-9}) = 1.51 \\times 10^{-4}\\ \\mathrm{m} = 0.151\\ \\mathrm{mm}$ (1M/1A)\n- $R \\approx 0.15\\ \\mathrm{mm} = 150\\ \\mathrm{\\mu m} > L = 70\\ \\mathrm{\\mu m}$, so a typical hot electron can cross the gap before the high-mobility population decays. (1A)\n\n(f)\n- Speed ratio: $\\dfrac{1.53 \\times 10^{4}}{2.15 \\times 10^{4}} = 0.712$ (1M)\n- Voltage ratio: $\\dfrac{70}{100} = 0.700$ (1A)\n- The ratios agree closely, so $v_{\\mathrm{d}} \\propto V$ (or $v_{\\mathrm{d}} \\propto E$) and the mobility is approximately constant: the transport is drift-dominated. (1A)\n\n(g)\n- After cooling to the band edge, electrons have much lower mobility / are more easily trapped or recombine, so few reach the collecting electrode and the current falls. (1)\n- Manganese ions act as energy reservoirs: spin-exchange repeatedly re-excites partially cooled electrons back into high-mobility states. (1)\n- This keeps a fraction of the carriers highly mobile for nanoseconds rather than picoseconds, enabling submillimetre drift. (1)",
+    "answer_zh": "(a)\n- $L = 70\\ \\mathrm{\\mu m} = 7.0 \\times 10^{-5}\\ \\mathrm{m}$（1M）\n- $E = \\dfrac{V}{L} = \\dfrac{100}{7.0 \\times 10^{-5}} = 1.43 \\times 10^{6}\\ \\mathrm{V\\ m^{-1}}$（1A）\n\n(b)\n- $\\mu = \\dfrac{v_{\\mathrm{d}}}{E} = \\dfrac{2.15 \\times 10^{4}}{1.43 \\times 10^{6}}$（1M）\n- $\\mu = 1.50 \\times 10^{-2}\\ \\mathrm{m^{2}\\ V^{-1}\\ s^{-1}}$（1A）\n\n(c)\n- $1\\ \\mathrm{m^{2}} = 10^{4}\\ \\mathrm{cm^{2}}$，所以 $\\mu = 1.50 \\times 10^{-2} \\times 10^{4} = 150\\ \\mathrm{cm^{2}\\ V^{-1}\\ s^{-1}}$（1A）\n\n(d)\n- $t = \\dfrac{L}{v_{\\mathrm{d}}} = \\dfrac{7.0 \\times 10^{-5}}{2.15 \\times 10^{4}}$（1M）\n- $t = 3.26 \\times 10^{-9}\\ \\mathrm{s} = 3.26\\ \\mathrm{ns}$（1A）\n\n(e)\n- $R = v_{\\mathrm{d}}\\tau = (2.15 \\times 10^{4})(7.0 \\times 10^{-9}) = 1.51 \\times 10^{-4}\\ \\mathrm{m} = 0.151\\ \\mathrm{mm}$（1M/1A）\n- $R \\approx 0.15\\ \\mathrm{mm} = 150\\ \\mathrm{\\mu m} > L = 70\\ \\mathrm{\\mu m}$，所以典型熱電子可以喺高遷移率族群衰減之前橫越間隙。（1A）\n\n(f)\n- 速率比：$\\dfrac{1.53 \\times 10^{4}}{2.15 \\times 10^{4}} = 0.712$（1M）\n- 電壓比：$\\dfrac{70}{100} = 0.700$（1A）\n- 兩個比值接近，顯示 $v_{\\mathrm{d}} \\propto V$（或 $v_{\\mathrm{d}} \\propto E$），遷移率大致恆定，傳輸由漂移主導。（1A）\n\n(g)\n- 電子冷卻到能帶邊緣之後遷移率大幅下降／更容易被陷阱捕獲或複合，到達收集電極嘅數目減少，電流因而下降。（1）\n- 錳離子充當能量庫：自旋交換反覆把部分冷卻嘅電子再激發返高遷移率態。（1）\n- 令一部分載流子可以喺納秒而非皮秒量級保持高遷移率，從而達到亞毫米級漂移距離。（1）"
+  }
+}
