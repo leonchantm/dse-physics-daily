@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-07",
+  "news": [
+    {
+      "title": "以色列理工學院：首次喺光學頻率觀測到光嘅「時間反射」，折射率喺約半個週期內改變約 0.65",
+      "summary": "以色列理工學院（Technion）Ohad Segal、Noa Konforty、Mordechai Segev 等聯同美國賓夕法尼亞州立大學同阿貢國家實驗室，12 月 3 至 4 日由《Science》同 ScienceAlert 報道：首次喺光學頻率觀測到光嘅「時間反射」。普通反射發生喺兩種物料嘅空間界面；時間反射則係整塊介質嘅折射率幾乎同時急劇改變，令入射波分成繼續前行嘅「時間折射」同沿原路折返嘅「時間反射」，兩者頻率都會改變，但並唔係時間本身倒流。團隊用波長約 $0.80\\ \\mathrm{\\mu m}$、時長 $8\\ \\mathrm{fs}$ 嘅激光脈衝，打到厚 $3\\ \\mathrm{\\mu m}$、摻銦嘅氧化鎘（CdO）薄膜，令探測用嘅波長約 $4.00\\ \\mathrm{\\mu m}$ 紅外光（一個振盪週期約 $13\\ \\mathrm{fs}$）經歷超過 $0.60$（實驗約 $0.65$）嘅折射率改變，改變時間短過半個週期。時間反射光嘅強度大約只有入射光嘅 $10^{-7}$，但佢會沿原路折返，而且圓偏振嘅旋向保持不變，同普通菲涅耳反射唔同。呢項結果為光學波段嘅「光子時間晶體」同新型激光方案踏出一步，但物料要花數千飛秒先恢復原狀，要週期性快速來回切換仍然係下一步挑戰。",
+      "topic": "波動（反射、折射、折射率、電磁波）",
+      "source_name": "ScienceAlert / Science",
+      "source_url": "https://www.sciencealert.com/for-the-first-time-physicists-have-observed-light-reflecting-backward-in-time",
+      "source_date": "4/12",
+      "links": [
+        {
+          "label": "Science paper",
+          "url": "https://doi.org/10.1126/science.aek6411"
+        },
+        {
+          "label": "arXiv preprint",
+          "url": "https://arxiv.org/abs/2605.15632"
+        }
+      ]
+    },
+    {
+      "title": "香港科技大學：聲子輔助把 980 nm 近紅外光轉成 560 nm 可見光，量子產率達 6.22%，較同類含鉛系統高 14 倍",
+      "summary": "香港科技大學化學系呂海鵬團隊（包括陳建廷、黃佩螢），12 月 4 日發布、研究刊於《Science Advances》：用無鉛嘅硫化銀鉍（$\\mathrm{AgBiS_2}$）納米晶體配合有機分子，靠晶體內部振動（聲子）提供少許熱能，幫助克服能量障礙，把兩個較低能量嘅近紅外光子能量合併，產生一粒較高能量嘅可見光光子。喺波長 $980\\ \\mathrm{nm}$ 嘅近紅外光激發下，系統把光轉成 $560\\ \\mathrm{nm}$ 嘅可見光，上轉換量子產率達 $6.22\\%$，係同類系統喺呢個波長下報道過嘅最高效率，而且比先前達到相近能量增益嘅含鉛納米晶體系統高出 14 倍。近紅外光較容易穿過生物組織，但部分波長唔容易用傳統硅探測器偵測；轉成可見光之後，就可以用現有技術探測，並有望用於光學傳感、成像同光能收集。呢項工作展示用物料振動輔助光子上轉換嘅新思路，暫時仍屬實驗室材料研究。",
+      "topic": "波動（電磁波譜、波長）、原子世界（光子、能量轉換）",
+      "source_name": "HKUST / Science Advances",
+      "source_url": "https://hkust.edu.hk/news/hkust-researchers-harness-material-vibrations-boost-near-infrared-light-conversion",
+      "source_date": "4/12",
+      "links": [
+        {
+          "label": "EurekAlert release",
+          "url": "https://www.eurekalert.org/news-releases/1154565"
+        },
+        {
+          "label": "Science Advances paper",
+          "url": "https://doi.org/10.1126/sciadv.aek1536"
+        }
+      ]
+    },
+    {
+      "title": "浙江師範大學／查普曼大學：用全息圖把激光編成約 3 mm 嘅明亮三葉結，並沿螺旋光路推動 10 μm 酵母細胞",
+      "summary": "浙江師範大學錢奕仙、廈門大學張武鴻同陳理想，以及美國查普曼大學 Ebrahim Karimi 等，12 月 1 日刊於《Physical Review Letters》、12 月 5 日由 ScienceAlert 報道：用電腦生成全息圖同空間光調制器，改變紅激光嘅相位，令光波喺自由空間互相加強，形成由「焦散」（caustics，好似泳池水底嗰啲明亮光紋）組成嘅三維明亮光結。以往多數光學結係由干涉相消造成嘅「黑暗線」；呢種新方法把高強度光線編成三葉結，結大約 $3\\ \\mathrm{mm}$ 寬，而且具有拓撲穩定性，較能抵抗對準誤差。團隊又把光塑成螺旋軌道，用光鑷原理困住並推動寬約 $10\\ \\mathrm{\\mu m}$ 嘅酵母細胞沿三維路徑移動。呢項技術有望用於微觀操控、成像同光驅動微型機械，屬光學結構同光學鑷嘅基礎示範。",
+      "topic": "波動（干涉、折射、激光）",
+      "source_name": "ScienceAlert / Physical Review Letters / APS Physics",
+      "source_url": "https://www.sciencealert.com/physicists-have-used-holograms-to-tie-glowing-knots-in-light",
+      "source_date": "5/12",
+      "links": [
+        {
+          "label": "APS Physics Focus",
+          "url": "https://physics.aps.org/articles/v19/165"
+        },
+        {
+          "label": "Physical Review Letters paper",
+          "url": "https://doi.org/10.1103/mfzh-6ssx"
+        }
+      ]
+    },
+    {
+      "title": "格里菲斯大學：把量子放大器放喺通訊通道中點，成功次數明顯多過喺終點放大，超越直接傳輸上限",
+      "summary": "澳洲格里菲斯大學（Griffith）Sergei Slussarenko、Farzad Ghafari 等聯同昆士蘭大學同美國國家標準與技術研究院（NIST），12 月 4 日由 EurekAlert 發布、刊於《Science Advances》：實驗驗證一種違反直覺嘅做法——唔係等量子訊號行完整段光纖、變弱之後先放大，而係把量子放大器放喺通訊通道嘅中點。雖然放大品質大致相同，但中點方案成功傳輸嘅次數明顯較多，而且糾纏提純速率可以超過「直接傳輸」上限；呢個里程碑以往通常認為要靠結構更複雜、至今仍在研發嘅量子中繼器先做得到。光纖入面嘅光子會喺傳輸途中流失，令量子通訊可以傳送嘅資訊減少。呢項方法唔限於量子密鑰分發，有望用於更遠距離、更快速嘅量子網絡，但距離實用量子互聯網仍然有一段路。",
+      "topic": "波動（電磁波、光纖、光子）、原子世界（量子資訊）",
+      "source_name": "Griffith University / Science Advances / EurekAlert",
+      "source_url": "https://www.eurekalert.org/news-releases/1154139",
+      "source_date": "4/12"
+    },
+    {
+      "title": "魏茨曼科學研究所：可能係史上最暗超新星 SN 2024vjm，白矮星只拋出約 0.1 個太陽質量並繼續存活",
+      "summary": "以色列魏茨曼科學研究所 Erez Zimmerman、Avishay Gal-Yam 等國際團隊，11 月 26 日刊於《Nature Astronomy》、12 月 3 日有研究簡報：喺距離約 3000 萬光年嘅螺旋星系 NGC 6744，發現可能係有記錄以來最暗嘅超新星 SN 2024vjm，亮度大約只有普通超新星嘅 $1/100$ 至 $1/300$。噴出物早期只以約 $3000\\ \\mathrm{km\\ s^{-1}}$ 膨脹，遠低於普通超新星約 $10\\,000\\ \\mathrm{km\\ s^{-1}}$；拋出質量約 $0.1$ 個太陽質量，產生嘅放射性鎳-56 只有約 $0.0036$ 個太陽質量，顯示爆炸並未完全摧毀恆星，白矮星剩下嘅部分仍然受引力束縛。歐幾里得太空望遠鏡剛巧喺爆炸前 11 個月影過同一位置，圖像入面搵唔到亮星，排除咗大多數大質量恆星作為前身。因為噴出物散開得慢，伽馬射線要大約 70 至 80 日先逃出氣雲（普通 Ia 型約 30 至 45 日），所以呢顆好暗嘅超新星反而消退得特別慢，同傳統 Phillips 關係相反，有助理解 Ia 型同 Iax 型超新星之間嘅聯繫。",
+      "topic": "放射現象和核能（核聚變、放射性衰變）、天文學",
+      "source_name": "Nature Astronomy / Weizmann Institute of Science",
+      "source_url": "https://www.weizmann.ac.il/pages/news/astrophysics/slow-burn-the-faintest-supernova-ever-observed-refused-to-fade",
+      "source_date": "3/12",
+      "links": [
+        {
+          "label": "Nature Astronomy paper",
+          "url": "https://www.nature.com/articles/s41550-026-03024-z"
+        },
+        {
+          "label": "Nature Astronomy research briefing (3 Dec)",
+          "url": "https://www.nature.com/articles/s41550-026-03026-x"
+        }
+      ]
+    }
+  ],
+  "question": {
+    "based_on": 1,
+    "topic": "waves",
+    "story": "以色列理工學院：首次喺光學頻率觀測到光嘅「時間反射」，折射率喺約半個週期內改變約 0.65",
+    "question_en": "Researchers at the Technion, with collaborators at Pennsylvania State University, observed time reflection of light at optical frequencies. A probe infrared pulse of vacuum wavelength $\\lambda = 4.00\\ \\mathrm{\\mu m}$ travelled through a film of indium-doped cadmium oxide of thickness $d = 3.00\\ \\mathrm{\\mu m}$. A second laser pulse, of duration $8.0\\ \\mathrm{fs}$, suddenly changed the refractive index of the film by more than $0.60$. The probe wave then split into a time-refracted part that continued forwards and a time-reflected part that travelled back along the original path. Time itself was not reversed; only the direction of the light wave changed.\n\nGiven:\n- $c = 3.00 \\times 10^{8}\\ \\mathrm{m\\ s^{-1}}$\n- $1\\ \\mathrm{\\mu m} = 10^{-6}\\ \\mathrm{m}$\n- $1\\ \\mathrm{fs} = 10^{-15}\\ \\mathrm{s}$\n- refractive index of air $n_{\\mathrm{air}} = 1.00$\n- refractive index of ordinary glass $n_{\\mathrm{glass}} = 1.50$\n\n(a) Calculate the frequency of the infrared probe light in vacuum. (2 marks)\n\n(b) Calculate the period of one oscillation of the probe light. Hence explain why the refractive-index change must occur in a time shorter than this period in order to produce time reflection. (3 marks)\n\n(c) Calculate the time taken for light to travel a distance of $3.00\\ \\mathrm{\\mu m}$ in vacuum. (2 marks)\n\n(d) Calculate the speed of light in ordinary glass. The researchers needed a change in refractive index greater than the difference between air and glass. Determine this difference, and state whether a change of $0.60$ meets the requirement. (3 marks)\n\n(e) The probe was sent into the film at a small angle to the normal. Contrast the path of an ordinary (spatial) reflection from the surface of the film with the path of the time-reflected wave. (3 marks)\n\n(f) When light crosses a spatial boundary from air into glass, its frequency does not change. Using $v = f\\lambda$, explain why the wavelength changes. The time-reflected wave, however, was observed to have a shifted frequency. Suggest why the frequency can change at a time boundary. (3 marks)",
+    "question_zh": "以色列理工學院嘅研究人員聯同賓夕法尼亞州立大學，首次喺光學頻率觀測到光嘅時間反射。一束真空波長 $\\lambda = 4.00\\ \\mathrm{\\mu m}$ 嘅紅外探測脈衝穿過厚 $d = 3.00\\ \\mathrm{\\mu m}$、摻銦氧化鎘薄膜。另一束時長 $8.0\\ \\mathrm{fs}$ 嘅激光脈衝，令薄膜折射率突然改變超過 $0.60$。探測波於是分成繼續向前嘅時間折射部分，以及沿原路折返嘅時間反射部分。時間本身並冇倒流，改變嘅只係光波嘅行進方向。\n\n已知：\n- $c = 3.00 \\times 10^{8}\\ \\mathrm{m\\ s^{-1}}$\n- $1\\ \\mathrm{\\mu m} = 10^{-6}\\ \\mathrm{m}$\n- $1\\ \\mathrm{fs} = 10^{-15}\\ \\mathrm{s}$\n- 空氣折射率 $n_{\\mathrm{air}} = 1.00$\n- 普通玻璃折射率 $n_{\\mathrm{glass}} = 1.50$\n\n(a) 計算呢束紅外探測光喺真空中嘅頻率。（2 分）\n\n(b) 計算探測光一個振盪嘅週期。從而解釋點解折射率改變必須短過呢個週期，先可以產生時間反射。（3 分）\n\n(c) 計算光喺真空中行進 $3.00\\ \\mathrm{\\mu m}$ 所需嘅時間。（2 分）\n\n(d) 計算光喺普通玻璃中嘅速率。研究人員需要折射率改變大於空氣同玻璃嘅折射率差。求呢個差值，並判斷改變 $0.60$ 是否符合要求。（3 分）\n\n(e) 探測光以一個細小角度（相對於法線）射入薄膜。比較薄膜表面普通（空間）反射嘅路徑，同時間反射波嘅路徑。（3 分）\n\n(f) 當光由空氣進入玻璃嘅空間界面時，頻率不變。利用 $v = f\\lambda$ 解釋點解波長會改變。不過，實驗觀察到時間反射波嘅頻率有所偏移。試建議點解喺時間界面頻率可以改變。（3 分）",
+    "answer_en": "(a)\n- $\\lambda = 4.00\\ \\mathrm{\\mu m} = 4.00 \\times 10^{-6}\\ \\mathrm{m}$ (1M)\n- $f = \\dfrac{c}{\\lambda} = \\dfrac{3.00 \\times 10^{8}}{4.00 \\times 10^{-6}} = 7.50 \\times 10^{13}\\ \\mathrm{Hz}$ (1A)\n\n(b)\n- $T = \\dfrac{1}{f} = \\dfrac{1}{7.50 \\times 10^{13}} = 1.33 \\times 10^{-14}\\ \\mathrm{s} = 13.3\\ \\mathrm{fs}$ (1M/1A)\n- Time reflection requires the whole medium to change faster than one oscillation of the wave (here $8.0\\ \\mathrm{fs} < 13.3\\ \\mathrm{fs}$), otherwise the wave does not experience a sharp time boundary. (1A)\n\n(c)\n- $t = \\dfrac{d}{c} = \\dfrac{3.00 \\times 10^{-6}}{3.00 \\times 10^{8}} = 1.00 \\times 10^{-14}\\ \\mathrm{s} = 10.0\\ \\mathrm{fs}$ (1M/1A)\n\n(d)\n- $v = \\dfrac{c}{n} = \\dfrac{3.00 \\times 10^{8}}{1.50} = 2.00 \\times 10^{8}\\ \\mathrm{m\\ s^{-1}}$ (1M/1A)\n- $\\Delta n = n_{\\mathrm{glass}} - n_{\\mathrm{air}} = 1.50 - 1.00 = 0.50$; $0.60 > 0.50$, so the change meets the requirement. (1A)\n\n(e)\n- For ordinary reflection, the angle of reflection equals the angle of incidence, so an obliquely incident ray leaves along a different path. (1)\n- The time-reflected wave retraces the original path of the incident wave (it travels back on itself). (1)\n- This difference let the team separate the two signals: only the time-reflected light returned along the incoming direction. (1)\n\n(f)\n- At a spatial boundary the frequency is fixed by the source, so when $v$ decreases in glass, $\\lambda = v/f$ must decrease. (1)\n- At a time boundary the wave already fills the medium, so its spatial pattern (wavelength) cannot change instantaneously throughout the film. (1)\n- If the wave speed $v$ then changes while $\\lambda$ stays the same, $f = v/\\lambda$ must change. (1)",
+    "answer_zh": "(a)\n- $\\lambda = 4.00\\ \\mathrm{\\mu m} = 4.00 \\times 10^{-6}\\ \\mathrm{m}$（1M）\n- $f = \\dfrac{c}{\\lambda} = \\dfrac{3.00 \\times 10^{8}}{4.00 \\times 10^{-6}} = 7.50 \\times 10^{13}\\ \\mathrm{Hz}$（1A）\n\n(b)\n- $T = \\dfrac{1}{f} = \\dfrac{1}{7.50 \\times 10^{13}} = 1.33 \\times 10^{-14}\\ \\mathrm{s} = 13.3\\ \\mathrm{fs}$（1M/1A）\n- 時間反射要求整塊介質嘅改變快過光波一個振盪（呢度 $8.0\\ \\mathrm{fs} < 13.3\\ \\mathrm{fs}$），否則波唔會經歷一個清晰嘅時間界面。（1A）\n\n(c)\n- $t = \\dfrac{d}{c} = \\dfrac{3.00 \\times 10^{-6}}{3.00 \\times 10^{8}} = 1.00 \\times 10^{-14}\\ \\mathrm{s} = 10.0\\ \\mathrm{fs}$（1M/1A）\n\n(d)\n- $v = \\dfrac{c}{n} = \\dfrac{3.00 \\times 10^{8}}{1.50} = 2.00 \\times 10^{8}\\ \\mathrm{m\\ s^{-1}}$（1M/1A）\n- $\\Delta n = n_{\\mathrm{glass}} - n_{\\mathrm{air}} = 1.50 - 1.00 = 0.50$；$0.60 > 0.50$，所以呢個改變符合要求。（1A）\n\n(e)\n- 普通反射遵守入射角等於反射角，所以斜射入嘅光線會沿另一條路徑離開。（1）\n- 時間反射波會沿入射波原路折返（反向行返去）。（1）\n- 呢個分別令團隊可以分開兩種訊號：只有時間反射光會沿入射方向返轉頭。（1）\n\n(f)\n- 喺空間界面，頻率由光源決定而保持不變，所以當玻璃入面 $v$ 下降時，$\\lambda = v/f$ 必須下降。（1）\n- 喺時間界面，波已經充滿介質，佢嘅空間圖案（波長）唔可以喺整塊薄膜即時改變。（1）\n- 若波速 $v$ 改變而 $\\lambda$ 不變，則 $f = v/\\lambda$ 必須改變。（1）"
+  }
+}
