@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-08",
+  "news": [
+    {
+      "title": "NASA：羅曼太空望遠鏡公布首批影像，船底座星雲複合體十億像素鑲嵌圖只用 9 小時拼成，日冕儀亦成功抵消船底座 β 星光",
+      "summary": "NASA 12 月 7 日（美國時間）喺三藩市美國地球物理聯盟年會公布 Nancy Grace Roman 太空望遠鏡首批影像，共七組新畫面。羅曼喺 8 月 30 日升空，任務係大規模、快速巡天，研究暗能量、暗物質同系外行星。船底座星雲複合體嘅影像超過十億像素，用咗 9 小時拼成；以往望遠鏡要影到同樣大範圍、相近解像度，就要一個月以上。呢個星雲距離地球約 7500 光年，影像覆蓋約 19,000 平方光年。羅曼用紅外線觀測，可以穿透阻擋可見光嘅塵埃。大麥哲倫雲核心影像用齊八個濾鏡，觀測約 28 小時，累積 2.5 TB 數據，捕捉到 1000 萬至 1500 萬顆恆星。銀河系核心鑲嵌圖由 28 個視場拼成，包含 3 億顆恆星。另外，由噴射推進實驗室建造嘅日冕儀拍下一段影片，抵消肉眼可見嘅船底座 β 星光；呢顆星冇已知行星，係將來直接拍攝系外行星技術嘅首次測試。",
+      "topic": "波動（電磁波譜：紅外線、衍射）、天文學和航天科學",
+      "source_name": "NASA",
+      "source_url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "source_date": "7/12",
+      "links": [
+        {
+          "label": "NASA Science: Carina Nebula Complex",
+          "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/"
+        }
+      ]
+    },
+    {
+      "title": "MIT／路易斯安那州立大學／亞利桑那大學：把約 70 μm 長、似頭髮咁粗嘅懸臂樑「條件擠壓」，推近量子基態",
+      "summary": "麻省理工學院 Vivishek Sudhir、Nergis Mavalvala 等聯同路易斯安那州立大學同亞利桑那大學，12 月 7 日刊於《Nature Physics》：用「條件擠壓」方法，把一個約 $70\\ \\mathrm{\\mu m}$ 長、棒棒糖形嘅微型懸臂樑（闊度約等於一條頭髮）嘅經典振動大幅減少，令佢接近量子基態。呢個物體比以往用同一方法處理嘅納米珠大約 1000 倍，係至今用條件擠壓放入接近量子態嘅最大物體。團隊先把懸臂樑冷卻至約 $50\\ \\mathrm{K}$，再放入兩面鏡之間嘅光學腔，激光來回反射，令每粒光子離開前同懸臂樑作用大約 1000 次，連續量度佢嘅位移；之後用維納濾波從數據中扣除大部分經典雜訊。結果懸臂樑由起初數千個振動能量子，降至只差幾個能量子就到基態。擠壓即係減少一個量（位移）嘅不確定度，代價係另一個量（動量）嘅不確定度增加。物體仍未完全量子化，但技術有望將來用嚟研究引力對量子物體嘅影響。",
+      "topic": "力和運動（振動）、原子世界（量子態）、熱和氣體（溫度）",
+      "source_name": "MIT News / Nature Physics",
+      "source_url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
+      "source_date": "7/12",
+      "links": [
+        {
+          "label": "Sci.News",
+          "url": "https://www.sci.news/physics/quantum-mechanical-oscillator-15244.html"
+        },
+        {
+          "label": "Nature Physics paper",
+          "url": "https://doi.org/10.1038/s41567-026-03537-4"
+        }
+      ]
+    },
+    {
+      "title": "新加坡科技設計大學／揚州大學：模擬顯示拉伸或壓縮鑽石，可預測地改變硅空位缺陷發出光嘅顏色同強度；拉伸超過約 4% 時缺陷對稱性被破壞",
+      "summary": "新加坡科技設計大學（SUTD）Yee Sin Ang、Shibo Fang 同揚州大學岳雲良等國際團隊，12 月 7 日由 ScienceDaily 報道，研究刊於《Applied Physics Letters》：用電腦模擬研究鑽石晶格拉伸或壓縮時，硅空位（SiV）色心點樣改變。壓縮時缺陷保持原本對稱嘅原子排列；但晶格膨脹超過約 $4\\%$ 時，對稱性被破壞，原子轉為另一種排列。無論拉伸定壓縮，缺陷發出光嘅顏色同強度都會逐步、可預測咁改變，好似一把「內置尺」，量度發出嘅光就可以推斷材料被壓縮或拉伸幾多。模擬亦顯示缺陷嘅磁性特徵會隨形變有系統咁改變，提供第二種感測方法。研究屬計算模擬，仍有待實驗驗證，但為可調校嘅納米級量子傳感器（例如量度壓力、應變）提供方向。",
+      "topic": "原子世界（缺陷發光、光子）、力和運動（應力、形變）",
+      "source_name": "Singapore University of Technology and Design / ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261202080928.htm",
+      "source_date": "7/12",
+      "links": [
+        {
+          "label": "Applied Physics Letters paper",
+          "url": "https://doi.org/10.1063/5.0300210"
+        }
+      ]
+    },
+    {
+      "title": "費米實驗室／西北大學／加州理工：糾纏光子對同一般互聯網數據一齊喺標準光纖傳送超過 30 英里，並比較偏振、到達時間同頻率三種濾雜訊方法",
+      "summary": "美國費米國家加速器實驗室 Jordan Thomas、Andrew Cameron 聯同西北大學同加州理工學院，12 月 7 日發布，研究刊於《Physical Review Applied》：把成對嘅糾纏光子同一般高速互聯網數據，一齊經標準光纖傳送超過 30 英里（約 $48\\ \\mathrm{km}$），兩者用電訊網絡常用嘅相同波長。明亮嘅互聯網光訊號同光纖內玻璃分子作用而散射，產生額外頻率嘅雜訊，容易淹沒微弱嘅量子光子。團隊用真實光纖、測試平台同模擬裝置，比較按光嘅三種性質——偏振、到達時間同頻率——嚟濾走雜訊，發現糾纏光子有獨特嘅限制：濾走雜訊同保留相干性、避免損失訊號之間要取得平衡。結果顯示現有電訊基建有機會同時承載量子訊號，但要建立大規模量子網絡，仍需延長傳送距離。",
+      "topic": "波動（光纖、偏振、電磁波）、原子世界（光子、量子糾纏）",
+      "source_name": "Fermilab",
+      "source_url": "https://news.fnal.gov/2026/12/fermilab-led-research-takes-the-noise-out-of-quantum-networking/",
+      "source_date": "7/12"
+    },
+    {
+      "title": "哥倫比亞大學：首次喺二維金屬 Pd₅AlI₂ 見到電子波被量子干涉困喺缺陷附近，屬金屬中嘅「連續譜束縛態」",
+      "summary": "哥倫比亞大學 Raquel Queiroz、Xavier Roy、Abhay Pasupathy、Cory Dean 等，12 月 6 日由 ScienceDaily 報道，研究刊於《Science》：喺可以剝成二維薄片而仍保持金屬性嘅 Pd₅AlI₂ 入面，首次觀察到電子波被困喺晶體微小缺陷附近。金屬入面電子通常可以自由移動，但呢種材料嘅原子同電子軌態排列令電子「跳躍」路徑互相競爭（挫敗）；喺缺陷附近，電子波沿唔同路徑傳播時發生相消干涉，令佢無法離開原位。呢種現象叫「連續譜束縛態」（BIC），以往只喺光波中實現過。團隊用掃描探測同光譜技術喺原子尺度觀察到相關圖案。不過呢啲缺陷係生長時隨機出現，要精準控制位置仍係下一步挑戰；成果有望用於量子傳感器同量子資訊。",
+      "topic": "波動（干涉）、原子世界（電子的波動性）、電和磁（金屬導電）",
+      "source_name": "Columbia University / ScienceDaily / Science",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261201200727.htm",
+      "source_date": "6/12"
+    }
+  ],
+  "question": {
+    "based_on": 1,
+    "topic": "waves",
+    "story": "NASA：羅曼太空望遠鏡公布首批影像，船底座星雲複合體十億像素鑲嵌圖只用 9 小時拼成，日冕儀亦成功抵消船底座 β 星光",
+    "question_en": "NASA released the first images from the Nancy Grace Roman Space Telescope on 7 December 2026. A billion-pixel image of part of the Carina Nebula Complex was assembled in $9.0\\ \\mathrm{h}$. Previous telescopes would have taken over a month to cover a similar area at a similar resolution. The Carina Nebula Complex is about $7500$ light-years from Earth. Roman observes in the infrared, which helps astronomers peer through dust that blocks visible light. Many stars in the mosaic show splintery diffraction spikes, produced when light interacts with the telescope's mirrors and the struts that support the secondary mirror.\n\nGiven:\n- $c = 3.00 \\times 10^{8}\\ \\mathrm{m\\ s^{-1}}$\n- $1\\ \\mathrm{light\\text{-}year} = 9.46 \\times 10^{15}\\ \\mathrm{m}$\n- $1\\ \\mathrm{day} = 24\\ \\mathrm{h}$\n\n(a) Calculate the distance from Earth to the Carina Nebula Complex, in m. (2 marks)\n\n(b) Calculate the time taken for light to travel from the Carina Nebula Complex to Earth, in s. (2 marks)\n\n(c) Taking one month as 30 days, show that 30 days is 80 times as long as $9.0\\ \\mathrm{h}$. Previous telescopes would have needed over a month. State what this implies about the ratio of their observing time to Roman's $9.0\\ \\mathrm{h}$. (3 marks)\n\n(d) Infrared radiation has a longer wavelength than visible light, and dust scatters shorter-wavelength light more strongly. Explain why Roman's infrared observations can reveal parts of the nebula that are hidden from optical telescopes. (2 marks)\n\n(e) Explain, in terms of the wave nature of light, why bright stars in the image show diffraction spikes. (3 marks)",
+    "question_zh": "NASA 喺 2026 年 12 月 7 日公布 Nancy Grace Roman 太空望遠鏡嘅首批影像。船底座星雲複合體一部分嘅十億像素影像，用咗 $9.0\\ \\mathrm{h}$ 拼成。以往望遠鏡要影到同樣大範圍、相近解像度，就要一個月以上。船底座星雲複合體距離地球約 $7500$ 光年。羅曼用紅外線觀測，有助天文學家穿透阻擋可見光嘅塵埃。鑲嵌圖入面好多恆星都有尖細嘅衍射光芒，係光同望遠鏡鏡面，以及支撐次鏡嘅支架相互作用而產生。\n\n已知：\n- $c = 3.00 \\times 10^{8}\\ \\mathrm{m\\ s^{-1}}$\n- 1 光年 $= 9.46 \\times 10^{15}\\ \\mathrm{m}$\n- 1 日 $= 24\\ \\mathrm{h}$\n\n(a) 計算地球到船底座星雲複合體嘅距離，以 m 表示。（2 分）\n\n(b) 計算光由船底座星雲複合體傳到地球所需嘅時間，以 s 表示。（2 分）\n\n(c) 以一個月為 30 日計，證明 30 日係 $9.0\\ \\mathrm{h}$ 嘅 80 倍。以往望遠鏡要用一個月以上。說明呢點對「以往望遠鏡觀測時間」同「羅曼 $9.0\\ \\mathrm{h}$」之比有咩含意。（3 分）\n\n(d) 紅外線波長比可見光長，而塵埃對較短波長嘅光散射較強。解釋點解羅曼嘅紅外線觀測可以揭示光學望遠鏡睇唔到嘅星雲部分。（2 分）\n\n(e) 利用光嘅波動性，解釋點解影像中光亮嘅恆星會出現衍射光芒。（3 分）",
+    "answer_en": "(a)\n- $d = 7500 \\times 9.46 \\times 10^{15}\\ \\mathrm{m}$ (1M)\n- $d = 7.095 \\times 10^{19}\\ \\mathrm{m}$ (1A)\n\n(b)\n- $t = \\dfrac{d}{c} = \\dfrac{7.095 \\times 10^{19}}{3.00 \\times 10^{8}}$ (1M)\n- $t = 2.37 \\times 10^{11}\\ \\mathrm{s}$ (1A)\n\n(c)\n- $30\\ \\mathrm{days} = 30 \\times 24 = 720\\ \\mathrm{h}$ (1M)\n- $\\dfrac{720}{9.0} = 80$, so 30 days is 80 times $9.0\\ \\mathrm{h}$. (1A)\n- Previous telescopes needed over a month, so the ratio of their observing time to Roman's is greater than 80. (1A)\n\n(d)\n- Dust scatters shorter-wavelength visible light more strongly, so little visible light from behind the dust reaches the telescope. (1)\n- Longer-wavelength infrared radiation is scattered less, so more of it passes through the dust and is detected. (1)\n\n(e)\n- Light behaves as a wave and diffracts, spreading out, when it passes an edge or an obstacle. (1)\n- The edges of the mirrors and the struts supporting the secondary mirror act as obstacles, so the starlight is diffracted. (1)\n- The spikes are a diffraction pattern of the telescope, not a physical structure of the star itself. (1)",
+    "answer_zh": "(a)\n- $d = 7500 \\times 9.46 \\times 10^{15}\\ \\mathrm{m}$（1M）\n- $d = 7.095 \\times 10^{19}\\ \\mathrm{m}$（1A）\n\n(b)\n- $t = \\dfrac{d}{c} = \\dfrac{7.095 \\times 10^{19}}{3.00 \\times 10^{8}}$（1M）\n- $t = 2.37 \\times 10^{11}\\ \\mathrm{s}$（1A）\n\n(c)\n- 30 日 $= 30 \\times 24 = 720\\ \\mathrm{h}$（1M）\n- $\\dfrac{720}{9.0} = 80$，即 30 日係 $9.0\\ \\mathrm{h}$ 嘅 80 倍。（1A）\n- 以往望遠鏡要用一個月以上，所以佢哋嘅觀測時間同羅曼之比大於 80。（1A）\n\n(d)\n- 塵埃對較短波長嘅可見光散射較強，所以塵埃後面嘅可見光只有少量到達望遠鏡。（1）\n- 波長較長嘅紅外線被散射得較少，因此有較多紅外線穿過塵埃並被偵測到。（1）\n\n(e)\n- 光具有波動性，經過邊緣或障礙物時會發生衍射而散開。（1）\n- 鏡面邊緣同支撐次鏡嘅支架成為障礙物，令星光發生衍射。（1）\n- 光芒係望遠鏡造成嘅衍射圖案，並唔係恆星本身嘅實體結構。（1）"
+  }
+}
