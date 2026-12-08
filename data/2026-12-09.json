@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-09",
+  "news": [
+    {
+      "title": "能量奇點：上海 HH70 全高溫超導托卡馬克，穩態等離子體維持 11,339 秒，電子溫度 0.9 keV（約 1000 萬 °C）",
+      "summary": "上海民營公司能量奇點（Energy Singularity）12 月 8 日公布：HH70 係全球首座磁約束系統全部採用高溫超導材料嘅托卡馬克。喺第 10,534 次實驗，佢令穩態等離子體連續維持 11,339 秒，即約 3 小時 8 分 59 秒，報道寫成約 3 小時 9 分鐘。電子溫度 0.9 keV，相當於約 1000 萬 °C。今年較早一次長脈衝係 1,337 秒；過去一年亦由 120 秒、335 秒逐步延長。呢次係商業公司研製嘅聚變裝置首次做到一萬秒級穩態運行。團隊要處理等離子體同器壁相互作用、加熱同電流驅動嘅耦合、第一壁散熱、主動冷卻，以及人工智能實時診斷同控制。商業聚變電廠預計需要高過 1 億 °C，並連續運行幾個鐘或以上，所以今次主要驗證長時間穩定同熱控制，並唔代表已經達到發電所需溫度。數據會用嚟推進更高溫度、更長時間嘅運行，同埋下一代 HH170。",
+      "topic": "放射現象和核能（核聚變）、電和磁（磁場約束等離子體）、熱和氣體（溫度）",
+      "source_name": "Energy Singularity",
+      "source_url": "https://energysingularity.cn/en/news/index.php/2026/12/08/hh70-achieves-steady-state-plasma-operation-at-10-million-degrees-celsius-for-more-than-10000-seconds/",
+      "source_date": "8/12",
+      "links": [
+        {
+          "label": "Interesting Engineering",
+          "url": "https://interestingengineering.com/energy/chinese-fusion-reactor-claims-plasma-record"
+        }
+      ]
+    },
+    {
+      "title": "NASA IMAP：頭六個月數據發現太陽圈邊緣「絲狀」結構，顯示邊緣呈扇貝狀並隨時間改變",
+      "summary": "NASA 12 月 8 日公布星際測繪與加速探測器（IMAP）頭六個月成果，結果喺 12 月 7 至 8 日三藩市美國地球物理聯盟年會發表。IMAP 喺 2025 年升空，位於拉格朗日 L1 點，即地球朝太陽方向約一百萬英里。佢收集高能中性原子（ENA）嚟描繪太陽圈——太陽風吹出、好似風向袋嘅保護泡，可以擋走部分來自銀河嘅宇宙線。帶電粒子會沿磁場線走，但中性原子沿直線前進，所以可以追溯來源。新圖見到一條以前儀器分辨唔到、但理論預測過嘅「絲狀」結構，科學家認為係太陽由低活動轉入高活動嘅 11 年週期期間，快慢太陽風相互作用形成渦旋，令太陽圈邊緣變成扇貝狀。太陽圈尾巴中央亦出現新結構，成因未明。以往卡西尼號見到、但 IBEX 冇見到嘅「帶」，原來係一堆未能分辨嘅細結構；冇咗呢條帶，較支持太陽圈拉長成風向袋形。高解像度圖亦顯示「緞帶」比以前估計更窄。另外，分析由星際空間流入嘅氫、氦原子，顯示太陽圈位於 G 雲同本地星際雲重疊嘅區域。",
+      "topic": "電和磁（帶電粒子與磁場）、天文學和航天科學",
+      "source_name": "NASA Science",
+      "source_url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+      "source_date": "8/12"
+    },
+    {
+      "title": "烏普薩拉大學：太陽含銀量比舊估計高 55%，吸收光譜配合更真實嘅大氣模型，令太陽同原始隕石嘅差距收窄",
+      "summary": "瑞典烏普薩拉大學 Sema Caliskan 等，12 月 8 日由 ScienceDaily 報道，研究刊於《Astronomy & Astrophysics》：太陽含銀量比以往估計高 55%。太陽幾乎全部係氫同氦，碳、鐵、銀等較重元素只佔總質量約 1.5%，但保存住元素點樣喺恆星內部同爆發中形成嘅線索。團隊用光譜學：陽光分成唔同波長之後，會出現暗吸收線，每種元素有自己嘅譜線圖案。舊模型把太陽大氣簡化，忽略強烈輻射會改變銀原子能態、因而改變吸收強弱嘅非平衡效應，結果低估咗要產生觀測譜線所需嘅銀。新模型計入呢啲效應之後，銀豐度提高 55%。多年來太陽嘅銀比原始隕石少，但兩者都源自約 46 億年前同一團氣體塵埃雲，理應相近；修正之後兩者明顯接近，顯示「失蹤嘅銀」主要係舊大氣模型嘅限制。團隊計劃把同一方法用喺其他恆星，研究銀喺銀河系點樣累積同散佈。",
+      "topic": "原子世界（吸收光譜、原子能級）",
+      "source_name": "Uppsala University / ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261202080905.htm",
+      "source_date": "8/12",
+      "links": [
+        {
+          "label": "Astronomy & Astrophysics paper",
+          "url": "https://doi.org/10.1051/0004-6361/202659578"
+        }
+      ]
+    },
+    {
+      "title": "多倫多大學：單一激光、長 127 km 嘅光纖環，組成三用戶雙場量子密鑰分發網絡；其中一對用戶喺 102 km、45 dB 損耗下產生共享密鑰",
+      "summary": "加拿大多倫多大學李謙（Li Qian）、羅開廣（Hoi-Kwong Lo）團隊，第一作者 Reem Mandil，12 月 8 日由 phys.org 報道，研究刊於《Optica Quantum》：示範一個三用戶雙場量子密鑰分發（TFQKD）網絡，光纖環長 127 km（79 英里），唔使主動相位穩定或事後補償。量子密鑰分發用嚟交換加密密鑰，即使有量子電腦嘅竊聽者抄錄或截取，都會令合法雙方察覺。雙場方案比早期量子密鑰分發可以容忍大約兩倍傳輸損耗，但相位要穩定，所以以往多數只得兩個用戶。今次查理（Charlie）用同一個激光，沿光纖環順時針同逆時針發出脈衝；因為只有一個光源，而且互相干涉嘅脈衝行同一條光纖，相對相位本身就穩定。系統同時監察同修正兩個方向嘅偏振，並把光按時間分組開關，等光纖內向後散射嘅雜光先衰減，先至等下一組量子訊號到達探測器。實驗用 25 至 50 km 嘅光纖線軸連接用戶，連續一小時都得到可靠干涉量度。原理驗證中，愛麗絲同鮑伯、以及愛麗絲同丹尼，都可以產生共享密鑰；其中一次係經 102 km 光纖、傳輸損耗 45 dB，預計少過三萬分之一嘅光子能夠通過。鮑伯同丹尼之間損耗太高，冇產生密鑰。作者指出距離未必及某些其他雙場裝置，但成本低、容易擴展到多用戶，適合都會規模嘅量子網絡。",
+      "topic": "波動（光纖、干涉、偏振）",
+      "source_name": "University of Toronto / phys.org",
+      "source_url": "https://phys.org/news/2026-12-laser-enables-user-quantum-network.html",
+      "source_date": "8/12",
+      "links": [
+        {
+          "label": "Optica Quantum paper",
+          "url": "https://doi.org/10.1364/opticaq.616175"
+        }
+      ]
+    },
+    {
+      "title": "隆德大學：阿秒光譜首次追蹤陽光打中 CIGS 薄膜太陽能電池材料最初時刻，電子振盪每 19 fs 重複一次",
+      "summary": "瑞典隆德大學 Hugo Laurell 等聯同烏普薩拉大學、加州大學伯克利分校同勞倫斯伯克利國家實驗室，12 月 8 日公布刊於《Physical Review X》嘅研究：用阿秒光譜，即極短光脈衝（阿秒係 10⁻¹⁸ 秒），首次描繪陽光打中銅銦鎵硒（CIGS）薄膜太陽能電池材料之後最初一刻，電子同原子點樣郁。研究見到「電子相干」跡象：材料唔同部分嘅電子互相連繫、互相影響。呢種相干表現為極快嘅電子振盪，每 19 飛秒（19 × 10⁻¹⁵ 秒）重複一次。團隊把呢個現象理解為電子喺主要晶體結構，同另一種連接較少、含有缺陷嘅結構之間，協調地移動。結果顯示材料唔同結構並唔係各自獨立，而係由吸光最初一刻已經互相作用。CIGS 吸光效率高，可以用好薄嘅材料層做太陽能電池。長遠有助理解邊啲微觀性質令材料更有效，並發展太陽能電池、LED 同激光等光電器件。阿秒技術喺 2023 年獲諾貝爾物理學獎肯定，隆德大學 Anne L’Huillier 教授係得獎者之一。",
+      "topic": "原子世界（電子運動、光子）、能源（太陽能電池）",
+      "source_name": "Lund University",
+      "source_url": "https://www.fysik.lu.se/en/article/quantum-physics-solar-cells-researchers-capture-first-moments-light",
+      "source_date": "8/12"
+    }
+  ],
+  "question": {
+    "based_on": 1,
+    "topic": "radioactivity",
+    "story": "能量奇點：上海 HH70 全高溫超導托卡馬克，穩態等離子體維持 11,339 秒，電子溫度 0.9 keV（約 1000 萬 °C）",
+    "question_en": "Energy Singularity’s HH70 in Shanghai is described as the world’s first tokamak whose magnetic confinement system is built entirely from high-temperature superconductors. In its 10,534th experiment, it sustained a steady-state plasma for $11\\,339\\ \\mathrm{s}$. The electron temperature was $0.9\\ \\mathrm{keV}$, described as about 10 million °C. Earlier this year, the same device sustained a plasma for $1\\,337\\ \\mathrm{s}$. A future commercial fusion power plant is expected to need a temperature above 100 million °C and to operate continuously for several hours. Magnetic fields are used to keep the hot plasma away from the walls.\n\nOne fusion reaction that such a plant aims to use is\n$$ {}^{2}_{1}\\mathrm{H} + {}^{3}_{1}\\mathrm{H} \\rightarrow {}^{4}_{2}\\mathrm{He} + {}^{1}_{0}\\mathrm{n} $$\n\nGiven:\n- $1\\ \\mathrm{h} = 3600\\ \\mathrm{s}$\n- $1\\ \\mathrm{min} = 60\\ \\mathrm{s}$\n- $k = 1.38 \\times 10^{-23}\\ \\mathrm{J\\ K^{-1}}$\n- $1\\ \\mathrm{eV} = 1.60 \\times 10^{-19}\\ \\mathrm{J}$\n- $m({}^{2}\\mathrm{H}) = 2.014102\\ \\mathrm{u}$\n- $m({}^{3}\\mathrm{H}) = 3.016049\\ \\mathrm{u}$\n- $m({}^{4}\\mathrm{He}) = 4.002602\\ \\mathrm{u}$\n- $m({}^{1}\\mathrm{n}) = 1.008665\\ \\mathrm{u}$\n- $1\\ \\mathrm{u} = 931\\ \\mathrm{MeV}$\n\n(a) Show that $11\\,339\\ \\mathrm{s}$ is $3\\ \\mathrm{h}\\ 8\\ \\mathrm{min}\\ 59\\ \\mathrm{s}$, and hence that this duration is approximately $3\\ \\mathrm{h}\\ 9\\ \\mathrm{min}$. (2 marks)\n\n(b) Calculate how many times the new duration of $11\\,339\\ \\mathrm{s}$ is as long as the earlier duration of $1\\,337\\ \\mathrm{s}$. (2 marks)\n\n(c) Take the electron temperature to mean $kT = 0.9\\ \\mathrm{keV}$. Calculate $T$, in K. (3 marks)\n\n(d) Calculate the energy released in one of the fusion reactions above, in MeV. (3 marks)\n\n(e) Explain why nuclei must be at a very high temperature before they can fuse. Hence explain why about 10 million °C is still well below the temperature needed for a commercial fusion power plant. (2 marks)\n\n(f) The plasma consists of charged particles. Explain, in terms of the magnetic force on a moving charged particle, how a magnetic field can keep the plasma from hitting the walls. (3 marks)",
+    "question_zh": "上海能量奇點（Energy Singularity）嘅 HH70，被形容為全球首座磁約束系統全部採用高溫超導材料嘅托卡馬克。喺第 10,534 次實驗，佢令穩態等離子體維持咗 $11\\,339\\ \\mathrm{s}$。電子溫度係 $0.9\\ \\mathrm{keV}$，報道寫成約 1000 萬 °C。今年較早時，同一裝置維持等離子體 $1\\,337\\ \\mathrm{s}$。未來商業聚變電廠預計需要高過 1 億 °C，並連續運行幾個鐘。磁場用嚟令高溫等離子體遠離器壁。\n\n呢類電廠目標使用嘅其中一個聚變反應係\n$$ {}^{2}_{1}\\mathrm{H} + {}^{3}_{1}\\mathrm{H} \\rightarrow {}^{4}_{2}\\mathrm{He} + {}^{1}_{0}\\mathrm{n} $$\n\n已知：\n- $1\\ \\mathrm{h} = 3600\\ \\mathrm{s}$\n- $1\\ \\mathrm{min} = 60\\ \\mathrm{s}$\n- $k = 1.38 \\times 10^{-23}\\ \\mathrm{J\\ K^{-1}}$\n- $1\\ \\mathrm{eV} = 1.60 \\times 10^{-19}\\ \\mathrm{J}$\n- $m({}^{2}\\mathrm{H}) = 2.014102\\ \\mathrm{u}$\n- $m({}^{3}\\mathrm{H}) = 3.016049\\ \\mathrm{u}$\n- $m({}^{4}\\mathrm{He}) = 4.002602\\ \\mathrm{u}$\n- $m({}^{1}\\mathrm{n}) = 1.008665\\ \\mathrm{u}$\n- $1\\ \\mathrm{u} = 931\\ \\mathrm{MeV}$\n\n(a) 證明 $11\\,339\\ \\mathrm{s}$ 係 $3\\ \\mathrm{h}\\ 8\\ \\mathrm{min}\\ 59\\ \\mathrm{s}$，並由此說明呢段時間約為 $3\\ \\mathrm{h}\\ 9\\ \\mathrm{min}$。（2 分）\n\n(b) 計算新嘅持續時間 $11\\,339\\ \\mathrm{s}$ 係較早持續時間 $1\\,337\\ \\mathrm{s}$ 嘅幾多倍。（2 分）\n\n(c) 把電子溫度理解為 $kT = 0.9\\ \\mathrm{keV}$。計算 $T$，以 K 表示。（3 分）\n\n(d) 計算上述一個聚變反應釋放嘅能量，以 MeV 表示。（3 分）\n\n(e) 解釋點解原子核要處於非常高嘅溫度先可以聚變。並由此解釋點解約 1000 萬 °C 仍然遠低過商業聚變電廠所需嘅溫度。（2 分）\n\n(f) 等離子體由帶電粒子組成。利用磁場對運動帶電粒子嘅作用力，解釋磁場點樣可以令等離子體唔撞向器壁。（3 分）",
+    "answer_en": "(a)\n- $3\\ \\mathrm{h} = 3 \\times 3600 = 10\\,800\\ \\mathrm{s}$. Remaining time $= 11\\,339 - 10\\,800 = 539\\ \\mathrm{s}$. (1M)\n- $539\\ \\mathrm{s} = 8 \\times 60 + 59 = 8\\ \\mathrm{min}\\ 59\\ \\mathrm{s}$, so $11\\,339\\ \\mathrm{s} = 3\\ \\mathrm{h}\\ 8\\ \\mathrm{min}\\ 59\\ \\mathrm{s}$, which is approximately $3\\ \\mathrm{h}\\ 9\\ \\mathrm{min}$. (1A)\n\n(b)\n- Ratio $= \\dfrac{11\\,339}{1\\,337}$ (1M)\n- $= 8.48$ (3 s.f.) (1A)\n\n(c)\n- $0.9\\ \\mathrm{keV} = 900\\ \\mathrm{eV} = 900 \\times 1.60 \\times 10^{-19} = 1.44 \\times 10^{-16}\\ \\mathrm{J}$ (1M)\n- $T = \\dfrac{kT}{k} = \\dfrac{1.44 \\times 10^{-16}}{1.38 \\times 10^{-23}}$ (1M)\n- $T = 1.04 \\times 10^{7}\\ \\mathrm{K}$ (1A)\n\n(d)\n- Mass of reactants $= 2.014102 + 3.016049 = 5.030151\\ \\mathrm{u}$; mass of products $= 4.002602 + 1.008665 = 5.011267\\ \\mathrm{u}$. (1M)\n- Mass defect $\\Delta m = 5.030151 - 5.011267 = 0.018884\\ \\mathrm{u}$ (1M)\n- $E = 0.018884 \\times 931 \\approx 17.6\\ \\mathrm{MeV}$ (1A)\n\n(e)\n- Both nuclei are positively charged, so they repel each other. They need very high kinetic energy, and hence a very high temperature, to get close enough for the nuclear force to bind them. (1)\n- The HH70 plasma was at about 10 million °C, while a commercial fusion power plant is expected to need above 100 million °C, so this run is still well below that temperature. (1)\n\n(f)\n- A charged particle moving in a magnetic field experiences a magnetic force $F = qvB\\sin\\theta$, perpendicular to both its velocity and the magnetic field. (1)\n- If the velocity is perpendicular to the field, the particle moves in a circle; if it also has a component parallel to the field, it moves in a helix around a magnetic field line. (1)\n- The plasma particles are therefore guided along the field lines and can be kept away from the walls. (1)",
+    "answer_zh": "(a)\n- $3\\ \\mathrm{h} = 3 \\times 3600 = 10\\,800\\ \\mathrm{s}$。餘下時間 $= 11\\,339 - 10\\,800 = 539\\ \\mathrm{s}$。（1M）\n- $539\\ \\mathrm{s} = 8 \\times 60 + 59 = 8\\ \\mathrm{min}\\ 59\\ \\mathrm{s}$，所以 $11\\,339\\ \\mathrm{s} = 3\\ \\mathrm{h}\\ 8\\ \\mathrm{min}\\ 59\\ \\mathrm{s}$，約為 $3\\ \\mathrm{h}\\ 9\\ \\mathrm{min}$。（1A）\n\n(b)\n- 倍數 $= \\dfrac{11\\,339}{1\\,337}$（1M）\n- $= 8.48$（3 位有效數字）（1A）\n\n(c)\n- $0.9\\ \\mathrm{keV} = 900\\ \\mathrm{eV} = 900 \\times 1.60 \\times 10^{-19} = 1.44 \\times 10^{-16}\\ \\mathrm{J}$（1M）\n- $T = \\dfrac{kT}{k} = \\dfrac{1.44 \\times 10^{-16}}{1.38 \\times 10^{-23}}$（1M）\n- $T = 1.04 \\times 10^{7}\\ \\mathrm{K}$（1A）\n\n(d)\n- 反應物質量 $= 2.014102 + 3.016049 = 5.030151\\ \\mathrm{u}$；生成物質量 $= 4.002602 + 1.008665 = 5.011267\\ \\mathrm{u}$。（1M）\n- 質量虧損 $\\Delta m = 5.030151 - 5.011267 = 0.018884\\ \\mathrm{u}$（1M）\n- $E = 0.018884 \\times 931 \\approx 17.6\\ \\mathrm{MeV}$（1A）\n\n(e)\n- 兩個原子核都帶正電，所以互相排斥。佢哋需要非常高嘅動能，亦即非常高嘅溫度，先可以接近到核力把佢哋束縛埋一齊。（1）\n- HH70 嘅等離子體約 1000 萬 °C，而商業聚變電廠預計需要高過 1 億 °C，所以今次運行仍然遠低過所需溫度。（1）\n\n(f)\n- 喺磁場中運動嘅帶電粒子受到磁力 $F = qvB\\sin\\theta$，方向同時垂直於速度同磁場。（1）\n- 若速度垂直於磁場，粒子作圓周運動；若仲有平行於磁場嘅速度分量，粒子就沿磁場線作螺旋運動。（1）\n- 因此等離子體粒子被引導沿磁場線運動，可以遠離器壁。（1）"
+  }
+}
