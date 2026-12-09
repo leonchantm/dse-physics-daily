@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-10",
+  "news": [
+    {
+      "title": "激光衝擊實驗：鑽石被壓縮至 1.6 TPa、喺 14,000 K 熔化，熔化曲線喺約 830 GPa、7,200 K 出現轉折，同預測咗 40 年嘅 BC8 碳相容",
+      "summary": "孫亮（Liang Sun）、陳波（Bo Chen）等團隊，12 月 9 日由 EurekAlert 發布、研究刊於《The Innovation》：用中國 SG-III 原型激光裝置，向 [100] 取向嘅單晶鑽石發射六次激光衝擊，把鑽石壓縮至 1.6 TPa（1.6 萬億帕斯卡），並喺 14,000 K 熔化；報道指呢個壓強大約係地心壓強嘅四倍。每次用波長 351 nm、能量約 6 kJ 嘅脈衝，驅動平面、逐漸衰減嘅衝擊波，並同時記錄衝擊波速度、熱輻射同反射率；分析範圍由 0.6 至 1.6 TPa。衝擊波速度由 20.5 km/s 升至 24.4 km/s 以上時，反射率由約 1% 升至約 40%，顯示形成金屬性液體。喺 700 至 830 GPa 之間，壓強上升時溫度反而下降，描出鑽石熔化曲線嘅負斜率；超過 830 GPa 之後，斜率變為 3.66 ± 0.14 K/GPa，接近 BC8 熔化嘅預測值約 3 K/GPa。因此數據同鑽石、BC8 同液態碳共存嘅三相點（約 830 GPa、7,200 K）相容。作者推算三相點處鑽石、液體同 BC8 嘅密度分別為 6.28、6.61 同 6.95 g/cm³，由鑽石轉成 BC8 體積收縮約 9.6%，同預測約 10% 接近。BC8 係 1980 年代按硅、鍺類比提出嘅碳結構。不過呢次證據屬熱力學性質，冇記錄到 BC8 嘅衍射圖案，作者形容數據係「相容」而唔係證明；下一步要用原位 X 射線衍射確認結構。結果有助了解富碳超級地球內部，以及慣性約束聚變靶丸中用作燒蝕層嘅鑽石。",
+      "topic": "熱和氣體（熔化、物態變化、溫度、壓強）、波動（激光、紫外線）",
+      "source_name": "EurekAlert! / The Innovation",
+      "source_url": "https://www.eurekalert.org/news-releases/1155162",
+      "source_date": "9/12",
+      "links": [
+        {
+          "label": "The Innovation paper",
+          "url": "https://doi.org/10.1016/j.xinn.2026.101572"
+        }
+      ]
+    },
+    {
+      "title": "NASA 錢德拉 X 射線天文台：確認早期宇宙最緊密嘅超大質量黑洞對 MG B2016+112，兩者相距只有 570 光年",
+      "summary": "NASA 12 月 9 日公布，天文學家用錢德拉 X 射線天文台，搵到早期宇宙中已確認、相距最接近嘅一對超大質量黑洞嘅直接證據。系統叫 MG B2016+112，兩個黑洞相距只有 570 光年（論文寫 175 pc），係宇宙大約 20 億歲嗰個距離上，已確認黑洞對之中最細嘅間距。咁遠而又咁近嘅一對，單靠望遠鏡本身分唔開，要靠前景大質量天體造成嘅引力透鏡，把光源放大並分成多個像。2021 年團隊曾報告系統有兩個 X 射線源，但第二個有可能只係已知黑洞被放大嘅噴流。今次更深嘅錢德拉數據顯示，第二個源嘅 X 射線只能用一個被氣體嚴重遮蔽嘅第二個超大質量黑洞解釋；配合甚大望遠鏡 MUSE 嘅數據，確定有兩個正在增長嘅超大質量黑洞靠得好近。團隊認為兩個各有超大質量黑洞嘅大星系曾經碰撞合併，周圍恆星同氣體嘅引力再把兩個黑洞拉近。MUSE 分析顯示，兩個黑洞各自至少有一千萬個太陽質量。不過兩者仍未互相受引力束縛，要相距遠細過 100 光年先較可能鎖住並繼續螺旋靠近；之後可能發出引力波，最終合併，呢個過程可能要約 20 億年。",
+      "topic": "力和運動（萬有引力）、天文學和航天科學（黑洞、引力透鏡）",
+      "source_name": "NASA Science",
+      "source_url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+      "source_date": "9/12",
+      "links": [
+        {
+          "label": "The Astrophysical Journal（錢德拉數據）",
+          "url": "https://doi.org/10.3847/1538-4357/aeaed4"
+        },
+        {
+          "label": "The Astrophysical Journal Letters（MUSE 數據）",
+          "url": "https://doi.org/10.3847/2041-8213/aec41d"
+        }
+      ]
+    },
+    {
+      "title": "亞利桑那大學／西北大學：用連續波激光同普通 CMOS 相機，重組出皮秒級「合成光脈衝」，毋須真係發出短脈衝",
+      "summary": "亞利桑那大學 Florian Willomitzer 團隊聯同西北大學，12 月 9 日由 phys.org 報道，研究刊於《eLight》：發展出一種計算成像技術，可以顯示光點樣喺場景中傳播，包括穿過人體組織或霧等散射介質。傳統「飛行中的光」方法要用極高速相機，精準配合一個極短激光脈衝，設備昂貴，而且短脈衝太強時可能改變甚至損壞樣本。新方法只用好似激光筆咁嘅低強度連續波激光，配合智能手機常見嘅 CMOS 相機；激光保持長開，相機喺一系列稍為唔同嘅波長（顏色）下影相。電腦把兩個波長稍有差別嘅光波組合，形成波長長好多嘅「合成波長」，較唔容易被散射擾亂；再把幾個合成波疊加，就由數據砌出一個虛擬嘅光脈衝。呢個「合成脈衝」同真正脈衝以相同速度、沿相同路徑前進。實驗做到皮秒級時間分辨：1 皮秒即一萬億分之一秒，光喺呢段時間行 300 微米，大約一粒鹽咁闊。示範圖中，合成脈衝喺 3 ps 碰到兔子雕像個鼻，60 ps 開始越過雕像，140 ps 差不多離開視野。另一個好處係收集數據之後，仍然可以改變脈衝喺時間同空間上嘅形狀，毋須重新量度。團隊正研究用嚟影深入皮膚嘅非黑色素瘤皮膚癌，以及穿過湍流空氣或霧影遠處物件。",
+      "topic": "波動（光的傳播、光速、波長）",
+      "source_name": "University of Arizona / phys.org",
+      "source_url": "https://phys.org/news/2026-12-virtually-pulses-peer-tissue-fog.html",
+      "source_date": "9/12",
+      "links": [
+        {
+          "label": "eLight paper",
+          "url": "https://doi.org/10.1186/s43593-026-00144-x"
+        }
+      ]
+    },
+    {
+      "title": "立陶宛物理科學與技術中心：超短激光脈衝配合氧氣退火，喺六方氮化硼預先選定位置造出近紅外單光子源，波長最長至 1 μm",
+      "summary": "立陶宛物理科學與技術中心（FTMC）量子光電子組 Tadas Paulauskas 團隊，12 月 9 日由 phys.org 報道，研究刊於《2D Materials》：首次示範可以喺六方氮化硼（hBN）預先選定嘅位置，造出近紅外單光子源。hBN 係二維材料，入面某些原子缺陷即使喺室溫都可以發出單粒光子，唔使複雜冷卻系統；單光子源係量子通訊（例如量子密鑰分發）嘅關鍵元件。近紅外光適合長距離通訊，亦係量子記憶體運作嘅波段。以往 hBN 入面嘅近紅外發射體只會喺隨機位置出現，難以放入光子線路、諧振器或波導。團隊先用超短激光脈衝喺晶體上刻出一排點，再喺氧氣氛中高溫退火，形成所需發射體。之前同一激光刻寫程序配合氬氣退火，主要產生可見光發射體；即係激光決定位置，退火環境決定發光波段。氧氣退火後，激光改寫過嘅位置出現新發光中心，窄譜線延伸至波長最長 1 μm，光子關聯量度確認佢哋發出單粒光子而唔係普通一束光。團隊認為發射體源自含氧嘅原子缺陷複合體。",
+      "topic": "原子世界（光子、缺陷發光）、波動（電磁波譜：近紅外線）",
+      "source_name": "FTMC / phys.org",
+      "source_url": "https://phys.org/news/2026-12-nir-photon-sources-preselected-quantum.html",
+      "source_date": "9/12",
+      "links": [
+        {
+          "label": "2D Materials paper",
+          "url": "https://doi.org/10.1088/2053-1583/aec56f"
+        }
+      ]
+    },
+    {
+      "title": "加州大學伯克利分校：建議把光學原子鐘放上相距約 1000 萬公里嘅成對衛星，偵測分赫引力波",
+      "summary": "加州大學伯克利分校博士後研究員 Dhruva Ganapathy 同副教授 Shimon Kolkowitz 等，12 月 9 日刊於《Physical Review D》，同日由 Berkeley News 報道：提出把光學原子鐘放上成對、繞太陽運行嘅衛星，組成新嘅引力波天文台。引力波係黑洞或中子星合併時產生嘅時空漣漪。微波原子鐘用銫原子嘅微波躍遷，仍用來定義秒，精確度達 10¹⁶ 分之一；光學原子鐘改用鍶、鐿或鎦等中性原子嘅可見光躍遷，目前最好嘅精確度達 19 位數字。方案中兩顆衛星相距約 1000 萬公里，對波長短過呢段距離、頻率屬分赫（約每秒十分之一週期）嘅引力波最敏感。呢個頻段介乎地面干涉儀 LIGO 同計劃中嘅太空干涉儀 LISA 之間，對應緻密星合併較早、較慢嘅階段，或者質量約為太陽 1000 至 2000 倍嘅中等質量黑洞合併。每顆衛星嘅鐘用三維光晶格困住約一千萬粒鍶-87 原子。兩顆衛星互相持續發送激光，接收一方把激光同自己嘅原子譜線比較；衛星間距離改變會令激光頻率偏移，量度被激發嘅原子比例就可以推算頻率偏移同引力波幅度，而且激光本身嘅雜訊可以互相抵消，精確度達到偵測引力波所需嘅 10⁻²⁰ 至 10⁻²¹ 水平。若能喺分赫頻段提早見到訊號，或者可以提前三星期通知其他望遠鏡指向合併位置；而家 LIGO 見到事件後，往往要幾分鐘後先通知。作者承認方案仍屬設計初期，太空中無法人手調校脆弱嘅光學鐘，實驗室目前亦只困到數萬粒原子，距離數千萬粒仍有距離。",
+      "topic": "原子世界（原子躍遷、原子鐘）、波動（頻率、干涉）",
+      "source_name": "UC Berkeley / Physical Review D",
+      "source_url": "https://news.berkeley.edu/2026/12/09/the-time-is-ripe-for-a-new-type-of-gravitational-wave-detector-space-based-atomic-clocks/",
+      "source_date": "9/12",
+      "links": [
+        {
+          "label": "Physical Review D paper",
+          "url": "https://doi.org/10.1103/xr78-l2zs"
+        }
+      ]
+    }
+  ],
+  "question": {
+    "based_on": 1,
+    "topic": "heat",
+    "story": "激光衝擊實驗：鑽石被壓縮至 1.6 TPa、喺 14,000 K 熔化，熔化曲線喺約 830 GPa、7,200 K 出現轉折，同預測咗 40 年嘅 BC8 碳相容",
+    "question_en": "Researchers used laser-driven shocks to compress and melt diamond. Pulses of wavelength $351\\ \\mathrm{nm}$ drove a shock into a diamond crystal. The diamond was squeezed to a pressure of $1.6\\ \\mathrm{TPa}$ and melted at $14\\,000\\ \\mathrm{K}$. The melting curve has a kink near $830\\ \\mathrm{GPa}$ and $7\\,200\\ \\mathrm{K}$. This point is compatible with a triple point at which diamond, a predicted form of carbon called BC8, and liquid carbon coexist. At this point, the densities of diamond and BC8 were estimated to be $6.28\\ \\mathrm{g\\ cm^{-3}}$ and $6.95\\ \\mathrm{g\\ cm^{-3}}$.\n\nGiven:\n- $c = 3.00 \\times 10^{8}\\ \\mathrm{m\\ s^{-1}}$\n- atmospheric pressure $= 1.01 \\times 10^{5}\\ \\mathrm{Pa}$\n- $1\\ \\mathrm{TPa} = 10^{12}\\ \\mathrm{Pa}$\n- $1\\ \\mathrm{GPa} = 10^{9}\\ \\mathrm{Pa}$\n- $0^{\\circ}\\mathrm{C} = 273\\ \\mathrm{K}$\n- $1\\ \\mathrm{nm} = 10^{-9}\\ \\mathrm{m}$\n\n(a) Express $1.6\\ \\mathrm{TPa}$ in Pa. Calculate how many times this pressure is the atmospheric pressure. (3 marks)\n\n(b) Express $830\\ \\mathrm{GPa}$ in Pa. Calculate how many times $1.6\\ \\mathrm{TPa}$ is $830\\ \\mathrm{GPa}$. (2 marks)\n\n(c) The kelvin temperature $T$ and the Celsius temperature $\\theta$ are related by $T = \\theta + 273$. Convert $14\\,000\\ \\mathrm{K}$ and $7\\,200\\ \\mathrm{K}$ to $^{\\circ}\\mathrm{C}$. (2 marks)\n\n(d) Calculate the frequency of the laser light of wavelength $351\\ \\mathrm{nm}$. State the region of the electromagnetic spectrum to which this wavelength belongs. (3 marks)\n\n(e) For the same mass of carbon, show that changing from diamond to BC8 at the stated densities corresponds to a decrease in volume of about $9.6\\%$. (3 marks)\n\n(f) Explain, in terms of the arrangement and motion of particles, the difference between solid diamond and liquid carbon. (2 marks)",
+    "question_zh": "研究人員用激光驅動嘅衝擊波，把鑽石壓縮並熔化。波長 $351\\ \\mathrm{nm}$ 嘅脈衝喺鑽石晶體入面驅動衝擊波。鑽石被壓縮至壓強 $1.6\\ \\mathrm{TPa}$，並喺 $14\\,000\\ \\mathrm{K}$ 熔化。熔化曲線喺約 $830\\ \\mathrm{GPa}$ 同 $7\\,200\\ \\mathrm{K}$ 出現轉折。呢點同鑽石、一種預測中嘅碳形態 BC8，以及液態碳共存嘅三相點相容。喺呢點，鑽石同 BC8 嘅密度估計分別為 $6.28\\ \\mathrm{g\\ cm^{-3}}$ 同 $6.95\\ \\mathrm{g\\ cm^{-3}}$。\n\n已知：\n- $c = 3.00 \\times 10^{8}\\ \\mathrm{m\\ s^{-1}}$\n- 大氣壓強 $= 1.01 \\times 10^{5}\\ \\mathrm{Pa}$\n- $1\\ \\mathrm{TPa} = 10^{12}\\ \\mathrm{Pa}$\n- $1\\ \\mathrm{GPa} = 10^{9}\\ \\mathrm{Pa}$\n- $0^{\\circ}\\mathrm{C} = 273\\ \\mathrm{K}$\n- $1\\ \\mathrm{nm} = 10^{-9}\\ \\mathrm{m}$\n\n(a) 把 $1.6\\ \\mathrm{TPa}$ 以 Pa 表示。計算呢個壓強係大氣壓強嘅幾多倍。（3 分）\n\n(b) 把 $830\\ \\mathrm{GPa}$ 以 Pa 表示。計算 $1.6\\ \\mathrm{TPa}$ 係 $830\\ \\mathrm{GPa}$ 嘅幾多倍。（2 分）\n\n(c) 開爾文溫度 $T$ 同攝氏溫度 $\\theta$ 嘅關係係 $T = \\theta + 273$。把 $14\\,000\\ \\mathrm{K}$ 同 $7\\,200\\ \\mathrm{K}$ 換算成 $^{\\circ}\\mathrm{C}$。（2 分）\n\n(d) 計算波長 $351\\ \\mathrm{nm}$ 嘅激光頻率。指出呢個波長屬於電磁波譜邊一個區域。（3 分）\n\n(e) 對同一質量嘅碳，證明喺上述密度下，由鑽石轉成 BC8 對應體積減少約 $9.6\\%$。（3 分）\n\n(f) 利用粒子嘅排列同運動，解釋固態鑽石同液態碳嘅分別。（2 分）",
+    "answer_en": "(a)\n- $1.6\\ \\mathrm{TPa} = 1.6 \\times 10^{12}\\ \\mathrm{Pa}$ (1M)\n- Ratio $= \\dfrac{1.6 \\times 10^{12}}{1.01 \\times 10^{5}}$ (1M)\n- $= 1.58 \\times 10^{7}$ (1A)\n\n(b)\n- $830\\ \\mathrm{GPa} = 8.30 \\times 10^{11}\\ \\mathrm{Pa}$ (1M)\n- $\\dfrac{1.6 \\times 10^{12}}{8.30 \\times 10^{11}} = 1.93$ (1A)\n\n(c)\n- $14\\,000 - 273 = 13\\,727^{\\circ}\\mathrm{C}$ (1A)\n- $7\\,200 - 273 = 6\\,927^{\\circ}\\mathrm{C}$ (1A)\n\n(d)\n- $f = \\dfrac{c}{\\lambda} = \\dfrac{3.00 \\times 10^{8}}{351 \\times 10^{-9}}$ (1M)\n- $= 8.55 \\times 10^{14}\\ \\mathrm{Hz}$ (1A)\n- Ultraviolet (1A)\n\n(e)\n- For the same mass, $V \\propto \\dfrac{1}{\\rho}$, so $\\dfrac{V_{\\mathrm{BC8}}}{V_{\\mathrm{diamond}}} = \\dfrac{6.28}{6.95}$ (1M)\n- $= 0.904$ (1M)\n- Percentage decrease $= (1 - 0.904) \\times 100\\% = 9.6\\%$ (1A)\n\n(f)\n- In solid diamond, the particles are closely packed in a regular arrangement and only vibrate about fixed positions. (1)\n- In liquid carbon, the particles are still close together but can move past one another. (1)",
+    "answer_zh": "(a)\n- $1.6\\ \\mathrm{TPa} = 1.6 \\times 10^{12}\\ \\mathrm{Pa}$（1M）\n- 倍數 $= \\dfrac{1.6 \\times 10^{12}}{1.01 \\times 10^{5}}$（1M）\n- $= 1.58 \\times 10^{7}$（1A）\n\n(b)\n- $830\\ \\mathrm{GPa} = 8.30 \\times 10^{11}\\ \\mathrm{Pa}$（1M）\n- $\\dfrac{1.6 \\times 10^{12}}{8.30 \\times 10^{11}} = 1.93$（1A）\n\n(c)\n- $14\\,000 - 273 = 13\\,727^{\\circ}\\mathrm{C}$（1A）\n- $7\\,200 - 273 = 6\\,927^{\\circ}\\mathrm{C}$（1A）\n\n(d)\n- $f = \\dfrac{c}{\\lambda} = \\dfrac{3.00 \\times 10^{8}}{351 \\times 10^{-9}}$（1M）\n- $= 8.55 \\times 10^{14}\\ \\mathrm{Hz}$（1A）\n- 紫外線（1A）\n\n(e)\n- 同一質量下，$V \\propto \\dfrac{1}{\\rho}$，所以 $\\dfrac{V_{\\mathrm{BC8}}}{V_{\\mathrm{diamond}}} = \\dfrac{6.28}{6.95}$（1M）\n- $= 0.904$（1M）\n- 體積減少百分比 $= (1 - 0.904) \\times 100\\% = 9.6\\%$（1A）\n\n(f)\n- 固態鑽石中，粒子緊密而有規則地排列，只喺固定位置附近振動。（1）\n- 液態碳中，粒子仍然好接近，但可以互相滑過。（1）"
+  }
+}
