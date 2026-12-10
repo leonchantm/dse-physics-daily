@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-11",
+  "news": [
+    {
+      "title": "ETH Zurich／東北大學／Technion 等：用阿秒干涉術追蹤水、乙醇同鹽溶液入面電子嘅最初運動，水中光子能量每高 1 eV，發光遲約 124 as",
+      "summary": "由 ETH Zurich、東北大學、以色列 Technion、馬普物質結構與動力學研究所（MPSD）等組成嘅國際團隊，12 月 10 日由 Nanowerk 報道，研究刊於《Nature》：用阿秒干涉術追蹤水、乙醇同鹽溶液入面電子被光釋放之後最初一刻嘅運動。1 阿秒（as）即 10⁻¹⁸ 秒。團隊用高次諧波光譜：強烈而極短嘅激光脈衝把電子暫時拉離分子、加速，再推返分子；電子返回時以光嘅形式釋放能量，光嘅頻率係激光頻率嘅好多倍，可達極紫外波段。每種「顏色」對應電子離開分子一段稍為唔同嘅時間，所以發出嘅光好似自帶秒錶。第一種方法：ETH Zurich 把激光脈衝聚焦喺約 1 μm 厚嘅液體薄片，再加入一束頻率兩倍嘅弱激光，以阿秒精度改變兩個脈衝之間嘅時間差，從而判斷電子幾時返回。結果能量較高嘅光較遲發出：水中光子能量每增加 1 eV 遲約 124 as，乙醇中約 208 as；液態水嘅量子模擬預測約 125 as/eV。液態乙醇隨光子能量嘅時間變化，比氣態乙醇大三倍以上。第二種方法用普通食鹽：鹽水中水分子同溶解嘅氯離子都會發光，兩束光互相干涉，喺某個鹽濃度下，某一種顏色幾乎完全抵消。由此得出約 113 as/eV，同雙色激光方法接近。把氯離子換成溴離子或碘離子，干涉極小值移向較低光子能量；改變正離子就冇影響。兩組量度顯示，唔同顏色主要反映電子離開後返回之前走咗幾耐。雖然液體分子密集而雜亂，水分子同溶解離子發出嘅光仍保持清楚嘅相位關係，作者比喻好似消噪耳機咁互相抵消。",
+      "topic": "波動（干涉、頻率、極紫外線）、原子世界（電子運動、光子）",
+      "source_name": "Tohoku University / Nanowerk",
+      "source_url": "https://www.nanowerk.com/nanotechnology-news3/newsid=70770.php",
+      "source_date": "10/12",
+      "links": [
+        {
+          "label": "Nature paper",
+          "url": "https://doi.org/10.1038/s41586-026-11387-6"
+        }
+      ]
+    },
+    {
+      "title": "馬克斯·普朗克多學科科學研究所／哥廷根大學，以及維也納工業大學：兩個團隊分別首次做到自由電子同佢發出嘅光子之間嘅量子糾纏",
+      "summary": "德國馬克斯·普朗克多學科科學研究所同哥廷根大學 Claus Ropers 領導嘅團隊，12 月 9 日發布新聞稿，研究刊於《Nature Physics》；維也納工業大學 Philipp Haslinger 團隊亦喺同一期刊發表另一篇，用唔同方法得到同樣結果，phys.org 12 月 10 日報道。以前已經證明束縛喺原子或固體入面嘅電子可以同光子糾纏，但喺電子顯微鏡真空中飛行嘅自由電子，一直未有呢個證明。哥廷根團隊用電子顯微鏡，把 80 keV 電子束穿過幼細光柵，令每個電子處於兩條路徑嘅量子疊加，即同時沿光纖尖端一個鍍金屬玻璃納米棱鏡嘅兩面飛行。電子掠過棱鏡時發出「過渡輻射」光子；棱鏡兩面傾斜方向相反，所以電子行邊條路徑，決定光子偏振向邊個方向轉。由於電子兩條路徑都有份，電子路徑同光子偏振就連埋一齊，組成一個雙量子位元狀態。團隊用量子態層析重組共同狀態：量得嘅保真度係 0.543，高過證明糾纏嘅門檻 0.5，超出 5 個標準差；另一項 Peres–Horodecki 判據超出 7 個標準差以上。維也納團隊借用量子光學嘅「鬼成像」：把電子射過薄硅膜，部分電子發出光子，總動量守恆，所以光子斜向右，電子就斜向左，反之亦然。光子射向一個細掩模，部分位置透過、部分吸收，由單像素探測器記錄到達時間；電子從未接觸掩模，但量度電子就可以重組掩模嘅影像。團隊分別量度位置關聯同動量關聯，兩者合共比非糾纏量子態容許嘅極限精確大約兩倍，糾纏訊號超出經典界限 24 個標準差以上。研究人員希望將來用糾纏嘅電子同光子，喺較低電子劑量下從脆弱樣本取得更多資料，減少電子束損傷。",
+      "topic": "原子世界（光子、量子糾纏）、波動（偏振、干涉）、電和磁（電子）",
+      "source_name": "Max Planck Institute / TU Wien / phys.org",
+      "source_url": "https://phys.org/news/2026-12-electron-microscope-images-electrons-quantum.html",
+      "source_date": "10/12",
+      "links": [
+        {
+          "label": "Max Planck 新聞稿（哥廷根團隊）",
+          "url": "https://www.mpinat.mpg.de/5383807/pr_2622"
+        },
+        {
+          "label": "Nature Physics（哥廷根團隊）",
+          "url": "https://doi.org/10.1038/s41567-026-03508-9"
+        },
+        {
+          "label": "Nature Physics（維也納團隊）",
+          "url": "https://doi.org/10.1038/s41567-026-03506-x"
+        }
+      ]
+    },
+    {
+      "title": "傑佛遜實驗室：鈮錫鍍膜超導射頻腔把電子束加速至 7.1 MeV，工作溫度 4.3 K，能源效率約為以往嘅 3 倍",
+      "summary": "美國維珍尼亞州托馬斯·傑佛遜國家加速器實驗室（Jefferson Lab）團隊，12 月 10 日由美國物理學會《Physics》報道，研究刊於《Physical Review Letters》：示範一個可以把電子束加速至 7.1 MeV 嘅裝置，而且工作溫度較高、效率較好。粒子加速器廣泛用於科研、醫學同工業，但運行需要大量能源同昂貴嘅冷卻系統。裝置由一對超導射頻諧振腔組成，即用電磁場加速帶電粒子嘅特製金屬腔。腔內壁鍍上一層薄鈮錫合金（Nb₃Sn），代替加速器常用嘅純鈮。用呢種合金，裝置可以喺 4.3 K 運行，而純鈮需要 2 K。工作溫度較高，就可以用較簡單、較平嘅冷卻系統，取代複雜昂貴嘅系統；能源效率亦提高約 3 倍。論文題目指出，呢次係首次用鈮錫超導射頻低溫模組，以連續波方式把電子束加速至 7.1 MeV。研究人員表示，已經用呢個裝置加速嘅電子束，研發一種醫療用途嘅先進探測器。團隊認為呢項示範為下一代粒子加速器開路，可用於基礎科研，以及生產清潔核能、電腦晶片同醫用同位素。",
+      "topic": "能量和能源的使用（能源效率）、電和磁（加速帶電粒子）、放射現象和核能（MeV、醫用同位素）",
+      "source_name": "Jefferson Lab / APS Physics",
+      "source_url": "https://physics.aps.org/articles/v19/s162",
+      "source_date": "10/12"
+    },
+    {
+      "title": "西南研究院：NASA PUNCH 任務發布首批太陽風三維影像，用偏振陽光把比銀河暗 1000 倍嘅太陽風顯示出來",
+      "summary": "美國西南研究院（SwRI）12 月 9 日公布，並於 12 月 10 日由 phys.org 報道：NASA 嘅 PUNCH 任務（全名 Polarimeter to Unify the Corona and Heliosphere，即「統一日冕與太陽圈偏振儀」）發布首批太陽風三維影像。太陽風係由太陽外層大氣（日冕）流出、充滿太陽系嘅帶電粒子流，比銀河暗 1000 倍，好難直接影到。PUNCH 由四顆小型衛星組成，一齊當作一部廣角成像儀，每四分鐘拍攝一次內太陽系，視場 90 度，捕捉太陽風散射嘅微弱陽光。團隊利用呢啲散射光嘅偏振：上色影片中，湖水綠代表偏振強、接近二維影像平面嘅太陽風結構；橙色代表偏振較弱、伸向影像前方或後方嘅結構。影片涵蓋由 2025 年 9 月開始嘅 40 日，見到靜止嘅「尖刺狀」太陽風噴流，同捲曲嘅日冕物質拋射，向各個方向離開太陽。首席研究員 Craig DeForest 形容日冕唔係局限喺一個平面，而好似海膽，向三維各個方向伸出尖刺。每一格影片由四艘太空船收集嘅 12 幅影像合成，地面團隊把影像對齊，再減去比太陽風本身亮幾百倍嘅天空背景。PUNCH 至今已產生超過 250 萬格相機影像，平均每 17 秒一格；喺 4,000 × 4,000 像素嘅視場中，影像對齊準確至 1/25 像素。團隊會用三維資料改善太空天氣預測，因為日冕物質拋射等太陽事件可以影響太空科技同太空人安全。",
+      "topic": "波動（偏振、光的散射）、電和磁（帶電粒子）、天文學和航天科學（太陽）",
+      "source_name": "Southwest Research Institute",
+      "source_url": "https://www.swri.org/newsroom/press-releases/swri-scientists-release-first-3d-images-of-the-solar-wind-nasas-punch-mission",
+      "source_date": "9/12",
+      "links": [
+        {
+          "label": "phys.org 報道",
+          "url": "https://phys.org/news/2026-12-scientists-3d-images-solar-nasa.html"
+        }
+      ]
+    },
+    {
+      "title": "歐洲南方天文台／ALMA：宇宙只有 7 億歲時已「死亡」嘅星系 RUBIES-UDS-QG-z7，周圍仍有巨大氣體雲，範圍比星系恆星延伸遠約 40 倍",
+      "summary": "丹麥宇宙黎明中心同丹麥技術大學太空中心 Francesco Valentino 領導嘅團隊，12 月 10 日由歐洲南方天文台（ESO）公布，研究獲《Astronomy & Astrophysics》接受：用阿塔卡馬大型毫米／次毫米波陣列（ALMA）發現，一個喺宇宙仍年輕時已停止形成恆星嘅星系，仍然有大量氣體。星系 RUBIES-UDS-QG-z7 喺 2024 年發現，我哋見到嘅係宇宙只有 7 億歲、即現時年齡 5% 時嘅樣貌，係至今發現最年輕（最早）嘅「死亡」星系。佢形成之後短時間內迅速變得非常大質量，之後神秘地停止形成恆星。新觀測顯示氣體儲備相當多，但大部分唔喺星系本身，而係喺周圍一個巨大氣體雲入面，延伸範圍比星系嘅恆星遠約 40 倍。ALMA 亦見到雲中氣體正在離開星系，顯示有嘢把它推出去；詹姆斯·韋伯太空望遠鏡較早嘅觀測已有類似跡象。研究人員 Antonio Pensabene 指出，其中一個嫌疑係星系中央嘅超大質量黑洞，可能曾經把大部分氣體向外吹走。團隊比喻，好似一間堆滿柴嘅房間入面，火竟然熄咗。遙遠星系以前都發現過大型氣體儲備，但從未喺咁遙遠嘅「死亡」星系見過。團隊認為氣體未必永遠離開，唔大可能逃離星系引力，可能會跌返入去，令星系再次形成恆星。",
+      "topic": "天文學和航天科學（星系演化、黑洞）、力和運動（萬有引力）、波動（毫米波）",
+      "source_name": "ESO",
+      "source_url": "https://www.eso.org/public/news/eso2615/",
+      "source_date": "10/12",
+      "links": [
+        {
+          "label": "Astronomy & Astrophysics paper",
+          "url": "https://doi.org/10.1051/0004-6361/202661551"
+        }
+      ]
+    }
+  ],
+  "question": {
+    "based_on": 1,
+    "topic": "waves",
+    "story": "ETH Zurich／東北大學／Technion 等：用阿秒干涉術追蹤水、乙醇同鹽溶液入面電子嘅最初運動，水中光子能量每高 1 eV，發光遲約 124 as",
+    "question_en": "An international team used attosecond interferometry to track electrons in water, ethanol and salt solutions. An intense, ultrashort laser pulse briefly pulls an electron away from a molecule, accelerates it and then drives it back. When the electron returns, it releases its energy as light at many multiples of the laser frequency, reaching the extreme ultraviolet. Light of higher photon energy was emitted later. In water, the delay was about 124 attoseconds (as) for every additional electronvolt of photon energy. In ethanol, the corresponding delay was about 208 as per electronvolt. A second method used interference between light emitted by water molecules and light emitted by dissolved chloride ions, and gave about 113 as per electronvolt. The laser pulses were focused onto a sheet of liquid about $1\\ \\mu\\mathrm{m}$ thick.\n\nGiven:\n- $1\\ \\mathrm{as} = 10^{-18}\\ \\mathrm{s}$\n- $1\\ \\mu\\mathrm{m} = 10^{-6}\\ \\mathrm{m}$\n- $c = 3.00 \\times 10^{8}\\ \\mathrm{m\\ s^{-1}}$\n\n(a) Express $124\\ \\mathrm{as}$ and $208\\ \\mathrm{as}$ in seconds, in scientific notation. (2 marks)\n\n(b) Calculate how many times the ethanol value, $208\\ \\mathrm{as}$ per electronvolt, is the water value, $124\\ \\mathrm{as}$ per electronvolt. (2 marks)\n\n(c) Calculate the time taken for light to travel across the liquid sheet of thickness $1\\ \\mu\\mathrm{m}$. Show that this time is about 27 times $124\\ \\mathrm{as}$. (3 marks)\n\n(d) The photon energy of the emitted light increases by $3.0\\ \\mathrm{eV}$. Using the water value of $124\\ \\mathrm{as}$ per electronvolt, calculate the extra delay, in as and in s. (2 marks)\n\n(e) Taking $124\\ \\mathrm{as}$ per electronvolt as the reference, calculate the percentage difference between the two results for water, $124\\ \\mathrm{as}$ per electronvolt and $113\\ \\mathrm{as}$ per electronvolt. (2 marks)\n\n(f) Explain, in terms of interference, how the light emitted by the water molecules and the light emitted by the dissolved ions can cancel each other almost completely. (2 marks)",
+    "question_zh": "一個國際團隊用阿秒干涉術，追蹤水、乙醇同鹽溶液入面嘅電子。強烈而極短嘅激光脈衝把電子暫時拉離分子、加速，再推返分子。電子返回時以光嘅形式釋放能量，光嘅頻率係激光頻率嘅好多倍，可達極紫外波段。光子能量較高嘅光較遲發出。水中光子能量每增加 1 電子伏特（eV），延遲約 124 阿秒（as）；乙醇中相應嘅延遲約為每電子伏特 208 as。第二種方法利用水分子發出嘅光同溶解氯離子發出嘅光之間嘅干涉，得出約每電子伏特 113 as。激光脈衝聚焦喺一片厚約 $1\\ \\mu\\mathrm{m}$ 嘅液體薄片上。\n\n已知：\n- $1\\ \\mathrm{as} = 10^{-18}\\ \\mathrm{s}$\n- $1\\ \\mu\\mathrm{m} = 10^{-6}\\ \\mathrm{m}$\n- $c = 3.00 \\times 10^{8}\\ \\mathrm{m\\ s^{-1}}$\n\n(a) 把 $124\\ \\mathrm{as}$ 同 $208\\ \\mathrm{as}$ 以科學記數法用秒表示。（2 分）\n\n(b) 計算乙醇嘅數值（每電子伏特 $208\\ \\mathrm{as}$）係水嘅數值（每電子伏特 $124\\ \\mathrm{as}$）嘅幾多倍。（2 分）\n\n(c) 計算光穿過厚 $1\\ \\mu\\mathrm{m}$ 液體薄片所需嘅時間。證明呢段時間約為 $124\\ \\mathrm{as}$ 嘅 27 倍。（3 分）\n\n(d) 發出嘅光嘅光子能量增加 $3.0\\ \\mathrm{eV}$。用水嘅數值每電子伏特 $124\\ \\mathrm{as}$，計算額外延遲，分別以 as 同 s 表示。（2 分）\n\n(e) 以每電子伏特 $124\\ \\mathrm{as}$ 作參考，計算水嘅兩個結果（每電子伏特 $124\\ \\mathrm{as}$ 同每電子伏特 $113\\ \\mathrm{as}$）之間嘅相差百分比。（2 分）\n\n(f) 利用干涉，解釋水分子發出嘅光同溶解離子發出嘅光點解可以幾乎完全互相抵消。（2 分）",
+    "answer_en": "(a)\n- $124\\ \\mathrm{as} = 124 \\times 10^{-18}\\ \\mathrm{s} = 1.24 \\times 10^{-16}\\ \\mathrm{s}$ (1A)\n- $208\\ \\mathrm{as} = 208 \\times 10^{-18}\\ \\mathrm{s} = 2.08 \\times 10^{-16}\\ \\mathrm{s}$ (1A)\n\n(b)\n- Ratio $= \\dfrac{208}{124}$ (1M)\n- $= 1.68$ (1A)\n\n(c)\n- $t = \\dfrac{d}{c} = \\dfrac{1 \\times 10^{-6}}{3.00 \\times 10^{8}}$ (1M)\n- $= 3.33 \\times 10^{-15}\\ \\mathrm{s}$ (1A)\n- $\\dfrac{3.33 \\times 10^{-15}}{1.24 \\times 10^{-16}} = 26.9 \\approx 27$ (1A)\n\n(d)\n- Extra delay $= 3.0 \\times 124 = 372\\ \\mathrm{as}$ (1M)\n- $= 3.72 \\times 10^{-16}\\ \\mathrm{s}$ (1A)\n\n(e)\n- Percentage difference $= \\dfrac{124 - 113}{124} \\times 100\\%$ (1M)\n- $= 8.87\\%$ (1A)\n\n(f)\n- The two light waves have a phase difference of $180^{\\circ}$ (they are in antiphase), so a crest of one wave meets a trough of the other. (1)\n- Destructive interference occurs and the resultant amplitude is almost zero, so that colour is almost completely cancelled. (1)",
+    "answer_zh": "(a)\n- $124\\ \\mathrm{as} = 124 \\times 10^{-18}\\ \\mathrm{s} = 1.24 \\times 10^{-16}\\ \\mathrm{s}$（1A）\n- $208\\ \\mathrm{as} = 208 \\times 10^{-18}\\ \\mathrm{s} = 2.08 \\times 10^{-16}\\ \\mathrm{s}$（1A）\n\n(b)\n- 倍數 $= \\dfrac{208}{124}$（1M）\n- $= 1.68$（1A）\n\n(c)\n- $t = \\dfrac{d}{c} = \\dfrac{1 \\times 10^{-6}}{3.00 \\times 10^{8}}$（1M）\n- $= 3.33 \\times 10^{-15}\\ \\mathrm{s}$（1A）\n- $\\dfrac{3.33 \\times 10^{-15}}{1.24 \\times 10^{-16}} = 26.9 \\approx 27$（1A）\n\n(d)\n- 額外延遲 $= 3.0 \\times 124 = 372\\ \\mathrm{as}$（1M）\n- $= 3.72 \\times 10^{-16}\\ \\mathrm{s}$（1A）\n\n(e)\n- 相差百分比 $= \\dfrac{124 - 113}{124} \\times 100\\%$（1M）\n- $= 8.87\\%$（1A）\n\n(f)\n- 兩束光波嘅相位差係 $180^{\\circ}$（反相），即一束波嘅波峰遇上另一束波嘅波谷。（1）\n- 發生相消干涉，合成振幅接近零，所以嗰種顏色幾乎完全被抵消。（1）"
+  }
+}
