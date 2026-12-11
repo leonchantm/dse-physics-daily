@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-12",
+  "news": [
+    {
+      "title": "中國科學院上海硅酸鹽研究所／電子科技大學／新加坡國立大學：二氧化釩動態飽和吸收鏡喺 2.8 μm 調制深度達 93.2%，摻鉺中紅外光纖激光只需 0.944 W 泵浦功率，就發出 19 ns、6.31 μJ、峰值功率 332 W 嘅脈衝",
+      "summary": "中國科學院上海硅酸鹽研究所、電子科技大學同新加坡國立大學嘅研究團隊，12 月 9 日由 phys.org 報道，研究刊於 12 月 7 日《Nature Photonics》：研發出以二氧化釩（VO₂）為基礎嘅動態飽和吸收體，可以喺低泵浦功率下產生高能量、高峰值功率嘅中紅外激光脈衝。中紅外脈衝激光可用於分子光譜、生物醫學、環境監測同精密製造，但要同時做到高脈衝能量同高峰值功率並唔容易，細小、低功率嘅系統尤其困難。傳統飽和吸收體利用隨光強度改變嘅吸收嚟整形激光脈衝，但固定嘅電子能帶結構限制咗佢調制光嘅幅度。新概念容許電子能帶結構喺激光脈衝形成期間改變：腔內光強度增加時，VO₂ 發生由光熱驅動嘅絕緣體至金屬轉變，電子結構同光學性質隨之大幅改變；金屬相之後嘅飽和吸收，再加強 VO₂ 動態飽和吸收鏡嘅反射率調制，幫助調節脈衝嘅形成同發出。團隊優化多層光學結構，以加強干涉效應。結合動態相變、非線性飽和吸收同光學干涉，器件喺波長 2.8 μm 達到最大調制深度約 93.2%，明顯高過傳統飽和吸收體通常做到嘅水平；呢個係調制深度，唔係激光嘅能量效率。把呢面鏡裝入摻鉺中紅外光纖激光之後，只需 0.944 W 泵浦功率就做到被動調 Q，產生時長 19 ns、單脈衝能量 6.31 μJ、峰值功率 332 W 嘅脈衝。團隊亦造出一個電池供電嘅便攜中紅外脈衝激光原型，一次充電可以連續運作 4.57 小時，並喺戶外產生穩定脈衝。研究人員認為，呢個原理可以透過材料同結構設計延伸到其他波長。",
+      "topic": "波動（紅外線、電磁波譜、干涉）、原子世界（激光）、能量和能源的使用（功率、能量）",
+      "source_name": "Chinese Academy of Sciences / phys.org",
+      "source_url": "https://phys.org/news/2026-12-absorber-high-mid-infrared-lasers.html",
+      "source_date": "9/12",
+      "links": [
+        {
+          "label": "Nature Photonics paper",
+          "url": "https://doi.org/10.1038/s41566-026-02052-5"
+        }
+      ]
+    },
+    {
+      "title": "Realta Fusion：WHAM 磁鏡聚變裝置嘅平均離子能量超過 2 keV，報道指等離子體溫度超過 2300 萬 °C，獲美國能源部認證",
+      "summary": "美國 Realta Fusion 公司，12 月 11 日由美國核學會 Nuclear Newswire 報道：喺威斯康星高溫超導軸對稱磁鏡裝置（WHAM）入面，做到平均離子能量超過 2 千電子伏特（keV），呢個里程碑獲美國能源部認證。量度顯示 WHAM 嘅等離子體溫度超過 2300 萬 °C，公司嘅公布形容「比太陽中心更熱」。呢係首次有聚變公司用磁鏡技術示範離子能量高過 2 keV。WHAM 位於威斯康星大學麥迪遜分校物理科學實驗室，用高溫超導磁鐵產生嘅磁場約束等離子體，由威斯康星大學麥迪遜分校同該校衍生公司 Realta Fusion 以公私合作方式營運。確認 2 keV 結果嘅數據喺去年 7 月收集，其後由能源部審閱並接受；診斷包括磁通環、干涉術、光學湯姆遜散射同末端損失分析儀。公司表示，自首次收集呢批數據之後，已多次量到遠超 2 keV 嘅離子能量；相關論文尚未發表。呢個里程碑係邁向「無碰撞磁鏡狀態」嘅一步：公司聲稱喺嗰種狀態下，等離子體溫度愈高，再升溫就愈容易。公司希望 2030 年代初將技術商業化。",
+      "topic": "放射現象和核能（核聚變、keV）、電和磁（磁場約束等離子體）、熱和氣體（溫度）",
+      "source_name": "ANS Nuclear Newswire",
+      "source_url": "https://www.ans.org/news/article-8656/wham-reaches-ion-energies-greater-than-2-kev/",
+      "source_date": "11/12"
+    },
+    {
+      "title": "加州大學河濱分校：實驗顯示 1900 年提出嘅 Drude 模型，唔適用於低頻、s 偏振嘅倏逝波由金屬表面反射，為「卡西米爾難題」提供解釋",
+      "summary": "加州大學河濱分校物理學家 Umar Mohideen 同合作者，12 月 11 日由校方報道，研究刊於《Physical Review A》：實驗顯示一個用咗 125 年、用嚟預測電磁波點樣由金屬表面反射嘅基礎公式，喺特定條件下失效。呢個公式係 Drude 模型，描述金屬嘅介電常數，即金屬點樣回應電場。一個多世紀以來，科學家用佢計算電磁波由金屬表面反射。不過，現代對卡西米爾力嘅量度，一直同模型預測唔夾；卡西米爾力係一種量子現象，會把兩塊靠得好近、不帶電嘅表面拉埋一齊，呢個矛盾稱為「卡西米爾難題」。團隊用振盪磁場做一個經典實驗，檢查某一類電磁波。電磁波有兩種取向，稱為 s 偏振同 p 偏振；亦可以係普通嘅傳播波，或者係貼住表面、隨距離迅速減弱嘅倏逝波。團隊量度低頻、s 偏振嘅倏逝波由金屬表面反射，發現反射磁場同 Drude 喺 1900 年提出嘅理論預測唔相符。由於卡西米爾效應好依賴呢類倏逝波，證明 Drude 模型唔適用於佢哋，就可以解釋呢個理論矛盾。Mohideen 表示，呢個發現亦關係到低頻光同電磁場同金屬表面相互作用同反射嘅其他現象。",
+      "topic": "波動（偏振、電磁波、反射）、電和磁（電場）",
+      "source_name": "UC Riverside",
+      "source_url": "https://insideucr.ucr.edu/stories/2026/12/11/new-experiment-challenges-125-year-old-theory-how-light-reflects-metals",
+      "source_date": "11/12"
+    },
+    {
+      "title": "B612 基金會小行星研究所：用 THOR 軟件分析魯賓天文台一個月數據，找出約 6200 個候選小行星同彗星，至今 4825 個確認為新發現",
+      "summary": "B612 基金會小行星研究所，12 月 11 日由 Universe Today 撰文、phys.org 報道：一個自動搜尋程式分析薇拉·魯賓天文台一個月嘅數據，把唔同晚上嘅觀測連繫起來，找出約 6200 個候選小行星同彗星。當中包括少量近地天體、數千個主帶小行星，以及一個似乎來自太陽系遠處、可能係彗星嘅天體。呢批候選係加入「潛在新天體」名單，唔係全部已經確認。數據喺 2025 年 7 月收集，魯賓科學團隊早前已用同一批數據報告 12,000 至 13,000 個天體。研究所用嘅工具叫 THOR（無短軌日心軌道回復）。傳統方法通常先把同一晚兩次或以上嘅觀測連成短軌，再把唔同晚上嘅短軌連起來；THOR 就搵唔同晚上嘅單次觀測，靠分析軌道投影把它們連起來，之後可以用跟進觀測覆核。團隊翻查 24 個觀測日、11,500 幅影像，把約 6.48 億個探測點篩選至 9600 萬個可能係移動天體嘅來源，再由 THOR 找出喺多幅影像出現嘅移動天體。團隊向國際天文聯會小行星中心提交超過 5200 個候選：至今 4825 個確認為新發現，173 個原來已經知道，235 個仍在審核，18 個遙遠天體原來已由魯賓團隊同事報告；另外 949 個因為仍在收集更多資料，尚未提交。新報告嘅 2025 OD743 闊約 250 m，可以接近地球軌道至 450 萬 km；小行星中心把它列為潛在危險小行星，但研究所表示，未來至少一個世紀佢冇撞擊地球嘅風險。另一個天體 2025 NQ585 似乎來自太陽系邊緣嘅奧爾特雲，軌道週期約 8000 年，離太陽最近都唔會近過土星軌道，最遠可達日地距離嘅 800 倍；研究所表示佢闊約 10 km，可能係彗星，但尚未探測到彗星活動，預計 2028 年 1 月最接近。",
+      "topic": "天文學和航天科學（小行星、軌道）、力和運動（萬有引力、軌道運動）",
+      "source_name": "Universe Today / phys.org",
+      "source_url": "https://phys.org/news/2026-12-asteroid-sleuths-prospects-rubin-observatory.html",
+      "source_date": "11/12"
+    },
+    {
+      "title": "美國國家射電天文台：ALMA 新一代 Band 6v2 接收機原型首次接收到天空訊號，並可同舊接收機一齊運作；由於現有電子系統限制，只測試咗部分頻寬",
+      "summary": "美國國家科學基金會國家射電天文台（NSF NRAO），12 月 11 日由 phys.org 報道：阿塔卡馬大型毫米／次毫米波陣列（ALMA）新一代 Band 6 Version 2（Band 6v2）接收機原型，首次喺 ALMA 天線上接收到來自天空嘅無線電訊號，即達成「初光」。呢次成功係 ALMA「寬頻靈敏度升級」（WSU）嘅里程碑，升級目標係幫助天文學家探測更微弱嘅訊號，同更快巡視天空。2026 年 11 月初，智利嘅 ALMA 人員把原型裝上 DA55 天線。原型通過天空測試，包括檢查佢嘅訊號可以同裝有原本 Band 6 接收機嘅天線訊號無縫合併。測試只覆蓋原型瞬時頻寬之中、ALMA 現有電子系統能夠處理嘅部分；要等訊號處理系統升級之後，先可以用到生產型接收機嘅全部頻寬。Band 6v2 設計上可以同時接收更闊範圍嘅無線電頻率，並為接收到嘅訊號加入較少噪聲；兩者結合，有助天文學家分辨微弱訊號，並覆蓋氣體雲、年輕恆星周圍嘅盤同遙遠星系入面分子發出嘅更多頻率。一次觀測收集更多資料，就可以更快巡天，並作出更準確嘅分析；呢啲係設計目標。舊 Band 6 接收機曾幫助拍攝年輕恆星周圍行星形成盤嘅細節影像，亦令 ALMA 參與事件視界望遠鏡，拍攝 M87 星系中心同銀河系中心黑洞嘅首批影像。原型由維珍尼亞州夏洛茨維爾嘅中央開發實驗室研發超過三年。初光為 2027 年初嘅關鍵設計評審鋪路，項目最終目標係為 ALMA 所有天線裝上新接收機。",
+      "topic": "波動（無線電波、毫米波）、天文學和航天科學（射電望遠鏡）",
+      "source_name": "NSF NRAO / phys.org",
+      "source_url": "https://phys.org/news/2026-12-generation-alma-band.html",
+      "source_date": "11/12"
+    }
+  ],
+  "question": {
+    "based_on": 1,
+    "topic": "waves",
+    "story": "中國科學院上海硅酸鹽研究所／電子科技大學／新加坡國立大學：二氧化釩動態飽和吸收鏡喺 2.8 μm 調制深度達 93.2%，摻鉺中紅外光纖激光只需 0.944 W 泵浦功率，就發出 19 ns、6.31 μJ、峰值功率 332 W 嘅脈衝",
+    "question_en": "A research team developed a saturable absorber mirror based on vanadium dioxide for a mid-infrared fibre laser. At a wavelength of $2.8\\ \\mu\\mathrm{m}$, the mirror reached a maximum modulation depth of about $93.2\\%$. The modulation depth describes how strongly the mirror can change its reflectivity; it is not the efficiency of the laser. Placed in an erbium-doped mid-infrared fibre laser, the mirror enabled passive Q-switching at a pump power of only $0.944\\ \\mathrm{W}$. The laser produced pulses of duration $19\\ \\mathrm{ns}$, each with an energy of $6.31\\ \\mu\\mathrm{J}$ and a reported peak power of $332\\ \\mathrm{W}$. A battery-powered portable prototype operated continuously for $4.57$ hours on one charge.\n\nGiven:\n- $c = 3.00 \\times 10^{8}\\ \\mathrm{m\\ s^{-1}}$\n- $1\\ \\mu\\mathrm{m} = 10^{-6}\\ \\mathrm{m}$\n- $1\\ \\mathrm{ns} = 10^{-9}\\ \\mathrm{s}$\n- $1\\ \\mu\\mathrm{J} = 10^{-6}\\ \\mathrm{J}$\n\n(a) Express the wavelength $2.8\\ \\mu\\mathrm{m}$ in metres, in scientific notation. (1 mark)\n\n(b) The laser light travels in vacuum. Calculate the frequency of light of wavelength $2.8\\ \\mu\\mathrm{m}$ in vacuum. (2 marks)\n\n(c) Express the pulse duration $19\\ \\mathrm{ns}$ and the pulse energy $6.31\\ \\mu\\mathrm{J}$ in seconds and joules respectively, in scientific notation. (2 marks)\n\n(d) Calculate the pulse energy divided by the pulse duration, in W. Show that the result is about $332\\ \\mathrm{W}$, the same value as the reported peak power. (3 marks)\n\n(e) The pump power, $0.944\\ \\mathrm{W}$, is much smaller than the reported peak power, $332\\ \\mathrm{W}$. Explain why a peak power of $332\\ \\mathrm{W}$ does not, by itself, mean that the laser gives out more energy than the pump supplies. (2 marks)\n\n(f) The wavelength $2.8\\ \\mu\\mathrm{m}$ is in the infrared region. State whether it is longer or shorter than the wavelengths of visible light. (1 mark)",
+    "question_zh": "一個研究團隊為中紅外光纖激光研發了一面以二氧化釩為基礎嘅飽和吸收鏡。喺波長 $2.8\\ \\mu\\mathrm{m}$，呢面鏡嘅最大調制深度約為 $93.2\\%$。調制深度描述呢面鏡可以改變自身反射率嘅幅度，並唔係激光嘅效率。把呢面鏡放入摻鉺中紅外光纖激光之後，只需 $0.944\\ \\mathrm{W}$ 泵浦功率就做到被動調 Q。激光產生時長 $19\\ \\mathrm{ns}$ 嘅脈衝，每個脈衝能量為 $6.31\\ \\mu\\mathrm{J}$，報道嘅峰值功率為 $332\\ \\mathrm{W}$。一個電池供電嘅便攜原型，一次充電可以連續運作 $4.57$ 小時。\n\n已知：\n- $c = 3.00 \\times 10^{8}\\ \\mathrm{m\\ s^{-1}}$\n- $1\\ \\mu\\mathrm{m} = 10^{-6}\\ \\mathrm{m}$\n- $1\\ \\mathrm{ns} = 10^{-9}\\ \\mathrm{s}$\n- $1\\ \\mu\\mathrm{J} = 10^{-6}\\ \\mathrm{J}$\n\n(a) 把波長 $2.8\\ \\mu\\mathrm{m}$ 以科學記數法用米表示。（1 分）\n\n(b) 激光喺真空中傳播。計算波長為 $2.8\\ \\mu\\mathrm{m}$ 嘅光喺真空中嘅頻率。（2 分）\n\n(c) 把脈衝時長 $19\\ \\mathrm{ns}$ 同脈衝能量 $6.31\\ \\mu\\mathrm{J}$，分別以科學記數法用秒同焦耳表示。（2 分）\n\n(d) 計算脈衝能量除以脈衝時長，以 W 表示。證明結果約為 $332\\ \\mathrm{W}$，與報道嘅峰值功率數值相同。（3 分）\n\n(e) 泵浦功率 $0.944\\ \\mathrm{W}$ 遠小於報道嘅峰值功率 $332\\ \\mathrm{W}$。解釋點解峰值功率為 $332\\ \\mathrm{W}$，本身並唔代表激光輸出嘅能量多過泵浦供應嘅能量。（2 分）\n\n(f) 波長 $2.8\\ \\mu\\mathrm{m}$ 屬於紅外線區域。指出佢比可見光嘅波長長定短。（1 分）",
+    "answer_en": "(a)\n- $2.8\\ \\mu\\mathrm{m} = 2.8 \\times 10^{-6}\\ \\mathrm{m}$ (1A)\n\n(b)\n- In vacuum, $c = f\\lambda$, so $f = \\dfrac{c}{\\lambda} = \\dfrac{3.00 \\times 10^{8}}{2.8 \\times 10^{-6}}$ (1M)\n- $= 1.07 \\times 10^{14}\\ \\mathrm{Hz}$ (1A)\n\n(c)\n- $19\\ \\mathrm{ns} = 19 \\times 10^{-9}\\ \\mathrm{s} = 1.9 \\times 10^{-8}\\ \\mathrm{s}$ (1A)\n- $6.31\\ \\mu\\mathrm{J} = 6.31 \\times 10^{-6}\\ \\mathrm{J}$ (1A)\n\n(d)\n- Pulse energy divided by pulse duration $= \\dfrac{6.31 \\times 10^{-6}}{1.9 \\times 10^{-8}}$ (1M)\n- $= 332.1\\ \\mathrm{W} \\approx 332\\ \\mathrm{W}$ (1A)\n- $332\\ \\mathrm{W}$ agrees with the reported peak power of $332\\ \\mathrm{W}$. (1A)\n\n(e)\n- The peak power of $332\\ \\mathrm{W}$ is delivered only during a very short pulse ($19\\ \\mathrm{ns}$), not continuously. (1)\n- Energy from the pump can be stored over a longer time and then released in the short pulse, so the power during the pulse can be much higher than the pump power without the energy given out exceeding the energy supplied. (1)\n\n(f)\n- $2.8\\ \\mu\\mathrm{m}$ is longer than the wavelengths of visible light. (1)",
+    "answer_zh": "(a)\n- $2.8\\ \\mu\\mathrm{m} = 2.8 \\times 10^{-6}\\ \\mathrm{m}$（1A）\n\n(b)\n- 喺真空中，$c = f\\lambda$，所以 $f = \\dfrac{c}{\\lambda} = \\dfrac{3.00 \\times 10^{8}}{2.8 \\times 10^{-6}}$（1M）\n- $= 1.07 \\times 10^{14}\\ \\mathrm{Hz}$（1A）\n\n(c)\n- $19\\ \\mathrm{ns} = 19 \\times 10^{-9}\\ \\mathrm{s} = 1.9 \\times 10^{-8}\\ \\mathrm{s}$（1A）\n- $6.31\\ \\mu\\mathrm{J} = 6.31 \\times 10^{-6}\\ \\mathrm{J}$（1A）\n\n(d)\n- 脈衝能量除以脈衝時長 $= \\dfrac{6.31 \\times 10^{-6}}{1.9 \\times 10^{-8}}$（1M）\n- $= 332.1\\ \\mathrm{W} \\approx 332\\ \\mathrm{W}$（1A）\n- $332\\ \\mathrm{W}$ 與報道嘅峰值功率 $332\\ \\mathrm{W}$ 相符。（1A）\n\n(e)\n- 峰值功率 $332\\ \\mathrm{W}$ 只喺好短嘅脈衝期間（$19\\ \\mathrm{ns}$）出現，並唔係持續輸出。（1）\n- 泵浦供應嘅能量可以喺較長時間內儲起，再喺短脈衝中釋放，所以脈衝期間嘅功率可以遠高過泵浦功率，而輸出嘅能量唔會超過供應嘅能量。（1）\n\n(f)\n- $2.8\\ \\mu\\mathrm{m}$ 比可見光嘅波長長。（1）"
+  }
+}
