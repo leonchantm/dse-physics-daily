@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-14",
+  "news": [
+    {
+      "title": "麻省大學阿默斯特分校：用「振動工程」打亂塑膠內部原子振動傳遞熱能，初期實驗量度到導熱率降低 17%，材料仍然緻密、柔韌兼具阻燃性",
+      "summary": "麻省大學阿默斯特分校 Riccio 工程學院助理教授 Yanfei Xu 與合作者，12 月 12 日由 ScienceDaily 報道，研究刊於《Materials Horizons》並登上封面：搵到一種設計塑膠嘅新策略，令塑膠阻燃、減慢熱能傳遞，同時保持強度同柔韌。研究人員認為，成果有機會用於太空衣嘅輕量隔熱、太空船嘅熱防護系統，以及減少冷暖氣能量流失嘅建築材料。導熱率描述熱能喺材料中傳遞嘅容易程度：導熱率高，熱容易通過；導熱率低，就適合做隔熱材料。常見改善隔熱嘅方法係加入細小嘅空氣孔，因為空氣導熱差；但喺塑膠入面加入氣孔，可能削弱強度，亦令製造更困難。團隊改為研究原子嘅運動同負責傳遞熱能嘅振動，目標係唔造孔都可以改善隔熱。原子振動時，會把能量傳畀鄰近原子；報道把呢個過程比作消防員排成一行，逐個把水桶傳落去，郁動協調時傳遞得快而有效。團隊用「振動工程」干擾呢種協調傳遞：聚合物唔再似一隊有組織、傳遞大水桶嘅消防員，而似一班向唔同方向亂郁、只拎細杯嘅幼童，令熱能傳遞效率大大降低。初期實驗用聚氨酯同四羥基脫氧安息香三唑（THDBT）組成嘅聚合物混合材料，量度到導熱率降低 17%；實驗材料亦表現出阻燃特性。Xu 承認，初期實驗達到嘅降幅相對溫和，但更重要嘅係確認咗一種控制材料導熱效率嘅新機制，日後有機會進一步改善。佢表示，減少可用於傳熱嘅振動通道密度，就可以抑制導熱率，而材料仍然緻密、機械上柔韌兼具阻燃性。合作單位包括北卡羅來納州立大學、麻省理工學院、德薩斯農工大學，以及布魯克黑文、橡樹嶺同阿貢國家實驗室。",
+      "topic": "熱和氣體（熱傳遞、傳導、導熱率）",
+      "source_name": "University of Massachusetts Amherst / ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261209235654.htm",
+      "source_date": "12/12",
+      "links": [
+        {
+          "label": "Materials Horizons paper",
+          "url": "https://doi.org/10.1039/D6MH00633G"
+        }
+      ]
+    },
+    {
+      "title": "查爾姆斯理工大學：ALMA 近十年觀測紅巨星米拉，見到反覆出現嘅磁暴同一條比恆星更大嘅氣體環，顯示強磁場亦可以塑造同推動恆星風",
+      "summary": "瑞典查爾姆斯理工大學由 Wouter Vlemmings 同 Miora Andriantsaralaza 帶領嘅國際團隊，12 月 11 日由 ScienceDaily 報道，用智利嘅 ALMA 望遠鏡拍攝紅巨星米拉（Mira），成果分別刊於兩篇《Astronomy & Astrophysics》論文。米拉位於鯨魚座，距離地球只有 330 光年。佢表面比太陽冷，但年紀更大、體積更大、亦更光。恆星內部產生碳、氧、氮等元素；恆星老化時，會以濃密而複雜嘅恆星風拋出外層，把原子帶到周圍太空，成為日後新恆星同行星嘅材料。米拉亦係研究太陽未來嘅天然實驗室：數十億年後，太陽會變成較冷、帶有強勁恆星風嘅巨星。Vlemmings 表示，幾十年來天文學家一直認為呢類恆星嘅風係由星光推動：星光照射恆星外層大氣中嘅塵埃顆粒，推動佢哋；但米拉顯示，強磁場亦可以塑造同推動恆星風。ALMA 取得至今最詳細嘅米拉表面影像，顯示恆星喺不足十年內出現劇烈變化，最光嘅區域每次觀測都唔同。研究人員意識到恆星正在爆發，每次釋放大量能量。按研究人員嘅估計，米拉最強烈嘅耀發，亮度超過以往喺同類恆星觀測到嘅任何耀發。2023 年，表面出現一次耀發，之後兩年形成一條巨大、向外擴張、圍繞恆星嘅氣體環，團隊喺 2025 年拍攝到。氣體環比恆星大得多，向外延伸嘅距離相當於土星與太陽之間嘅距離。環內有強磁場，必定亦影響恆星風，顯示耀發同氣體環有關連，亦令人聯想到太陽上嘅現象。太陽上強烈嘅磁活動可以產生明亮耀發同日冕物質拋射；呢啲爆發到達地球並與地球磁場相互作用時，可以產生極光。不過，以往天文學家並冇預期紅巨星會出現類似現象。Andriantsaralaza 表示，米拉表面嘅磁暴不斷產生明亮耀發，而每次都強到足以把恆星外層嘅一部分抬起，拋入星際空間。研究結果顯示，磁場對恆星風嘅影響比以往認識嘅更重要。Vlemmings 提出，地球嘅存在，或者有賴數十億年前、太陽誕生之前某顆紅巨星上嘅磁暴；呢點係佢嘅推論。",
+      "topic": "天文學和航天科學（恆星演化、恆星風）、電和磁（磁場）",
+      "source_name": "Chalmers University of Technology / ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
+      "source_date": "11/12",
+      "links": [
+        {
+          "label": "A&A paper: giant magnetic eruption",
+          "url": "https://doi.org/10.1051/0004-6361/202662604"
+        },
+        {
+          "label": "A&A paper: periodic activity",
+          "url": "https://doi.org/10.1051/0004-6361/202661338"
+        }
+      ]
+    },
+    {
+      "title": "羅徹斯特大學／以色列理工學院：鑽石針尖壓入鉬只有幾納米，室溫下就令晶體重新結晶；一般要加熱到約 1000 °C 先做到",
+      "summary": "羅徹斯特大學同以色列理工學院嘅研究人員，12 月 11 日由 ScienceDaily 報道，意外發現可以用細小嘅鑽石針尖，喺室溫下重組一種非常耐熱嘅金屬，成果刊於《Proceedings of the National Academy of Sciences》。鉬要超過 2600 °C（4700 °F）先會熔化，因此用於加固核反應堆、噴射引擎渦輪葉片同火箭噴嘴；但改變佢內部晶體結構，通常需要極高溫度。研究人員發現，把細小鑽石針尖壓入金屬只有幾納米，就可以喺室溫下重組晶體結構，可能改變佢嘅物理性質。羅徹斯特大學機械工程系副教授 Niaz Abdolrahim 表示，團隊原本假設對鉬施加極大壓強，會令佢轉變成新嘅固態相，結果卻發現一種完全唔同、由應力驅動嘅機制。金屬表面上睇好似完全均勻，但微觀上由許多細小晶體區域組成，稱為晶粒，每個晶粒內原子排列有序。晶粒嘅大小、形狀同取向，影響金屬嘅強度，以及佢變形而不斷裂嘅能力。透過再結晶形成新晶粒，通常要把鉬加熱到約 1000 °C（超過 1800 °F）；團隊意外發現，小心施加機械壓力，可以唔使升高溫度都產生再結晶。團隊結合實驗同電腦模擬，證明可以用納米壓痕儀喺室溫下令鉬再結晶。呢種精密儀器配備細小鑽石針尖，通常用來量度材料喺極小尺度下嘅力學性質。關鍵係施加啱啱好嘅力：由於針尖好細，即使力不大，喺細小面積上都會產生極大壓強。壓強最終令針尖突然穿入金屬表面，稱為「突進」（pop-in）；期間材料內形成新晶粒。不過，如果壓強超過呢個臨界點，新形成嘅晶粒就會消失。研究人員喺突進之後立即手動停止壓入，得以保留壓痕周圍微小區域內嘅再結晶結構。呢種控制程度，可能令工程師修補局部缺陷，或者改變一大塊鉬中特定區域嘅性質，而唔影響周圍材料。博士生 Afnan Mostafa 表示，目前如果樣本受損，要修補或形成新晶粒，就要把整個樣本加熱到 1000 °C 或以上；而家只需要知道喺邊度壓、壓幾多，以及幾時停。芯片製造商正研究用鉬取代銅，作為連接芯片內數以百萬計元件嘅微型電路。Mostafa 表示，銅喺納米尺度通常電阻上升，即係導電變差，而鉬冇呢個問題。不過，鉬雖然喺高溫下非常耐用，室溫下卻可能變脆，會毫無先兆地斷裂，限制咗部分應用；團隊想探討室溫再結晶能否改善呢點。",
+      "topic": "力和運動（壓強）、熱和氣體（溫度）",
+      "source_name": "University of Rochester / ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261209060230.htm",
+      "source_date": "11/12",
+      "links": [
+        {
+          "label": "PNAS paper",
+          "url": "https://doi.org/10.1073/pnas.2612140123"
+        }
+      ]
+    },
+    {
+      "title": "愛丁堡大學／米芝蓮：柔性橡膠潮汐渦輪葉片喺模擬潮汐週期產生同剛性葉片相同嘅能量，並把引致疲勞嘅快速載荷波動最多減少三分一",
+      "summary": "愛丁堡大學同米芝蓮嘅研究人員，12 月 10 日由 Physics World 報道，研發柔性橡膠葉片，用於潮汐渦輪，成果刊於《Nature》。潮汐能可以準確預測，估計歐洲每年可產生 50 TWh，美國每年可達 220 TWh。英國計劃到 2035 年部署 1 GW 潮汐流發電容量，全球到 2050 年目標超過 300 GW。不過，惡劣海洋環境會對葉片施加巨大力量同應變，因此通常需要複雜而昂貴嘅葉片。呢類葉片用主動方法避開最強水流，但容易疲勞，亦難以更換。研究人員設計嘅被動替代方案，係柔性橡膠葉片，內部有一條由一端延伸到另一端嘅堅硬鋼樑，以應付海中嘅波動。研究共同負責人 Ignazio Maria Viola 表示，潮汐流可以提前多年預測，但海洋湍急而且嚴苛，所以潮汐能仍然昂貴；最大型嘅渦輪靠高負荷剛性葉片同變槳系統應付，變槳系統即係扭轉葉片嘅馬達、軸承同感應器，係故障嘅主要來源。橡膠葉片模仿魚同樹木彎曲以應付強勁水流同風，喺強而難以預測嘅水流中改變形狀。葉片喺動態波浪下自然彎曲，卸去多餘力量，並平順引致損壞嘅波動，同時仍然產生相同能量。水流較強時，葉片後緣彎曲變平，改變彎曲輪廓，去除作用喺葉片上嘅額外水動力負荷。橡膠密度同水相近，所以葉片可以做到浮力中性，進一步減少運作時嘅負荷波動。團隊喺愛丁堡大學 FloWave 海洋能源研究設施，一個直徑 25 m 嘅圓形水池，測試直徑 1.26 m 嘅模型渦輪，重現天然海洋嘅湍流，研究低頻同高頻載荷波動。佢哋用水底相機拍攝葉片形狀變化，並把量度結果同完整潮汐週期嘅模擬結合。測試嘅標稱入流速度介乎 0.5 至 1.0 m/s，葉尖速度比介乎 3 至 9；柔性葉片設計喺約 0.85 m/s 達到最佳性能。測試顯示，喺相同條件下，橡膠渦輪可以產生同傳統渦輪相同嘅能量。Viola 表示，喺模擬潮汐週期內，橡膠葉片產生嘅能量同有主動變槳控制嘅剛性葉片相同，而且把引致疲勞嘅快速載荷波動最多減少三分一；由於控制來自材料本身，葉片可以對變槳系統來不及跟隨嘅湍流渦旋作出反應。模擬顯示，較大嘅 20 m 渦輪都可以同樣有效，但必須喺海上證實。米芝蓮已申請專利，大學亦持有其他相關專利。",
+      "topic": "能量（可再生能源、潮汐能）、力和運動（力）",
+      "source_name": "Physics World",
+      "source_url": "https://physicsworld.com/a/flexible-rubber-blades-improve-prospects-for-tidal-power/",
+      "source_date": "10/12"
+    },
+    {
+      "title": "NASA 噴氣推進實驗室：歐羅巴快船 12 月 3 日掠過地球時，用紅外熱成像儀影到地球嘅紅外影像，解像度約每像素 25 km，為日後探測木衛二冰殼作綵排",
+      "summary": "美國國家航空航天局噴氣推進實驗室（JPL），12 月 10 日由 ScienceDaily 報道：歐羅巴快船（Europa Clipper）喺 12 月 3 日掠過地球期間，拍攝到地球嘅紅外影像同娥眉狀影像。掠過地球借助地球引力，令太空船加速飛向木星。太空船預計 2030 年 4 月進入木星軌道，之後數十次近距離飛越木衛二歐羅巴，研究呢個冰封世界係咪含有生命所需條件。掠過地球嘅主要目的係加快速度同調整飛行路徑，同時亦讓九件科學儀器進行綵排。接近地球期間，科學家用 E-THEMIS（歐羅巴快船熱輻射成像系統）每隔八小時掃描地球，每次掃描產生一系列重疊影像。研究人員把最後一次、亦係最詳細一次掃描嘅觀測，拼成一幅地球紅外肖像，解像度約每像素 16 英里（25 km），顯示地球表面同大氣嘅溫度分佈。圖中較暖區域呈明亮粉紅色，較冷區域較暗、偏藍；高空冷雲同下面陸地及海洋發出嘅熱輻射形成對比。南美洲位於中央偏左，巴塔哥尼亞因為上空晴朗而特別容易辨認；非洲西岸部分出現喺地球右緣，南極洲喺底部隱約可見。右側影像記錄較長波長嘅輻射，紅色代表最暖，藍色代表最冷；喺呢個波長，地球大氣阻止表面輻射到達儀器，所以睇唔到大陸。到達目的地後，E-THEMIS 會喺數十次飛越期間監察歐羅巴嘅溫度，尋找冰層異常溫暖嘅區域，協助找出水可能接近表面，或者曾經衝破冰殼噴出嘅位置。太空船載有兩個恆星參考裝置，即星追跡器，本身用嚟判斷太空船方向。掠過完成後，導航人員轉動太空船，讓其中一個星追跡器拍攝逐漸遠去嘅地球，影到娥眉狀地球，太陽照亮地球彎曲邊緣。呢張相片曝光 2 秒，解像度約每像素 385 英里（620 km）。約 36 小時後，任務團隊用加州帕洛馬天文台 200 英寸海爾望遠鏡上嘅 WaSP 相機觀測離去嘅太空船。",
+      "topic": "熱和氣體（紅外輻射、熱輻射）、天文學和航天科學",
+      "source_name": "NASA's Jet Propulsion Laboratory / ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm",
+      "source_date": "10/12"
+    }
+  ],
+  "question": {
+    "based_on": 1,
+    "topic": "heat",
+    "story": "麻省大學阿默斯特分校：用「振動工程」打亂塑膠內部原子振動傳遞熱能，初期實驗量度到導熱率降低 17%，材料仍然緻密、柔韌兼具阻燃性",
+    "question_en": "Researchers at the University of Massachusetts Amherst slowed the movement of heat through a plastic by disrupting the atomic vibrations that carry thermal energy. In their initial experiments with a polymer hybrid, they measured a $17\\%$ reduction in thermal conductivity. The material remained dense, mechanically compliant and flame-retardant.\n\nThe rate of heat transfer by conduction through a flat slab is\n$$\\frac{Q}{t} = \\frac{kA\\,\\Delta\\theta}{d}$$\nwhere $k$ is the thermal conductivity, $A$ is the cross-sectional area of the slab, $\\Delta\\theta$ is the temperature difference between its two faces and $d$ is its thickness.\n\nConsider a flat slab of the original polymer hybrid with $k = 0.24\\ \\mathrm{W\\ m^{-1}\\ ^{\\circ}C^{-1}}$, $A = 0.40\\ \\mathrm{m^2}$, $d = 0.020\\ \\mathrm{m}$ and $\\Delta\\theta = 25\\ ^{\\circ}\\mathrm{C}$. These values are chosen for this calculation; they are not measurements reported in the news. Assume that heat is transferred through the slab by conduction only, in the steady state, and that the heat loss from the edges of the slab is negligible.\n\n(a) The thermal conductivity of the modified material is $17\\%$ lower than that of the original material. Express the thermal conductivity of the modified material as a percentage of that of the original material. (1 mark)\n\n(b) A slab of the modified material has the same $A$, $d$ and $\\Delta\\theta$ as the original slab described above. Show that the rate of heat transfer by conduction through the modified slab is $83\\%$ of the rate through the original slab. (2 marks)\n\n(c) Calculate the rate of heat transfer by conduction through the original slab. (3 marks)\n\n(d) Using the result of (b), calculate the rate of heat transfer by conduction through the modified slab. (2 marks)\n\n(e) Explain, in terms of particles, how thermal energy is transferred by conduction through a solid such as this plastic. (2 marks)\n\n(f) The news report compares heat transfer through a material to firefighters passing buckets along a line. State one way in which the particles of a solid differ from the firefighters in this comparison when they transfer thermal energy by conduction. (1 mark)",
+    "question_zh": "麻省大學阿默斯特分校嘅研究人員，透過干擾傳遞熱能嘅原子振動，減慢熱能喺塑膠中嘅傳遞。喺一種聚合物混合材料嘅初期實驗中，佢哋量度到導熱率降低 $17\\%$。材料仍然緻密、機械上柔韌兼具阻燃性。\n\n熱以傳導方式通過一塊平板嘅傳熱率為\n$$\\frac{Q}{t} = \\frac{kA\\,\\Delta\\theta}{d}$$\n其中 $k$ 係導熱率，$A$ 係平板嘅橫截面積，$\\Delta\\theta$ 係平板兩面之間嘅溫度差，$d$ 係平板嘅厚度。\n\n考慮一塊由原本聚合物混合材料製成嘅平板，其中 $k = 0.24\\ \\mathrm{W\\ m^{-1}\\ ^{\\circ}C^{-1}}$，$A = 0.40\\ \\mathrm{m^2}$，$d = 0.020\\ \\mathrm{m}$，$\\Delta\\theta = 25\\ ^{\\circ}\\mathrm{C}$。呢啲數值係為呢個計算而揀選，並唔係新聞報道中嘅量度結果。假設熱只以傳導方式通過平板，處於穩態，而且平板邊緣嘅熱散失可以忽略。\n\n(a) 改良材料嘅導熱率比原本材料低 $17\\%$。把改良材料嘅導熱率表示為原本材料導熱率嘅百分比。（1 分）\n\n(b) 一塊改良材料平板，具有與上述原本平板相同嘅 $A$、$d$ 同 $\\Delta\\theta$。證明熱以傳導方式通過改良平板嘅傳熱率，係通過原本平板嘅傳熱率嘅 $83\\%$。（2 分）\n\n(c) 計算熱以傳導方式通過原本平板嘅傳熱率。（3 分）\n\n(d) 利用 (b) 嘅結果，計算熱以傳導方式通過改良平板嘅傳熱率。（2 分）\n\n(e) 利用粒子，解釋熱能點樣以傳導方式通過呢種塑膠等固體。（2 分）\n\n(f) 新聞報道把熱能喺材料中嘅傳遞，比作消防員排成一行傳遞水桶。指出固體粒子以傳導方式傳遞熱能時，同呢個比喻中嘅消防員有一個唔同之處。（1 分）",
+    "answer_en": "(a)\n- $100\\% - 17\\% = 83\\%$ (1A)\n\n(b)\n- For the same $A$, $d$ and $\\Delta\\theta$, $\\dfrac{Q}{t} \\propto k$. (1M)\n- The modified conductivity is $83\\%$ of the original conductivity, so the rate of heat transfer is $83\\%$ of the original rate. (1A)\n\n(c)\n- $\\dfrac{Q}{t} = \\dfrac{kA\\,\\Delta\\theta}{d}$ (1M)\n- $= \\dfrac{0.24 \\times 0.40 \\times 25}{0.020}$ (1M)\n- $= 120\\ \\mathrm{W}$ (1A)\n\n(d)\n- $\\dfrac{Q}{t} = 0.83 \\times 120$ (1M)\n- $= 99.6\\ \\mathrm{W}$ (1A)\n\n(e)\n- The particles vibrate more vigorously at the hotter part and pass energy to neighbouring particles. (1)\n- The particles stay in their positions and do not travel through the solid, so the energy is passed from particle to particle. (1)\n\n(f)\n- Unlike the firefighters, who pass buckets along the line, the particles of a solid do not move from the hot end to the cold end; they only vibrate about fixed positions. (1)",
+    "answer_zh": "(a)\n- $100\\% - 17\\% = 83\\%$（1A）\n\n(b)\n- 當 $A$、$d$ 同 $\\Delta\\theta$ 相同時，$\\dfrac{Q}{t} \\propto k$。（1M）\n- 改良材料嘅導熱率係原本導熱率嘅 $83\\%$，所以傳熱率係原本傳熱率嘅 $83\\%$。（1A）\n\n(c)\n- $\\dfrac{Q}{t} = \\dfrac{kA\\,\\Delta\\theta}{d}$（1M）\n- $= \\dfrac{0.24 \\times 0.40 \\times 25}{0.020}$（1M）\n- $= 120\\ \\mathrm{W}$（1A）\n\n(d)\n- $\\dfrac{Q}{t} = 0.83 \\times 120$（1M）\n- $= 99.6\\ \\mathrm{W}$（1A）\n\n(e)\n- 較熱部分嘅粒子振動得更劇烈，並把能量傳畀鄰近粒子。（1）\n- 粒子留喺原位，並唔會穿過固體移動，所以能量係由一個粒子傳到另一個粒子。（1）\n\n(f)\n- 消防員會沿線傳遞水桶，但固體粒子並唔會由熱端移動到冷端，只會喺固定位置附近振動。（1）"
+  }
+}
