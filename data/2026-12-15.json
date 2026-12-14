@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-15",
+  "news": [
+    {
+      "title": "德薩斯農工大學／萊斯大學：鋁彈丸以超過音速八倍嘅速度撞擊鑽石複合材料，微秒內部分鑽石變成較軟嘅石墨，有助吸收、耗散同重新分配撞擊能量",
+      "summary": "德薩斯農工大學工程學院同萊斯大學嘅研究人員，喺美國空軍科學研究辦公室支持下，研發出一種鑽石複合材料，再用速度超過音速八倍嘅鋁彈丸撞擊佢，12 月 13 日由 ScienceDaily 報道，成果刊於《Materials Today》。研究人員預期材料會受損，但見到更令人意外嘅現象：撞擊後幾微秒內，鑽石複合材料部分區域嘅原子結構出現根本改變，轉變成較軟嘅碳形態石墨，有助吸收碰撞能量。研究人員認為，呢項發現可以幫助工程師為航空、太空探索同國防技術，設計更有效嘅屏蔽同防護材料。德薩斯農工大學團隊由機械工程博士生 Aniket Mote 同機械工程教授 Thomas Lacy 帶領。鑽石由碳喺極端條件下形成，係已知最硬嘅天然材料；但要把細小鑽石顆粒結合成較大嘅固體材料，一直有困難。傳統方法用高溫高壓把鑽石顆粒黏合，但條件太極端時，鑽石結構可能分解，甚至熔化。萊斯大學研究人員把細小鑽石顆粒同另外兩種物質混合，再用放電等離子燒結（利用熱同壓力製成固體複合材料嘅技術）把混合物壓實。Mote 表示，混合物中加入咗立方氮化硼同鈷，幫助黏合材料同令佢穩定，製成緻密、耐用嘅材料。團隊用兩級輕氣炮把鋁彈丸射向鑽石複合材料，速度達大約每小時 6500 英里。碰撞令材料喺幾微秒內承受突然而且巨大嘅壓強同溫度上升，並產生強烈衝擊波。第一次測試發射一簇直徑 1 mm 嘅鋁「霰彈」，速度接近 7.5 馬赫；第二次測試發射一粒較大、直徑 4 mm 嘅鋁彈丸，速度接近 8.45 馬赫。研究人員檢視錄影片段，並用顯微鏡研究受撞擊嘅複合材料後，發現部分鑽石複合材料已變成石墨。Lacy 表示，呢種相變幾乎瞬間發生，有助指導研發更能抵受極端環境嘅材料。報道指出，未來防護材料可以唔完全依靠硬度抵禦撞擊，而係設計成可以控制能量喺材料中點樣傳遞，減少強烈碰撞造成嘅破壞。實驗喺德薩斯農工大學超高速撞擊實驗室進行，該實驗室有一支長 45 英尺嘅兩級輕氣炮，可以把彈丸加速到超過每小時 29000 英里。",
+      "topic": "力和運動（動能、動量、碰撞）、熱和氣體（物態變化）",
+      "source_name": "Texas A&M University / ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm",
+      "source_date": "13/12",
+      "links": [
+        {
+          "label": "Texas A&M release",
+          "url": "https://stories.tamu.edu/news/2026/11/03/forging-diamonds-firing-hypersonic-projectiles-forming-graphite/"
+        },
+        {
+          "label": "Materials Today paper",
+          "url": "https://doi.org/10.1016/j.mattod.2026.103477"
+        }
+      ]
+    },
+    {
+      "title": "南昆士蘭大學／日本近畿大學：電腦模擬顯示，一顆質量約為地球 1.5 至 2 倍、至今未被發現嘅「X2 行星」，或可解釋海王星以外部分冰質天體嘅奇特軌道",
+      "summary": "英國皇家天文學會 12 月 14 日由 ScienceDaily 報道：研究人員探討海王星以外係咪有一顆未被發現嘅行星，並用電腦模擬估計呢顆假想行星嘅質量、軌道，以及佢嘅引力對遙遠天體嘅影響，成果刊於《Monthly Notices of the Royal Astronomical Society》。研究由南昆士蘭大學兼任副教授、駐日本近畿大學嘅 Patryk Sofia Lykawka 帶領，團隊把呢顆假想天體暱稱為「X2 行星」（PX2）。根據佢哋嘅計算，呢顆行星嘅質量可能係地球嘅 1.5 至 2 倍，繞太陽運行嘅距離係地球與太陽距離嘅幾百倍。PX2 至今未被發現，亦有別於另一顆假想、質量大得多嘅「第九行星」。海王星以外有大量稱為海外天體嘅冰質天體，大部分位於柯伊伯帶，即係由距離太陽約 38 至 50 倍日地距離延伸開去嘅寬闊盤狀區域。過去 20 年，天文學家發現愈來愈多天體沿非常拉長或傾角很大嘅軌道，運行到離太陽更遠嘅地方；單靠已知行星嘅引力，難以解釋呢啲奇特路徑。例如塞德娜沿極度拉長嘅軌道運行，會走到遠超已知行星範圍嘅地方。團隊模擬咗太陽系 45 億年嘅演化，結果顯示 PX2 嘅引力足以大幅改變遙遠冰質天體嘅軌道：可以令部分天體進入大致脫離海王星引力影響嘅軌道，亦令其他天體以出奇陡峭嘅角度運行。Lykawka 表示，模型重現咗遙遠冰質天體之間幾種不尋常嘅軌道模式，但模型同觀測之間仍有差異，需要進一步研究。模擬顯示，PX2 可能沿橢圓軌道繞太陽運行，半長軸約為 350 至 500 天文單位；即使喺軌道上最接近太陽嘅一點，佢距離太陽仍然至少有 200 天文單位。一天文單位係地球與太陽之間嘅平均距離。團隊指出，薇拉・魯賓天文台正在進行嘅巡天，可以讓天文學家檢驗呢個模型。",
+      "topic": "天文學和航天科學（太陽系、海外天體）、力和運動（萬有引力、軌道運動）",
+      "source_name": "Royal Astronomical Society / ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
+      "source_date": "14/12",
+      "links": [
+        {
+          "label": "MNRAS paper",
+          "url": "https://doi.org/10.1093/mnras/stag2033"
+        }
+      ]
+    },
+    {
+      "title": "佛羅里達州蓋恩斯維爾閃電觀測站：高速紫外影像顯示，15 次回擊中有 14 次喺回擊開始後出現通道碎裂，碎片以幾百微秒嘅週期脈動",
+      "summary": "美國地球物理聯盟旗下嘅 Eos，12 月 14 日由 phys.org 轉載報道：兩個罕有嘅紫外波段閃電紀錄，首次顯示回擊開始後不久發生嘅情況。回擊即係沿通道積聚嘅電荷傳向地面時出現嘅可見閃光。拍攝紫外閃電非常困難，因為大氣會迅速削弱紫外光。一次閃電可以包含 20 次或以上回擊。影像揭示一個只喺紫外波段見到、以前未見過嘅特徵，成果刊於《Geophysical Research Letters》。佛羅里達州蓋恩斯維爾閃電觀測站嘅高速紫外成像系統，喺幾百米外拍攝到兩次負極性雲對地閃電，合共 15 次回擊。Ding 及其團隊發現，15 次之中有 14 次顯示閃電通道喺回擊開始後碎裂，而呢啲碎裂嘅通道以幾百微秒嘅週期脈動。喺一次閃電中較後出現嘅回擊，脈動週期較長；脈動週期似乎受 M 分量影響，M 分量即係持續電流階段期間光度短暫增強嘅現象。作者指出，碎裂通道最顯著嘅特徵，係一個佢哋稱為「團塊」嘅發光結構，有時出現喺閃電通道底部附近。團塊週期性地膨脹同收縮，表面上好似沿通道泵送電荷。作者表示，團塊究竟點樣形成，目前仍未知道。通道碎裂同光度脈動，很可能發生喺溫度高於 10000 K 嘅熾熱通道，所以不大可能同通道衰減有關，例如珠狀閃電嘅情況。作者反而提出，呢種現象源於狹窄嘅閃電通道核心，同包圍佢嘅大範圍電暈區域之間嘅脈衝式相互作用，因此有助了解呢個湍急環境內部嘅物理過程。研究結果亦可能有助了解閃電點樣喺大氣中產生不同分子，呢點同樣仍未完全明白。",
+      "topic": "電和磁（閃電、放電）、波動（紫外線、電磁波譜）",
+      "source_name": "Eos / phys.org",
+      "source_url": "https://phys.org/news/2026-12-rare-uv-images-reveal-lightning.html",
+      "source_date": "14/12",
+      "links": [
+        {
+          "label": "Geophysical Research Letters paper",
+          "url": "https://doi.org/10.1029/2026gl125258"
+        }
+      ]
+    },
+    {
+      "title": "NASA 噴氣推進實驗室：月球背面隕石坑射電望遠鏡（LCRT）第二階段報告公開，方案改為由一個着陸器用壓縮氣體炮以 50 m/s 射出繫繩錨，展開直徑 350 m 嘅金屬網碟形天線",
+      "summary": "Universe Today 12 月 10 日由 phys.org 轉載報道：月球隕石坑射電望遠鏡（LCRT）團隊最近喺預印本網站 arXiv 公開長達 173 頁嘅 NASA 創新先進概念（NIAC）第二階段報告。呢份報告其實喺 2023 年 3 月已經完成。宇宙學家認為，喺大爆炸後約 38 萬年開始、持續幾億年直到第一批恆星出現之前嘅「宇宙黑暗時代」，宇宙只有巨大嘅氫氣雲，發出波長恰好 21 cm 嘅微弱射電訊號。隨住宇宙膨脹，呢個訊號已被拉長到波長介乎 6 至 64 m。喺地球上無法接收呢啲波長：電離層會完全反射呢類低頻訊號；即使係軌道衛星，都會被地球發出嘅射電訊號淹沒。月球背面永遠背向地球，有超過 3000 km 厚嘅岩石遮擋地球嘅射電訊號，係太陽系中獨特嘅寧靜位置。NASA 噴氣推進實驗室嘅 Saptarshi Bandyopadhyay 最初提出呢個 NIAC 方案。第一階段計劃用直徑 1 km 嘅碟形天線，放喺一個直徑 5 km 嘅隕石坑內；團隊模擬實際會接收嘅訊號後，發現可以縮細到直徑 350 m 嘅碟形天線，放喺一個直徑 1.33 km、位於月球背面約北緯 15 度、東經 170 度、仍未命名嘅隕石坑內。直徑 350 m 嘅碟形天線無法繪製天空細節，但可以量度氫線背景嘅「整體」訊號，類似 1965 年首次發現嘅宇宙微波背景。第一階段原擬用探測車喺一個月球日（約 14 個地球日）內展開望遠鏡，但模擬顯示需要 28 架探測車，成本會超過 45 億美元。新方案改為由一個重型着陸器降落喺隕石坑中央，用壓縮氣體炮把 16 個犁形錨，以 50 m/s 射向隕石坑邊緣；為免把自己推倒，錨會成對向相反方向同時射出。錨被拉回時會掘入坑內嘅月球風化層，最後固定。機動滑輪沿繫繩放出，把中央接收器吊到 175 m 高，同時令直徑 350 m 嘅金屬網反射器展開成懸浮喺隕石坑上方嘅拋物面碟。350 m 仍然非常巨大：2020 年倒塌嘅波多黎各阿雷西博碟形天線直徑只有 305 m；不過地球上亦有更大嘅，例如中國直徑 500 m 嘅 FAST。按研究估計，項目預算為 26 億美元，屬旗艦級任務，計劃喺 2030 年代進行，但目前未有撥款。",
+      "topic": "波動（無線電波、電磁波譜）、力和運動",
+      "source_name": "Universe Today / phys.org",
+      "source_url": "https://phys.org/news/2026-12-harpoons-moon-crater-giant-radio.html",
+      "source_date": "10/12",
+      "links": [
+        {
+          "label": "arXiv: NIAC Phase 2 report",
+          "url": "https://doi.org/10.48550/arxiv.2612.11828"
+        }
+      ]
+    },
+    {
+      "title": "清華大學團隊：伽馬射線暴 GRB 261010A 主爆發持續 5.7 秒，屬「長暴」，但亮度以約 0.05 秒嘅時標變化，光譜同能量特性似緻密天體合併產生嘅暴",
+      "summary": "phys.org 12 月 13 日報道：天文學家發現伽馬射線暴 GRB 261010A 有不尋常嘅特性。佢持續時間長，按一般分類應該來自大質量恆星塌縮，但發現嘅特性卻暗示佢可能來自緻密天體合併。論文由清華大學嘅 Chenyu Wang 帶領，2026 年 11 月 16 日刊於《Progress in High Energy Astrophysics》。伽馬射線暴係來自遙遠星系、非常明亮嘅高能閃光，通常分為短暴同長暴兩類。短暴一般持續少於 2 秒，與緻密天體（例如中子星）合併有關；長暴一般持續多於 2 秒，與大質量恆星塌縮有關。天文學家把合併起源嘅暴稱為 I 型，把恆星塌縮起源嘅暴稱為 II 型。持續時間可以作為判斷起源嘅線索，但係咪永遠反映全部真相，仍然係謎。2026 年 10 月 10 日，GRID-11B 衛星探測到 GRB 261010A，主爆發持續約 5.7 秒，因此歸入長暴。GRID-11B 屬於由學生主導、監察伽馬射線嘅 GRID 衛星星座。由於佢嘅有效收集面積細、靈敏度有限，研究團隊認為佢只探測到主爆發，而冇探測到其他儀器觀測到嘅較暗延續輻射，所以分析只限於主爆發嘅持續時間、時間變化同光譜特性。團隊發現，呢次暴嘅亮度變化非常快，約 0.05 秒就有改變，呢個特徵通常見於短暴。喺峰值時，發出嘅光相比成個暴釋放嘅總能量非常高能；團隊把呢個關係計成一個稱為 epsilon 嘅分數，GRB 261010A 嘅低分數落喺對應 I 型暴嘅範圍。呢次暴嘅位置仍未確定：一個候選宿主星系較近，紅移 0.070；另一個遠得多，紅移 0.785。距離愈遠，要喺地球上顯得一樣亮，源頭就要釋放愈多能量。按論文計算，如果宿主星系紅移為 0.785，呢次暴釋放嘅能量為 $9.50 \\times 10^{51}\\ \\mathrm{erg}$；如果紅移為 0.070，則為 $6.60 \\times 10^{49}\\ \\mathrm{erg}$，兩者相差 144 倍。喺以峰值能量對總能量繪製嘅標準圖（Amati 關係）上，兩種情況下 GRB 261010A 嘅特性都大致符合 I 型區域，而且喺兩個距離下 epsilon 分數都偏低。不過，另一個稱為振幅參數、反映暴高出背景程度（亮度與背景之比）嘅特性，就落喺長暴同短暴共有嘅範圍。報道指出，佢嘅快速變化以及光譜同能量特性，類似通常與緻密天體合併相關嘅 I 型伽馬射線暴，所以可能係一次由合併引起嘅長暴，打破一般分類規則；但佢嘅前身天體仍未確認。",
+      "topic": "天文學和航天科學（伽馬射線暴）、放射現象和核能（伽馬射線）",
+      "source_name": "phys.org",
+      "source_url": "https://phys.org/news/2026-12-unusual-gamma-ray-distinction-short.html",
+      "source_date": "13/12",
+      "links": [
+        {
+          "label": "Progress in High Energy Astrophysics paper",
+          "url": "https://doi.org/10.3724/phea-20260001"
+        }
+      ]
+    }
+  ],
+  "question": {
+    "based_on": 1,
+    "topic": "mechanics",
+    "story": "德薩斯農工大學／萊斯大學：鋁彈丸以超過音速八倍嘅速度撞擊鑽石複合材料，微秒內部分鑽石變成較軟嘅石墨，有助吸收、耗散同重新分配撞擊能量",
+    "question_en": "Researchers at Texas A&M University and Rice University developed a diamond composite and fired aluminium projectiles at it using a two-stage light gas gun. The projectiles travelled at approximately $6\\,500$ miles per hour, more than eight times the speed of sound. Within microseconds of impact, portions of the diamond composite transformed into graphite, a softer form of carbon, which helped absorb, dissipate and redistribute the energy of the collisions.\n\nFor the calculations below, take the speed of a projectile to be exactly $6\\,500$ miles per hour, as an approximation to the reported speed. Consider a hypothetical aluminium projectile of mass $9.0 \\times 10^{-5}\\ \\mathrm{kg}$. This mass is chosen for this calculation; the news report does not give the mass of the projectiles.\n\nGiven:\n- $1\\ \\mathrm{mile} = 1.609\\ \\mathrm{km}$\n- $1\\ \\mathrm{km} = 10^{3}\\ \\mathrm{m}$\n- $1\\ \\mathrm{h} = 3600\\ \\mathrm{s}$\n- $1\\ \\mu\\mathrm{s} = 10^{-6}\\ \\mathrm{s}$\n\n(a) Convert a speed of $6\\,500$ miles per hour into $\\mathrm{m\\ s^{-1}}$. (3 marks)\n\n(b) Calculate the kinetic energy of the hypothetical projectile when it travels at the speed found in (a). (2 marks)\n\n(c) Calculate the momentum of the hypothetical projectile when it travels at the speed found in (a). (2 marks)\n\n(d) Assume that the hypothetical projectile is brought to rest by the diamond composite in $2.0\\ \\mu\\mathrm{s}$, and that the force exerted on it by the composite during this time is constant. This stopping time is chosen for this calculation; it is not a measurement reported in the news. Calculate the magnitude of the force exerted on the projectile by the composite. (3 marks)\n\n(e) Using your result in (d), state the magnitude of the force exerted on the diamond composite by the projectile during the collision, and name the law that gives this relationship. (2 marks)\n\n(f) State two forms of energy into which the kinetic energy of the projectile may be transformed during the collision. (2 marks)",
+    "question_zh": "德薩斯農工大學同萊斯大學嘅研究人員研發出一種鑽石複合材料，並用兩級輕氣炮把鋁彈丸射向佢。彈丸嘅速度大約係每小時 $6\\,500$ 英里，超過音速八倍。撞擊後幾微秒內，鑽石複合材料部分區域變成較軟嘅碳形態石墨，有助吸收、耗散同重新分配碰撞能量。\n\n以下計算取彈丸速度剛好為每小時 $6\\,500$ 英里，作為報道速度嘅近似值。考慮一粒假設嘅鋁彈丸，質量為 $9.0 \\times 10^{-5}\\ \\mathrm{kg}$。呢個質量係為呢個計算而揀選；新聞報道並冇提供彈丸嘅質量。\n\n已知：\n- $1\\ \\mathrm{mile} = 1.609\\ \\mathrm{km}$\n- $1\\ \\mathrm{km} = 10^{3}\\ \\mathrm{m}$\n- $1\\ \\mathrm{h} = 3600\\ \\mathrm{s}$\n- $1\\ \\mu\\mathrm{s} = 10^{-6}\\ \\mathrm{s}$\n\n(a) 把每小時 $6\\,500$ 英里嘅速度換算成 $\\mathrm{m\\ s^{-1}}$。（3 分）\n\n(b) 計算呢粒假設彈丸以 (a) 求得嘅速度運動時嘅動能。（2 分）\n\n(c) 計算呢粒假設彈丸以 (a) 求得嘅速度運動時嘅動量。（2 分）\n\n(d) 假設呢粒假設彈丸喺 $2.0\\ \\mu\\mathrm{s}$ 內被鑽石複合材料減速至停下，而且喺呢段時間內複合材料對彈丸施加嘅力係恆定嘅。呢個停下所需時間係為呢個計算而揀選，並唔係新聞報道中嘅量度結果。計算複合材料對彈丸施加嘅力嘅大小。（3 分）\n\n(e) 利用 (d) 嘅結果，指出碰撞期間彈丸對鑽石複合材料施加嘅力嘅大小，並寫出給出呢個關係嘅定律名稱。（2 分）\n\n(f) 指出彈丸嘅動能喺碰撞期間可能轉變成嘅兩種能量形式。（2 分）",
+    "answer_en": "(a)\n- $6\\,500\\ \\mathrm{miles\\ per\\ hour} = 6\\,500 \\times 1.609 = 10\\,458.5\\ \\mathrm{km\\ h^{-1}}$ (1M)\n- $10\\,458.5\\ \\mathrm{km\\ h^{-1}} = 10\\,458.5 \\times 10^{3}\\ \\mathrm{m} / 3600\\ \\mathrm{s}$ (1M)\n- $= 2.91 \\times 10^{3}\\ \\mathrm{m\\ s^{-1}}$ ($2905\\ \\mathrm{m\\ s^{-1}}$) (1A)\n\n(b)\n- $\\mathrm{KE} = \\dfrac{1}{2}mv^{2} = \\dfrac{1}{2} \\times (9.0 \\times 10^{-5}) \\times (2905)^{2}$ (1M)\n- $\\approx 380\\ \\mathrm{J}$ (1A)\n\n(c)\n- $p = mv = (9.0 \\times 10^{-5}) \\times 2905$ (1M)\n- $\\approx 0.261\\ \\mathrm{kg\\ m\\ s^{-1}}$ (1A)\n\n(d)\n- The magnitude of the change in momentum of the projectile is $0.261\\ \\mathrm{kg\\ m\\ s^{-1}}$, since it is brought to rest. (1M)\n- $F = \\dfrac{\\Delta p}{\\Delta t} = \\dfrac{0.261}{2.0 \\times 10^{-6}}$ (1M)\n- $\\approx 1.31 \\times 10^{5}\\ \\mathrm{N}$ (1A)\n\n(e)\n- $1.31 \\times 10^{5}\\ \\mathrm{N}$ (1A)\n- Newton's third law of motion (1A)\n\n(f)\n- Any two of the following: (2)\n- internal energy (of the projectile and the composite)\n- sound energy\n- energy used in the phase change from diamond to graphite, or in deforming or breaking the composite",
+    "answer_zh": "(a)\n- 每小時 $6\\,500$ 英里 $= 6\\,500 \\times 1.609 = 10\\,458.5\\ \\mathrm{km\\ h^{-1}}$（1M）\n- $10\\,458.5\\ \\mathrm{km\\ h^{-1}} = 10\\,458.5 \\times 10^{3}\\ \\mathrm{m} / 3600\\ \\mathrm{s}$（1M）\n- $= 2.91 \\times 10^{3}\\ \\mathrm{m\\ s^{-1}}$（$2905\\ \\mathrm{m\\ s^{-1}}$）（1A）\n\n(b)\n- $\\mathrm{KE} = \\dfrac{1}{2}mv^{2} = \\dfrac{1}{2} \\times (9.0 \\times 10^{-5}) \\times (2905)^{2}$（1M）\n- $\\approx 380\\ \\mathrm{J}$（1A）\n\n(c)\n- $p = mv = (9.0 \\times 10^{-5}) \\times 2905$（1M）\n- $\\approx 0.261\\ \\mathrm{kg\\ m\\ s^{-1}}$（1A）\n\n(d)\n- 由於彈丸被減速至停下，彈丸動量變化嘅大小為 $0.261\\ \\mathrm{kg\\ m\\ s^{-1}}$。（1M）\n- $F = \\dfrac{\\Delta p}{\\Delta t} = \\dfrac{0.261}{2.0 \\times 10^{-6}}$（1M）\n- $\\approx 1.31 \\times 10^{5}\\ \\mathrm{N}$（1A）\n\n(e)\n- $1.31 \\times 10^{5}\\ \\mathrm{N}$（1A）\n- 牛頓第三運動定律（1A）\n\n(f)\n- 以下任何兩項：（2）\n- （彈丸同複合材料嘅）內能\n- 聲能\n- 鑽石轉變成石墨嘅相變所用嘅能量，或令複合材料變形或破裂所用嘅能量"
+  }
+}
