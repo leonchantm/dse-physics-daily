@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-16",
+ "news": [
+  {
+   "title": "美國聲學學會：哈德遜河谷莎士比亞劇團新戶外劇場冇牆，金字塔形木板把聲音向四方散射，避免凹圓頂聚焦造成聲學熱點同死點；反射聲若喺大約 50 ms 內到達，耳朵會把它同直達聲融合",
+   "summary": "哈德遜河谷莎士比亞劇團（Hudson Valley Shakespeare）嘅新 Samuel H. Scripps Theater Center，係劇團第一座永久劇場。劇團喺戶外演出，唔用擴音，只靠一個淺圓頂屋頂遮擋，冇牆。Threshold Acoustics 首席 Shane Jerome Kanter 同一班同事，聯同建築師 Studio Gang 同劇場顧問 Fisher Dachs Associates 設計劇場聲學。佢會喺 12 月 15 至 17 日於巴爾的摩舉行嘅美國聲學學會第 191 次會議，介紹設計過程，討論開放嘅空間點樣仍然可以保持聲音上嘅親密感。Kanter 表示，喺劇場入面，每個表面都係樂器嘅一部分，會把演員嘅聲音反射返觀眾；呢座劇場冇牆，所以呢份工作要由屋頂獨自完成。觀眾同莎士比亞原本嘅環球劇場一樣，從三面包圍舞台；但凹圓頂如果唔處理，會把聲音集中，令演員把聲喺部分觀眾位置聽落好響，喺其他位置就聽落單薄。設計團隊用兩個方法處理圓頂：屋頂嵌入金字塔形木板，把聲音向多個方向散射，減弱圓頂嘅聚焦，避免聲學熱點同死點；聚焦受控之後，再由天橋上嘅反射板提供強烈而時間恰當嘅反射，把聲音傳到觀眾，包括坐喺演員背後嘅觀眾。關鍵係時間：如果反射聲喺大約 50 毫秒內到達，耳朵會把反射聲同由演員直接傳來嘅聲音融合，令說話更響亮、更清晰；較遲到達嘅反射聲就開始聽落似回聲。Kanter 用鏡同迪斯科燈球作比喻：鏡把光射成一個亮點，迪斯科燈球就把同一束光散射到整個房間。佢認為戶外場地應該喺設計初期就考慮周圍環境嘅聲學。",
+   "topic": "波動（聲音、反射、回聲）",
+   "source_name": "Acoustical Society of America / phys.org",
+   "source_url": "https://phys.org/news/2026-12-acoustically-intimate-shakespeare-theater-outdoors.html",
+   "source_date": "15/12"
+  },
+  {
+   "title": "約翰霍普金斯大學：初步分析顯示，大棕蝠可以把反射板當鏡用，靠間接回聲偵測轉角後面隱藏嘅目標，任務愈難愈會發出急促而音高範圍較闊嘅叫聲",
+   "summary": "約翰霍普金斯大學研究員 Nikita Finger 同合作者研究大棕蝠能否利用從表面彈返、好似鏡面反射咁嘅聲音，「睇到」轉角後面。大棕蝠雖然叫「大」，其實頗細，翼展不足 30 cm，體重不足 28 g。研究人員把蝙蝠放喺有分支嘅走廊，目標藏喺轉角後面，同時監察蝙蝠行為同聲納。結果發現蝙蝠不但可以偵測隱藏物件，仲會即時調整行為同聲納發聲。完整聲學分析仍在進行；初步分析顯示，喺靜止目標嘅任務中，蝙蝠似乎把有方向性嘅聲納束直接瞄準反射板，把反射板當鏡用，從而「望到」轉角後面。任務難度增加時，蝙蝠會發出急促嘅連串叫聲，接近目標時縮短叫聲，並擴闊音高範圍，以收集解像度較高嘅聲音細節。Finger 會喺 12 月 15 日美國東部時間下午 2 時，喺美國聲學學會第 191 次會議發表實驗。長遠目標包括研究自由飛行蝙蝠嘅主動感知策略，成果或可啟發視線受阻時無人機同自動駕駛車輛嘅導航算法。",
+   "topic": "波動（超聲波、回聲、反射）",
+   "source_name": "Acoustical Society of America / phys.org",
+   "source_url": "https://phys.org/news/2026-12-big-brown-indirect-echoes-hidden.html",
+   "source_date": "15/12"
+  },
+  {
+   "title": "阿貢國家實驗室：星系團 SPT0111 紅移約 2.92，即宇宙只有約 22 億歲時已存在，估計質量約 210 萬億個太陽質量，係至今確認最遠嘅大質量星系團",
+   "summary": "由阿貢國家實驗室 Lindsey Bleem 領導嘅團隊，結合南極望遠鏡觀測到嘅熱蘇尼亞耶夫－澤爾多維奇效應訊號、歐幾里得望遠鏡影像，以及麥哲倫／Baade 望遠鏡光譜，確認星系團 SPT-CL J0111.8−5637.6（簡稱 SPT0111）。熱蘇尼亞耶夫－澤爾多維奇效應係指宇宙微波背景嘅低能光子同星系團內外熾熱氣體中高速運動嘅電子碰撞後獲得少許能量，令微波背景光譜輕微偏移，從而顯示熾熱氣體。歐幾里得望遠鏡見到一群距離相若嘅紅色星系；後續光譜探測到星系團內七個星系發出嘅萊曼 α（氫）發射線。觀測顯示 SPT0111 紅移約 2.92，即天文學家見到嘅係宇宙只有約 22 億歲時嘅樣貌。研究人員估計其質量約為 210 萬億個太陽質量，認為以呢個距離同質量計，佢係至今發現最遠嘅大質量星系團。團隊亦用南極望遠鏡喺 SPT0111 附近發現一片拉長嘅暖塵埃光輝；如果佢位於星系團嘅距離，橫跨約 360 萬光年。呢片光輝可能來自劇烈恆星形成，但來源以及是否屬於星系團仍未確認。論文於 11 月 27 日張貼喺 arXiv 預印本伺服器。",
+   "topic": "天文學（星系團、紅移、電磁波）",
+   "source_name": "phys.org",
+   "source_url": "https://phys.org/news/2026-12-massive-galaxy-cluster-early-universe.html",
+   "source_date": "15/12",
+   "links": [
+    {
+     "label": "arXiv preprint",
+     "url": "https://doi.org/10.48550/arxiv.2611.38344"
+    }
+   ]
+  },
+  {
+   "title": "中國科學院近代物理研究所：逐個原子核追蹤弱 r 過程，找出中子俘獲同帶電粒子反應互相競爭嘅位置；中子數 N = 50 嘅同中子異位素由鐵到鎵較難再俘獲中子",
+   "summary": "中國科學院近代物理研究所領導嘅研究，探討弱快中子俘獲過程（弱 r 過程）中核反應之間嘅競爭。弱 r 過程約二十年前提出，係目前唯一已知可以解釋一類貧金屬恆星中鍶、釔、鋯含量偏高嘅核合成情景。同經典 r 過程有大量中子供應不同，弱 r 過程無法長時間維持中子俘獲反應，因此帶電粒子反應扮演重要角色。研究冇只看最終豐度，而係喺每個階段追蹤反應網絡中每個原子核經歷嘅反應，比較隨時間變化嘅核豐度、燃料豐度、溫度同反應速率。研究找出每個有影響力嘅 (α,n) 反應變得活躍嘅溫度範圍，有助更準確選擇實驗束流能量。研究亦發現，由鐵到鎵、中子數 N = 50 嘅同中子異位素明顯改變核合成路徑：50 係中子幻數，這些同中子異位素特別穩定，較不易再俘獲中子，讓帶電粒子反應有機會起作用。研究刊於《Monthly Notices of the Royal Astronomical Society》。",
+   "topic": "放射現象（核反應、核合成）",
+   "source_name": "Chinese Academy of Sciences / phys.org",
+   "source_url": "https://phys.org/news/2026-12-nucleus-tracking-reveals-reactions-weak.html",
+   "source_date": "15/12",
+   "links": [
+    {
+     "label": "MNRAS paper",
+     "url": "https://doi.org/10.1093/mnras/stag1981"
+    }
+   ]
+  },
+  {
+   "title": "SLAC：用共振 X 射線反射，非破壞性地探測超導量子比特接面中只有幾納米厚嘅氧化鋁層，發現層內鋁原子配位並不均勻",
+   "summary": "美國能源部 SLAC 國家加速器實驗室領導嘅團隊，示範一種研究超導量子比特缺陷嘅新方法，研究刊於《Physical Review Applied》。超導量子比特通常用超導鋁同絕緣氧化鋁組成嘅多層結構，稱為約瑟夫森接面。研究人員懷疑接面入面、尤其係氧化層嘅不規則結構可能導致退相干，但氧化層只有幾納米厚，夾喺鋁片之間，以往未能在不損壞樣品嘅情況下研究。團隊喺 SSRL 使用共振 X 射線反射：精細調校 X 射線光子能量，令測量對接面中鋁原子嘅化學環境特別敏感，反射 X 射線喺探測器上形成帶有埋藏氧化層資料嘅圖案。結果顯示，氧化層頂部附近嘅鋁原子傾向與六個氧原子配位，形成八面體結構；較深處則較常見鋁與四個氧原子配位嘅四面體結構。Lee 表示，埋藏氧化層並不是均勻材料，原子排列沿層變化，其中一個界面明顯不同於另一個。一般認為六配位（八面體）結構較多與較長嘅相干時間有關，但原因仍需更多研究。",
+   "topic": "原子世界（X 射線、量子比特）",
+   "source_name": "SLAC National Accelerator Laboratory / phys.org",
+   "source_url": "https://phys.org/news/2026-12-ray-method-reveals-hidden-defects.html",
+   "source_date": "15/12"
+  }
+ ],
+ "question": {
+  "based_on": 1,
+  "topic": "waves",
+  "story": "美國聲學學會：哈德遜河谷莎士比亞劇團新戶外劇場冇牆，金字塔形木板把聲音向四方散射，避免凹圓頂聚焦造成聲學熱點同死點；反射聲若喺大約 50 ms 內到達，耳朵會把它同直達聲融合",
+  "question_en": "The new Samuel H. Scripps Theater Center, the outdoor home of Hudson Valley Shakespeare, has no walls and is sheltered only by a shallow domed roof. The designers fitted pyramid-shaped wood panels into the roof to scatter sound, because an untreated concave dome would concentrate sound. Reflectors then deliver reflections of an actor's voice to the audience. Our ears blend a reflection with the sound travelling directly from the actor if the reflection arrives within about $50\\ \\mathrm{ms}$; reflections that arrive later start to sound like echoes.\n\nAssume that sound travels through the air at a constant speed of $340\\ \\mathrm{m\\ s^{-1}}$. For the comparisons in (b) and (c), take $50\\ \\mathrm{ms}$ as the criterion.\n\nGiven:\n- $1\\ \\mathrm{ms} = 10^{-3}\\ \\mathrm{s}$\n\n(a) A reflection arrives $50\\ \\mathrm{ms}$ after the direct sound. Calculate how much farther the reflected sound travels than the direct sound. (2 marks)\n\n(b) In a model calculation, a reflection travels $10.2\\ \\mathrm{m}$ farther than the direct sound. This path difference is chosen for this calculation; it is not a measurement reported in the news. Calculate the time delay of this reflection, in $\\mathrm{ms}$, and state whether it is blended with the direct sound or starts to sound like an echo. (3 marks)\n\n(c) In another model calculation, a reflection travels $22.1\\ \\mathrm{m}$ farther than the direct sound. This path difference is also chosen for this calculation. Calculate the time delay of this reflection, in $\\mathrm{ms}$, and state whether it is blended with the direct sound or starts to sound like an echo. (3 marks)\n\n(d) Explain why the designers used pyramid-shaped panels to scatter sound, rather than leaving the concave dome untreated. (2 marks)",
+  "question_zh": "新建成嘅 Samuel H. Scripps Theater Center，係哈德遜河谷莎士比亞劇團嘅戶外劇場，冇牆，只靠一個淺圓頂屋頂遮擋。設計人員喺屋頂嵌入金字塔形木板嚟散射聲音，因為未經處理嘅凹圓頂會把聲音集中。之後再用反射板，把演員聲音嘅反射送到觀眾。如果反射聲喺大約 $50\\ \\mathrm{ms}$ 內到達，耳朵會把反射聲同由演員直接傳來嘅聲音融合；較遲到達嘅反射聲就開始聽落似回聲。\n\n假設聲音喺空氣中以 $340\\ \\mathrm{m\\ s^{-1}}$ 嘅恆定速率傳播。(b) 同 (c) 嘅比較以 $50\\ \\mathrm{ms}$ 作為準則。\n\n已知：\n- $1\\ \\mathrm{ms} = 10^{-3}\\ \\mathrm{s}$\n\n(a) 某反射聲比直達聲遲 $50\\ \\mathrm{ms}$ 到達。計算反射聲比直達聲多走幾遠。 （2 分）\n\n(b) 喺一個模型計算中，某反射聲比直達聲多走 $10.2\\ \\mathrm{m}$。呢個路程差係為呢個計算而揀選，並唔係新聞報道嘅測量值。計算呢個反射聲嘅延遲時間，以 $\\mathrm{ms}$ 表示，並指出佢會同直達聲融合，定係開始聽落似回聲。 （3 分）\n\n(c) 喺另一個模型計算中，某反射聲比直達聲多走 $22.1\\ \\mathrm{m}$。呢個路程差同樣係為呢個計算而揀選。計算呢個反射聲嘅延遲時間，以 $\\mathrm{ms}$ 表示，並指出佢會同直達聲融合，定係開始聽落似回聲。 （3 分）\n\n(d) 解釋點解設計人員用金字塔形木板散射聲音，而唔係任由凹圓頂未經處理。 （2 分）",
+  "answer_en": "(a)\n- $50\\ \\mathrm{ms} = 0.050\\ \\mathrm{s}$ (1M)\n- extra distance $= v\\Delta t = 340 \\times 0.050 = 17\\ \\mathrm{m}$ (1A)\n\n(b)\n- $\\Delta t = \\dfrac{\\text{extra distance}}{v} = \\dfrac{10.2}{340}$ (1M)\n- $= 0.030\\ \\mathrm{s} = 30\\ \\mathrm{ms}$ (1A)\n- $30\\ \\mathrm{ms}$ is less than $50\\ \\mathrm{ms}$, so the reflection is blended with the direct sound. (1A)\n\n(c)\n- $\\Delta t = \\dfrac{22.1}{340}$ (1M)\n- $= 0.065\\ \\mathrm{s} = 65\\ \\mathrm{ms}$ (1A)\n- $65\\ \\mathrm{ms}$ is greater than $50\\ \\mathrm{ms}$, so the reflection starts to sound like an echo. (1A)\n\n(d)\n- An untreated concave dome would concentrate the sound, so an actor's voice could seem loud in some audience locations and thin in others. (1)\n- The pyramid-shaped panels scatter sound in many directions, softening the dome's focus and avoiding acoustic hot spots and dead spots. (1)",
+  "answer_zh": "(a)\n- $50\\ \\mathrm{ms} = 0.050\\ \\mathrm{s}$（1M）\n- 多走嘅距離 $= v\\Delta t = 340 \\times 0.050 = 17\\ \\mathrm{m}$（1A）\n\n(b)\n- $\\Delta t = \\dfrac{10.2}{340}$（1M）\n- $= 0.030\\ \\mathrm{s} = 30\\ \\mathrm{ms}$（1A）\n- $30\\ \\mathrm{ms}$ 細過 $50\\ \\mathrm{ms}$，所以反射聲會同直達聲融合。（1A）\n\n(c)\n- $\\Delta t = \\dfrac{22.1}{340}$（1M）\n- $= 0.065\\ \\mathrm{s} = 65\\ \\mathrm{ms}$（1A）\n- $65\\ \\mathrm{ms}$ 大過 $50\\ \\mathrm{ms}$，所以反射聲開始聽落似回聲。（1A）\n\n(d)\n- 未經處理嘅凹圓頂會把聲音集中，令演員把聲喺部分觀眾位置聽落好響，喺其他位置就聽落單薄。（1）\n- 金字塔形木板把聲音向多個方向散射，減弱圓頂嘅聚焦，避免聲學熱點同死點。（1）"
+ }
+}
