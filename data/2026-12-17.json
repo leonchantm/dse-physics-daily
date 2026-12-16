@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-17",
+  "news": [
+    {
+      "title": "中國科學技術大學等：用嵌入氟化鈣晶體嘅釷-229 離子製成固態核鐘，以 148.4 nm 連續紫外光探測，反饋迴路喺 30 小時記錄期間一直運作",
+      "summary": "一般原子鐘用電子躍遷嚟穩定電磁振盪嘅頻率；核鐘就用原子核內部嘅躍遷做頻率參考。釷-229 有一個能量異常低嘅核躍遷，可以用紫外光探測，因此特別有潛力發展成核鐘。中國科學技術大學及其他機構嘅研究人員，把釷-229 離子嵌入氟化鈣晶體，配合激光、探測器同反饋裝置，製成固態核鐘，研究刊於《Physical Review Letters》。佢哋用連續波紫外光探測晶體中嘅離子，量度晶體嘅吸收光譜，揀出一條窄共振作為核鐘嘅參考頻率，並用大約每 10 秒更新一次嘅反饋，令紫外光頻率保持對準呢條核共振。論文指出，核鐘用 148.4 nm 嘅連續波吸收運作；喺晶體中分辨到 D 中心嘅四個四極分量同一條較闊嘅 O 中心共振，反饋作用喺最強嘅窄分量上，並喺 30 小時記錄期間一直運作。輸出由以氫邁射作參考嘅頻率梳量度。論文指出，喺反饋間隔以上，核鐘輸出嘅相對頻率不穩定度約為 1.29 × 10⁻¹¹ (τ/s)^(−1/2)，喺 10⁴ s 時達到 1.24 × 10⁻¹³。另一次 6.6 小時嘅運行，示範咗對第二個四極分量嘅反饋。呢個相對頻率不穩定度描述頻率嘅穩定程度，並唔代表準確度。",
+      "topic": "原子世界（核鐘、紫外光、光子）、波動（電磁波）",
+      "source_name": "phys.org",
+      "source_url": "https://phys.org/news/2026-12-crystal-based-nuclear-clock-sustained.html",
+      "source_date": "16/12",
+      "links": [
+        {
+          "label": "arXiv preprint",
+          "url": "https://arxiv.org/abs/2610.10056"
+        }
+      ]
+    },
+    {
+      "title": "阿姆斯特丹大學／ARCNL：非常乾燥環境下，較平滑玻璃表面滑動時積聚較多靜電，靜電吸引令摩擦力增加；增加表面粗糙度反而令摩擦力減少約 30%",
+      "summary": "摩擦表面可以產生靜電，例如用氣球擦頭髮。阿姆斯特丹大學同 ARCNL 嘅研究人員喺《Physical Review Letters》發表研究，顯示滑動表面產生嘅電，亦會影響佢哋滑動嘅容易程度，並揭示表面粗糙度控制摩擦力嘅一種機制。要減少兩個表面之間嘅摩擦，一般做法係把表面拋光。研究人員喺非常乾燥嘅環境下，把粗糙度唔同（納米尺度）嘅玻璃球滑過玻璃板，發現有時相反做法反而有效：增加表面粗糙度，令摩擦力減少約 30%。佢哋用熒光顯微鏡顯示大約 30 nm 大小嘅細節，觀察兩個玻璃表面實際接觸嘅位置，發現較平滑嘅表面不但接觸面積較大，滑動時亦會積聚同保留明顯較多電荷。表面之間因此產生靜電吸引，就好似頭髮黐住氣球一樣，令摩擦力增加。為咗證明靜電嘅作用，研究人員用軟 X 射線電離周圍氣體，從而中和玻璃表面嘅電荷；放電之後，平滑同粗糙表面受到嘅摩擦力幾乎相同。值得注意嘅係，重新開始滑動後，平滑表面之間嘅摩擦力再次增加，顯示滑動會產生新電荷，影響之後滑動時嘅摩擦力。研究結果對半導體製造尤其相關，因為摩擦力即使只有輕微變化，都可能影響元件定位嘅準確度。",
+      "topic": "力和運動（摩擦力）、電和磁（靜電）",
+      "source_name": "University of Amsterdam / phys.org",
+      "source_url": "https://phys.org/news/2026-12-static-electricity-surfaces-slippery.html",
+      "source_date": "16/12",
+      "links": [
+        {
+          "label": "PRL paper",
+          "url": "https://doi.org/10.1103/9cl1-ztw6"
+        }
+      ]
+    },
+    {
+      "title": "ASTRON：LOFAR 喺 42 至 50 MHz 探測到 11.5 光年外紅矮星 GJ 725A 發出嘅圓偏振射電訊號，係太陽系以外恆星系統已確認嘅最低頻相干射電輻射；三天後再觀測時訊號已消失",
+      "summary": "由荷蘭射電天文研究所 ASTRON 領導嘅國際團隊，用由數萬個天線組成嘅歐洲射電望遠鏡 LOFAR，喺北天搜尋顯示罕見圓偏振嘅射電源；圓偏振係來自強磁化環境嘅訊號特徵。團隊喺 LOFAR 低頻天線巡天（LoLSS）數據中，發現距離地球只有 11.5 光年、有行星環繞嘅紅矮星 GJ 725A 發出嘅訊號。探測發生喺 42 至 50 MHz 之間，團隊表示呢係太陽系以外恆星系統已確認探測到嘅最低頻相干射電輻射。GJ 725A 喺天空移動得異常快，起初射電訊號對唔上任何天體；第一作者 Henrik Edler 表示，計及恆星運動之後，訊號正好落喺呢顆極近嘅恆星上。訊號嘅亮度、低頻同強偏振顯示，佢必定來自「邁射」，即激光嘅天然射電波對應物，所在磁場同木星表面磁場相若。至於訊號由乜嘢驅動，目前仍未清楚：可能係已知岩質行星 GJ 725Ab（質量約為地球三倍，軌道距離約為水星與太陽距離嘅六分之一）同恆星磁場相互作用，可能係一顆未發現、位於寬軌道嘅巨行星上嘅極光，亦可能係恆星本身一次罕見爆發。LOFAR 喺一次一小時嘅觀測中探測到訊號，三天後再觀測時，訊號已經消失。如果訊號以 11.2 日（GJ 725Ab 嘅軌道週期）嘅可預測間隔重現，就會清楚顯示恆星同行星之間有相互作用；只有幾小時嘅較短週期，則會指向巨行星嘅自轉。研究刊於《Astronomy & Astrophysics》。",
+      "topic": "波動（電磁波、無線電波）、天文學",
+      "source_name": "ASTRON / phys.org",
+      "source_url": "https://phys.org/news/2026-12-unexpected-radio-nearest-planet-hosting.html",
+      "source_date": "16/12"
+    },
+    {
+      "title": "亞利桑那大學／NASA：OSIRIS-APEX 探測器飛近地球時，探測到地球海洋反射陽光產生嘅「閃光」，為將來從系外行星反射光判斷是否有海洋作準備",
+      "summary": "從系外行星閃爍海面反射嘅光，可能係宜居嘅線索。科學家把 NASA 由亞利桑那大學領導嘅 OSIRIS-APEX 探測器轉向地球，測試呢種方法，結果刊於《Nature》。探測器為咗借助地球引力飛向目標近地小行星 Apophis，從大約 1000 萬英里（1600 萬公里）外開始收集數據。當時地球位於太陽同探測器之間，只有一彎地球被照亮，提供理想嘅照明角度，從遠處探測海洋閃光，就好似日落時海浪最能映照太陽一樣。NASA 戈達德太空飛行中心嘅 OSIRIS-APEX 項目科學家 Amy Simon 表示，探測器接近時，地球只佔視場一小部分，但仍得到清晰訊號；訊號由探測器嘅可見光及紅外光譜儀收集，並由相機確認，包括地球海洋反射陽光嘅閃光。將來 NASA 嘅「宜居世界天文台」概念，觀測到嘅會係一點點反射光，而唔係行星表面嘅詳細影像。團隊把地球反射入探測器儀器嘅光譜，同較近距離拍攝嘅地球高解像度實時影像比較，從而判斷系外行星嘅嗰點光可能對應哪些行星特徵，例如從雲層之間露出嘅小片海洋。團隊喺 2025 年進行觀測，並會喺 2027 年同 2029 年再次觀測；由於地球表面隨季節變化，額外數據可以進一步完善模型。",
+      "topic": "波動（光的反射）、天文學和航天科學（系外行星）",
+      "source_name": "University of Arizona / phys.org",
+      "source_url": "https://phys.org/news/2026-12-spacecraft-aids-seas-solar-earth.html",
+      "source_date": "16/12"
+    },
+    {
+      "title": "橡樹嶺國家實驗室：Frontier 超級電腦模擬顯示，聚變產生嘅高能 α 粒子雖然激發湍流不穩定性，但同時令穩定嘅「帶狀流」增強約 10 倍，有助解釋 JET 氘氚實驗嘅矛盾結果",
+      "summary": "要維持聚變反應，等離子體要加熱到 1 億 °C 並維持足夠長時間。氘同氚聚變時會產生高能氦核，即 α 粒子；佢哋同其他粒子碰撞會產生熱，但亦早已知道會激發不穩定性，令人擔心影響等離子體熱能嘅約束。2023 年，JET 用 0.2 毫克燃料喺 5 秒脈衝中產生 69 兆焦耳熱能，創下氘氚聚變能量紀錄。關閉前，JET 用模擬 α 粒子行為嘅高能粒子做實驗，發現高能粒子的確驅動新嘅湍流不穩定性，但氘氚等離子體嘅約束出奇地好。通用原子能公司物理學家 Emily Belli 團隊，用橡樹嶺國家實驗室嘅 Frontier 超級電腦運行 CGYRO 等離子體湍流模擬程式，首次模擬高能離子、氘氚燃料離子同電子之間嘅動態相互作用。模擬顯示，高能粒子雖然驅動不穩定性，但呢啲不穩定性亦產生稱為「帶狀流」嘅穩定效應：帶狀流係強大嘅等離子體流，會切斷並撕開湍流渦旋，減少熱損失。模擬顯示高能 α 粒子令呢個穩定效應增強約 10 倍，同 JET 嘅意外結果一致。呢個結果來自電腦模擬，並唔係新嘅實驗測量。ITER 設計目標係用 50 兆瓦外部加熱功率產生 500 兆瓦聚變功率，預計 2034 年開始研究運行。",
+      "topic": "放射現象和核能（核聚變）",
+      "source_name": "Oak Ridge National Laboratory / phys.org",
+      "source_url": "https://phys.org/news/2026-12-frontier-supercomputer-secret-fusion-plasma.html",
+      "source_date": "16/12"
+    }
+  ],
+  "question": {
+    "based_on": 1,
+    "topic": "atomic",
+    "story": "中國科學技術大學等：用嵌入氟化鈣晶體嘅釷-229 離子製成固態核鐘，以 148.4 nm 連續紫外光探測，反饋迴路喺 30 小時記錄期間一直運作",
+    "question_en": "Researchers at the University of Science and Technology of China and other institutions built a solid-state nuclear clock using thorium-229 ions embedded in a calcium fluoride crystal. Unlike an ordinary atomic clock, which uses a transition involving electrons, a nuclear clock uses a transition within atomic nuclei as its frequency reference. Thorium-229 has an unusually low-energy nuclear transition that can be probed using ultraviolet light. The clock used continuous-wave absorption at $148.4\\ \\mathrm{nm}$, and its feedback loop remained active throughout a $30\\ \\mathrm{h}$ record.\n\nFor this question, treat the light of wavelength $148.4\\ \\mathrm{nm}$ as travelling in vacuum.\n\nGiven:\n- $c = 3.00 \\times 10^{8}\\ \\mathrm{m\\ s^{-1}}$\n- $h = 6.63 \\times 10^{-34}\\ \\mathrm{J\\ s}$\n- $1\\ \\mathrm{nm} = 10^{-9}\\ \\mathrm{m}$\n- $1\\ \\mathrm{eV} = 1.60 \\times 10^{-19}\\ \\mathrm{J}$\n\n(a) Express the wavelength $148.4\\ \\mathrm{nm}$ in metres, in scientific notation. (1 mark)\n\n(b) Calculate the frequency of this light. (2 marks)\n\n(c) Calculate the energy of one photon of this light, in joules and in electronvolts. (3 marks)\n\n(d) State the region of the electromagnetic spectrum to which light of wavelength $148.4\\ \\mathrm{nm}$ belongs. (1 mark)\n\n(e) A thorium-229 nucleus absorbs a photon when the photon's energy equals the energy difference between two nuclear energy levels. State the energy difference, in $\\mathrm{eV}$, between the two nuclear energy levels involved in the absorption at $148.4\\ \\mathrm{nm}$. (1 mark)",
+    "question_zh": "中國科學技術大學及其他機構嘅研究人員，用嵌入氟化鈣晶體嘅釷-229 離子，製成固態核鐘。一般原子鐘用涉及電子嘅躍遷；核鐘就用原子核內部嘅躍遷做頻率參考。釷-229 有一個能量異常低嘅核躍遷，可以用紫外光探測。核鐘用 $148.4\\ \\mathrm{nm}$ 嘅連續波吸收運作，反饋迴路喺 $30\\ \\mathrm{h}$ 記錄期間一直運作。\n\n呢題把波長 $148.4\\ \\mathrm{nm}$ 嘅光，當作喺真空中傳播。\n\n已知：\n- $c = 3.00 \\times 10^{8}\\ \\mathrm{m\\ s^{-1}}$\n- $h = 6.63 \\times 10^{-34}\\ \\mathrm{J\\ s}$\n- $1\\ \\mathrm{nm} = 10^{-9}\\ \\mathrm{m}$\n- $1\\ \\mathrm{eV} = 1.60 \\times 10^{-19}\\ \\mathrm{J}$\n\n(a) 把波長 $148.4\\ \\mathrm{nm}$ 以科學記數法用米表示。 （1 分）\n\n(b) 計算呢種光嘅頻率。 （2 分）\n\n(c) 計算呢種光一個光子嘅能量，分別以焦耳同電子伏特表示。 （3 分）\n\n(d) 指出波長 $148.4\\ \\mathrm{nm}$ 嘅光屬於電磁波譜邊個區域。 （1 分）\n\n(e) 當光子能量等於兩個核能級之間嘅能量差時，釷-229 原子核就會吸收呢個光子。指出喺 $148.4\\ \\mathrm{nm}$ 吸收所涉及嘅兩個核能級之間嘅能量差，以 $\\mathrm{eV}$ 表示。 （1 分）",
+    "answer_en": "(a)\n- $148.4\\ \\mathrm{nm} = 148.4 \\times 10^{-9}\\ \\mathrm{m} = 1.484 \\times 10^{-7}\\ \\mathrm{m}$ (1A)\n\n(b)\n- In vacuum, $c = f\\lambda$, so $f = \\dfrac{c}{\\lambda}$. (1M)\n- $f = \\dfrac{3.00 \\times 10^{8}}{1.484 \\times 10^{-7}} = 2.02 \\times 10^{15}\\ \\mathrm{Hz}$ (1A)\n\n(c)\n- $E = \\dfrac{hc}{\\lambda} = \\dfrac{(6.63 \\times 10^{-34})(3.00 \\times 10^{8})}{1.484 \\times 10^{-7}}$ (1M)\n- $= 1.34 \\times 10^{-18}\\ \\mathrm{J}$ (1A)\n- Using the unrounded energy, $E = \\dfrac{1.3403 \\times 10^{-18}}{1.60 \\times 10^{-19}}\\ \\mathrm{eV} \\approx 8.38\\ \\mathrm{eV}$ (1A)\n\n(d)\n- Ultraviolet. (1A)\n\n(e)\n- The energy difference equals the photon energy in (c), about $8.38\\ \\mathrm{eV}$. (1A)",
+    "answer_zh": "(a)\n- $148.4\\ \\mathrm{nm} = 148.4 \\times 10^{-9}\\ \\mathrm{m} = 1.484 \\times 10^{-7}\\ \\mathrm{m}$（1A）\n\n(b)\n- 喺真空中，$c = f\\lambda$，所以 $f = \\dfrac{c}{\\lambda}$。（1M）\n- $f = \\dfrac{3.00 \\times 10^{8}}{1.484 \\times 10^{-7}} = 2.02 \\times 10^{15}\\ \\mathrm{Hz}$（1A）\n\n(c)\n- $E = \\dfrac{hc}{\\lambda} = \\dfrac{(6.63 \\times 10^{-34})(3.00 \\times 10^{8})}{1.484 \\times 10^{-7}}$（1M）\n- $= 1.34 \\times 10^{-18}\\ \\mathrm{J}$（1A）\n- 用未取整嘅能量換算：$E = \\dfrac{1.3403 \\times 10^{-18}}{1.60 \\times 10^{-19}}\\ \\mathrm{eV} \\approx 8.38\\ \\mathrm{eV}$（1A）\n\n(d)\n- 紫外光。（1A）\n\n(e)\n- 能量差等於 (c) 嘅光子能量，約 $8.38\\ \\mathrm{eV}$。（1A）"
+  }
+}
