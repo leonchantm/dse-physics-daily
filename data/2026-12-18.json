@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-18",
+  "news": [
+    {
+      "title": "澳洲國立大學／TMOS：用 InGaAs/ITO 核殼半導體納米線製成自供電短波紅外線探測器，喺 223 K 探測到 6.5 pW（20 MHz 下每脈衝兩粒光子），300 K 下亦可探測 118.1 pW",
+      "summary": "澳洲國立大學（ANU）同 TMOS 研究團隊喺《Advanced Functional Materials》發表成果，用砷化銦鎵（InGaAs）核心配氧化銦錫（ITO）外殼嘅納米線陣列，製成毋須外加電壓嘅短波紅外線光電二極管。核殼結構把吸光路徑同載流子收集路徑分開，同時建立超過 10⁴ V cm⁻¹ 嘅內建電場，改善光耦合並減低電噪聲。器件喺非低溫（noncryogenic）嘅 223 K 下探測到 6.5 pW（20 MHz 下每脈衝兩粒光子），喺室溫 300 K 下亦可探測 118.1 pW，並展示微弱紅外線下嘅單像素成像。",
+      "topic": "原子世界（光子能量）、電磁波（紅外線）、電和磁（電場）",
+      "source_name": "Phys.org / TMOS (ANU)",
+      "source_url": "https://phys.org/news/2026-12-tiny-nanowires-pave-ultrasensitive-infrared.html",
+      "source_date": "17/12",
+      "links": [
+        {
+          "label": "Advanced Functional Materials paper",
+          "url": "https://doi.org/10.1002/adfm.78931"
+        }
+      ]
+    },
+    {
+      "title": "德國 HZDR：提出理論方案，用垂直磁場配金屬電極電壓形成「電勢護欄」，把石墨烯吸收紅外光產生嘅電子同電洞分開收集",
+      "summary": "傳統矽太陽能電池靠半導體能隙發電，無法轉換部分紅外陽光；單層碳原子嘅石墨烯雖然導電性極高，但冇能隙，難以分開光生電子同帶正電嘅電洞。德國赫姆霍茲德累斯頓羅森多夫研究中心（HZDR）喺《Physical Review Applied》提出理論設計：用垂直石墨烯平面嘅磁場令電子同電洞沿相反方向做圓周運動，再喺絕緣層上用窄金屬電極施加電壓形成電勢壘作「電護欄」——負電勢壘排斥電子但讓電洞通過，正電勢壘則相反，藉此把兩種載流子引導至不同電極，有望將來用於捕捉傳統太陽能板錯過嘅紅外光。",
+      "topic": "電和磁（磁場中的帶電粒子、電場）、原子世界（光子與能隙）、能量和能源的使用（太陽能）",
+      "source_name": "ScienceDaily / HZDR",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075343.htm",
+      "source_date": "16/12"
+    },
+    {
+      "title": "哈佛醫學院／萊斯大學：把 InP 納米粒子置於超平滑金基底上，製成長度僅 115 nm 嘅等離子體納米激光器，發射 710 至 870 nm 光",
+      "summary": "傳統激光器要靠光喺兩塊反射鏡之間來回反射形成駐波，腔長通常需為半波長嘅整數倍，難以進一步縮小。哈佛醫學院同萊斯大學團隊改用半導體置於金屬上嘅等離子體（plasmonic）結構，把磷化銦（InP）納米粒子直接放喺超平滑金基底上，將光場同電子集體振盪耦合，製成腔長僅 115 nm 嘅歷來最細激光器之一，發射波長介乎 710 至 870 nm。相比光譜較闊、易重疊嘅傳統螢光染料，納米激光光譜更窄，將來或可用作細胞器甚至病毒嘅「生物條碼」，團隊下一步目標係製成毋須連續金表面嘅獨立激光粒子。",
+      "topic": "波動（駐波、波長、繞射極限）、原子世界（激光與受激發射）",
+      "source_name": "Physics World",
+      "source_url": "https://physicsworld.com/a/nanolasers-get-even-smaller/",
+      "source_date": "16/12"
+    },
+    {
+      "title": "維也納大學／萊頓大學：光學近場電子顯微鏡（ONEM）把近場光轉為電子束同步成像，喺測試結構達約 30 nm 解像度、幀率高達 3 Hz",
+      "summary": "傳統光學顯微鏡受繞射極限限制，難以分辨小於約 200 nm 嘅細節，而掃描式近場探針又慢又易干擾樣本。維也納大學同萊頓大學等國際團隊開發光學近場電子顯微鏡（ONEM），整片照亮樣本，並喺距樣本約 30 nm 處放薄光電陰極，把攜帶次波長細節嘅近場漸逝光轉成空間分佈對應嘅電子流，再用低能電子顯微鏡成像。系統喺納米加工測試結構上達約 30 nm 解像度（約為入射光波長嘅十三分之一）、幀率高達 3 Hz，且樣本只受光照、免受電子束破壞；團隊亦指出技術仍需改良光電陰極等部件以提升靈敏度。",
+      "topic": "波動（光學繞射極限）、原子世界（電子顯微鏡與光電效應）",
+      "source_name": "Physics World",
+      "source_url": "https://physicsworld.com/a/new-microscope-uses-light-and-electrons-to-overcome-the-diffraction-limit-at-high-speed/",
+      "source_date": "16/12"
+    },
+    {
+      "title": "韓國漢陽大學／美國聲學學會：模仿小黃魚嘅短促脈衝叫聲並調節脈衝間隔嵌入數碼訊號，喺南韓統營海域超過 450 m 實測成功傳送及解碼",
+      "summary": "電磁波喺水中衰減極快，水底通訊一般改用聲波，但人工聲納訊號容易被偵測，亦可能影響海洋生物。漢陽大學研究員 Beomsik Kim 喺第 191 屆美國聲學學會會議發表研究，模仿小黃魚（Larimichthys polyactis）自然發出嘅短促重複脈衝聲，透過微調脈衝之間嘅時間間隔嵌入數碼資料，同時保留魚聲嘅基本聲學特徵。團隊喺南韓統營進行海上實測，成功喺超過 450 m 距離重現魚聲並還原資訊；測試期間附近船隻令背景噪音上升，導致較長停頓反而出現更多誤碼，團隊指實際應用前仍需喺不同環境條件下作更多定量分析。",
+      "topic": "波動（聲波與電磁波的傳播、衰減）",
+      "source_name": "Phys.org / Acoustical Society of America",
+      "source_url": "https://phys.org/news/2026-12-mimicking-sea-secret.html",
+      "source_date": "17/12"
+    }
+  ],
+  "question": {
+    "based_on": 1,
+    "topic": "atomic",
+    "story": "澳洲國立大學／TMOS：用 InGaAs/ITO 核殼半導體納米線製成自供電短波紅外線探測器，喺 223 K 探測到 6.5 pW（20 MHz 下每脈衝兩粒光子），300 K 下亦可探測 118.1 pW",
+    "question_en": "Researchers at the Australian National University (ANU) and TMOS developed a self-powered short-wave infrared (SWIR) photodetector made from an array of InGaAs/ITO core–shell semiconductor nanowires. Under self-powered operation (without an external voltage), the detector detected an average optical power of $6.5\\ \\mathrm{pW}$ at $223\\ \\mathrm{K}$ — corresponding to an average of $2$ photons per pulse at a pulse repetition rate of $20\\ \\mathrm{MHz}$ — and $118.1\\ \\mathrm{pW}$ at $300\\ \\mathrm{K}$. The core–shell architecture also builds an internal electric field of more than $10^{4}\\ \\mathrm{V\\ cm^{-1}}$.\n\nFor parts (a) and (b), assume all photons in the pulse train have the same wavelength and travel in vacuum.\n\nGiven:\n- $c = 3.00 \\times 10^{8}\\ \\mathrm{m\\ s^{-1}}$\n- $h = 6.63 \\times 10^{-34}\\ \\mathrm{J\\ s}$\n- $e = 1.60 \\times 10^{-19}\\ \\mathrm{C}$\n- $1\\ \\mathrm{pW} = 10^{-12}\\ \\mathrm{W}$, $1\\ \\mathrm{MHz} = 10^{6}\\ \\mathrm{s^{-1}}$\n\n(a) At $223\\ \\mathrm{K}$, calculate the average energy of one light pulse, in joules. (2 marks)\n\n(b) Given that each pulse contains an average of $2$ photons, calculate:\n(i) the energy of one photon, in joules; (1 mark)\n(ii) the wavelength of the light in vacuum, in $\\mu\\mathrm{m}$. (2 marks)\n\n(c) Taking the magnitude of the internal electric field at the lower bound reported by the researchers, $E = 1.0 \\times 10^{4}\\ \\mathrm{V\\ cm^{-1}}$, convert $E$ to $\\mathrm{V\\ m^{-1}}$ and calculate the magnitude of the electric force acting on an electron in this field. (2 marks)\n\n(d) At $300\\ \\mathrm{K}$ (room temperature), the minimum detected power ($118.1\\ \\mathrm{pW}$) is much higher than at $223\\ \\mathrm{K}$ ($6.5\\ \\mathrm{pW}$). Based on the report, explain briefly why detecting extremely faint infrared light is harder at room temperature. (1 mark)",
+    "question_zh": "澳洲國立大學（ANU）同 TMOS 研究人員用 InGaAs/ITO 核殼半導體納米線陣列，研製出自供電短波紅外線（SWIR）光電探測器。喺自供電運作（毋須外加電壓）下，探測器喺 $223\\ \\mathrm{K}$ 探測到平均光功率 $6.5\\ \\mathrm{pW}$——相當於脈衝重複頻率為 $20\\ \\mathrm{MHz}$ 時每脈衝平均 $2$ 粒光子——並喺 $300\\ \\mathrm{K}$ 探測到 $118.1\\ \\mathrm{pW}$。核殼結構同時建立超過 $10^{4}\\ \\mathrm{V\\ cm^{-1}}$ 嘅內建電場。\n\n就 (a) 及 (b) 部，假設脈衝列中所有光子具有相同波長並喺真空中傳播。\n\n已知：\n- $c = 3.00 \\times 10^{8}\\ \\mathrm{m\\ s^{-1}}$\n- $h = 6.63 \\times 10^{-34}\\ \\mathrm{J\\ s}$\n- $e = 1.60 \\times 10^{-19}\\ \\mathrm{C}$\n- $1\\ \\mathrm{pW} = 10^{-12}\\ \\mathrm{W}$，$1\\ \\mathrm{MHz} = 10^{6}\\ \\mathrm{s^{-1}}$\n\n(a) 喺 $223\\ \\mathrm{K}$ 下，計算一個光脈衝嘅平均能量（以焦耳為單位）。（2 分）\n\n(b) 已知每個脈衝平均包含 $2$ 粒光子，計算：\n(i) 一粒光子嘅能量（以焦耳為單位）；（1 分）\n(ii) 該光喺真空中嘅波長（以 $\\mu\\mathrm{m}$ 為單位）。（2 分）\n\n(c) 取研究人員報告嘅內建電場量值下限 $E = 1.0 \\times 10^{4}\\ \\mathrm{V\\ cm^{-1}}$，將 $E$ 換算為 $\\mathrm{V\\ m^{-1}}$，並計算一粒電子喺該電場中受到嘅電力大小。（2 分）\n\n(d) 喺 $300\\ \\mathrm{K}$（室溫）下，探測器測到嘅最低光功率（$118.1\\ \\mathrm{pW}$）遠高於 $223\\ \\mathrm{K}$ 時嘅數值（$6.5\\ \\mathrm{pW}$）。根據報道，簡述點解喺室溫下探測極微弱紅外光會較困難。（1 分）",
+    "answer_en": "(a)\n- $P = 6.5\\ \\mathrm{pW} = 6.5 \\times 10^{-12}\\ \\mathrm{W}$ and $f_{\\mathrm{pulse}} = 20\\ \\mathrm{MHz} = 2.0 \\times 10^{7}\\ \\mathrm{s^{-1}}$; $E_{\\mathrm{pulse}} = \\dfrac{P}{f_{\\mathrm{pulse}}} = \\dfrac{6.5 \\times 10^{-12}}{2.0 \\times 10^{7}}$ (1M)\n- $= 3.25 \\times 10^{-19}\\ \\mathrm{J}$ (1A)\n\n(b)\n(i)\n- $E_{\\mathrm{photon}} = \\dfrac{3.25 \\times 10^{-19}}{2} = 1.625 \\times 10^{-19}\\ \\mathrm{J} \\approx 1.63 \\times 10^{-19}\\ \\mathrm{J}$ (1A)\n(ii)\n- Using $E_{\\mathrm{photon}} = \\dfrac{hc}{\\lambda}$, $\\lambda = \\dfrac{hc}{E_{\\mathrm{photon}}} = \\dfrac{6.63 \\times 10^{-34} \\times 3.00 \\times 10^{8}}{1.625 \\times 10^{-19}}$ (1M)\n- $= 1.224 \\times 10^{-6}\\ \\mathrm{m} \\approx 1.22\\ \\mu\\mathrm{m}$ (1A)\n\n(c)\n- $E = 1.0 \\times 10^{4}\\ \\mathrm{V\\ cm^{-1}} = 1.0 \\times 10^{4} \\times 100 = 1.0 \\times 10^{6}\\ \\mathrm{V\\ m^{-1}}$ (1M)\n- $F = eE = 1.60 \\times 10^{-19} \\times 1.0 \\times 10^{6} = 1.6 \\times 10^{-13}\\ \\mathrm{N}$ (1A)\n\n(d)\n- At room temperature, unwanted electrical noise signals are stronger and can overwhelm the weak infrared signal being measured. (1)",
+    "answer_zh": "(a)\n- $P = 6.5\\ \\mathrm{pW} = 6.5 \\times 10^{-12}\\ \\mathrm{W}$，$f_{\\mathrm{pulse}} = 20\\ \\mathrm{MHz} = 2.0 \\times 10^{7}\\ \\mathrm{s^{-1}}$；$E_{\\mathrm{pulse}} = \\dfrac{P}{f_{\\mathrm{pulse}}} = \\dfrac{6.5 \\times 10^{-12}}{2.0 \\times 10^{7}}$（1M）\n- $= 3.25 \\times 10^{-19}\\ \\mathrm{J}$（1A）\n\n(b)\n(i)\n- $E_{\\mathrm{photon}} = \\dfrac{3.25 \\times 10^{-19}}{2} = 1.625 \\times 10^{-19}\\ \\mathrm{J} \\approx 1.63 \\times 10^{-19}\\ \\mathrm{J}$（1A）\n(ii)\n- 由 $E_{\\mathrm{photon}} = \\dfrac{hc}{\\lambda}$，得 $\\lambda = \\dfrac{hc}{E_{\\mathrm{photon}}} = \\dfrac{6.63 \\times 10^{-34} \\times 3.00 \\times 10^{8}}{1.625 \\times 10^{-19}}$（1M）\n- $= 1.224 \\times 10^{-6}\\ \\mathrm{m} \\approx 1.22\\ \\mu\\mathrm{m}$（1A）\n\n(c)\n- $E = 1.0 \\times 10^{4}\\ \\mathrm{V\\ cm^{-1}} = 1.0 \\times 10^{4} \\times 100 = 1.0 \\times 10^{6}\\ \\mathrm{V\\ m^{-1}}$（1M）\n- $F = eE = 1.60 \\times 10^{-19} \\times 1.0 \\times 10^{6} = 1.6 \\times 10^{-13}\\ \\mathrm{N}$（1A）\n\n(d)\n- 室溫下唔需要嘅電噪聲訊號較強，容易蓋過要量度嘅微弱紅外光訊號。（1）"
+  }
+}
