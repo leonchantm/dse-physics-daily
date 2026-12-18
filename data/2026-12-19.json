@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-19",
+  "news": [
+    {
+      "title": "達姆施塔特工業大學：用非線性干涉儀，從可見光干涉重組 1550 nm 向量光束嘅空間偏振圖案，毋須探測紅外光子；離軸全息術每個偏振設定只需一幅影像，而相移全息術需要四幅",
+      "summary": "向量光束嘅偏振方向會隨光束上嘅位置改變，形成輻條或漩渦等圖案。研究人員用激光泵浦兩塊非線性晶體，每塊都可以產生一對光子：一粒可見「訊號」光子，同一粒 1550 nm 嘅「閒頻」光子。閒頻光經渦旋波片變成向量光束，但本身從未被探測。因為無法分辨光子對喺邊塊晶體產生，隱藏嘅偏振圖案會喺可見光子嘅干涉中重現。團隊為兩個偏振設定記錄可見光干涉，重組出未被探測嘅紅外光偏振圖案。離軸全息術每個偏振設定只需一幅影像，振幅重組改善約 23%，訊號雜訊比改善約 15%，但大約五分一光束面積出現相位誤差；相移全息術每個偏振設定要四幅影像，但相位圖較準確。",
+      "topic": "波動（光的偏振、干涉、電磁波）、原子世界（光子）",
+      "source_name": "Phys.org / SPIE",
+      "source_url": "https://phys.org/news/2026-12-hidden-polarization-patterns-quantum.html",
+      "source_date": "18/12"
+    },
+    {
+      "title": "名古屋大學／J-PARC：先把 μ 子減速，再以射頻聚焦加速；新束流能量約為原型嘅三倍、強度約為 200 倍，目標係 200 MeV 束流",
+      "summary": "μ 子產生時速度同方向不一。J-PARC 先讓正 μ 子打入二氧化硅氣凝膠，減速後俘獲電子形成 μ 子素；飄出嘅 μ 子素再用紫外激光剝走電子，釋出嘅 μ 子速度只有光速約 0.002%，而且方向同速率一致。之後射頻四極器用振盪電場把 μ 子聚焦並加速。μ 子靜止時平均壽命約 2.2 μs，但衰變係概率過程，部分 μ 子存活得較耐，可以繼續加速。報道指新束流能量約為兩年前原型嘅三倍、強度約為 200 倍；2024 年原型曾把冷卻後嘅 μ 子束加速至光速約 4%。目標係 200 MeV、速度超過光速 90% 嘅束流，能量比現階段高逾 600 倍，並用作獨立量度 μ 子反常磁矩。",
+      "topic": "力和運動（加速）、原子世界（粒子）、放射現象和核能",
+      "source_name": "Phys.org / Nagoya University",
+      "source_url": "https://phys.org/news/2026-12-muons-scientists-sluggish.html",
+      "source_date": "18/12"
+    },
+    {
+      "title": "香港科技大學／清華大學：提出確定性磁翻轉嘅統一理論，要令目標磁狀態同其他狀態之間嘅翻轉對稱性全部破缺，先可以可靠地把磁狀態翻到指定方向",
+      "summary": "磁性記憶體用磁序方向儲存「0」同「1」。團隊喺《物理評論快報》提出「翻轉對稱性」概念：若要把系統由任意初始狀態，可靠地翻到唯一指定嘅最終狀態，連接目標狀態同其他狀態嘅翻轉對稱性必須全部破缺。理論用非對稱狀態、非對稱勢壘同非對稱力矩三種機制解釋點樣破缺呢啲對稱性，並涵蓋鐵磁體、反鐵磁體同新興嘅交變磁體。研究屬理論同原子自旋模擬，為設計更可靠嘅磁性記憶體提供指引。",
+      "topic": "電和磁（磁性、磁記憶）",
+      "source_name": "Phys.org / HKUST",
+      "source_url": "https://phys.org/news/2026-12-physicists-uncover-fundamental-magnetic-memory.html",
+      "source_date": "18/12"
+    },
+    {
+      "title": "勞倫斯利福摩爾國家實驗室：阿波羅月球樣本嘅鋅同位素組成隨 KREEP 含量變化，顯示較重鋅同位素嘅富集或源於月球形成之後嘅除氣，而不一定來自巨型撞擊",
+      "summary": "較輕嘅鋅同位素較容易在蒸發時逃逸，留下較多重同位素。阿波羅月球樣本比重鋅同位素嘅比例高於地球或早期太陽系隕石，顯示揮發物曾經逃逸。過去數十年常把這損失歸因於忒伊亞與早期地球嘅巨型撞擊。新分析發現樣本嘅鋅同位素組成隨 KREEP（富含鉀、稀土元素同磷嘅殘餘岩漿物質）含量變化，顯示失去輕鋅同位素嘅可能係 KREEP，而除氣必須發生喺月球已經形成之後。這打開咗月球由本來就缺少揮發物嘅材料組成嘅可能性，但作者指仍需要一塊不含 KREEP 嘅月球岩石來檢驗。",
+      "topic": "放射現象和核能（同位素）、天文學和航天科學（月球形成）",
+      "source_name": "Phys.org / LLNL",
+      "source_url": "https://phys.org/news/2026-12-zinc-moon-lost-elements-giant.html",
+      "source_date": "17/12"
+    },
+    {
+      "title": "NASA／ESA／CSA 韋伯太空望遠鏡：原始星系 Hebe 存在於宇宙只有 4.4 億歲時，觀測顯示它很可能富含類似宇宙首批恆星、主要由氫和氦組成嘅第三星族星",
+      "summary": "天文學家長期推測，大爆炸後仍有只含氫和氦嘅原始氣體雲，其後才塌縮形成恆星。韋伯觀測到宇宙只有 4.4 億歲時嘅星系 Hebe，研究顯示它很可能富含第三星族星：這類星非常光亮、質量大，主要由氫和氦組成，沒有更重元素。分析顯示 Hebe 嘅恆星平均質量可能超過 100 個太陽質量。研究人員亦找到兩個星團，證據顯示兩者都至少有 50% 係第三星族星，支持首批恆星也會成團形成嘅理論。這些是觀測分析得出嘅推論，並非直接逐粒量度恆星成分。",
+      "topic": "天文學和航天科學（早期宇宙、恆星）、波動（紅外線）",
+      "source_name": "ESA/Webb",
+      "source_url": "https://esawebb.org/news/weic2623/",
+      "source_date": "18/12"
+    }
+  ],
+  "question": {
+    "based_on": 1,
+    "topic": "atomic",
+    "story": "達姆施塔特工業大學：用非線性干涉儀，從可見光干涉重組 1550 nm 向量光束嘅空間偏振圖案，毋須探測紅外光子；離軸全息術每個偏振設定只需一幅影像，而相移全息術需要四幅",
+    "question_en": "Researchers at the Technical University of Darmstadt used a nonlinear interferometer to reconstruct the spatial polarization pattern of a vector beam of wavelength $1550\\ \\mathrm{nm}$. The infrared \"idler\" photons were never detected; the pattern was read out from the interference of visible \"signal\" photons. Off-axis holography required one image per polarization setting, instead of the four images per polarization setting required by phase-shifting holography. The team recorded the visible interference for two polarization settings.\n\nFor parts (b) and (c), assume that the $1550\\ \\mathrm{nm}$ light travels in vacuum and that all of these photons have this wavelength.\n\nGiven:\n- $c = 3.00 \\times 10^{8}\\ \\mathrm{m\\ s^{-1}}$\n- $h = 6.63 \\times 10^{-34}\\ \\mathrm{J\\ s}$\n- $1\\ \\mathrm{nm} = 10^{-9}\\ \\mathrm{m}$\n\n(a) State what is meant by the polarization of light, and explain why light can be polarized but sound in air cannot. (3 marks)\n\n(b) Calculate the frequency of the $1550\\ \\mathrm{nm}$ light in vacuum. (2 marks)\n\n(c) Calculate the energy of one photon of this light, in joules. (2 marks)\n\n(d) The visible interference was recorded for two polarization settings. Calculate the total number of images required\n(i) by off-axis holography; (1 mark)\n(ii) by phase-shifting holography. (1 mark)",
+    "question_zh": "德國達姆施塔特工業大學研究人員用非線性干涉儀，重組波長為 $1550\\ \\mathrm{nm}$ 嘅向量光束嘅空間偏振圖案。紅外「閒頻」光子從未被探測；圖案係由可見光「訊號」光子嘅干涉讀出。離軸全息術每個偏振設定只需一幅影像，而相移全息術每個偏振設定需要四幅影像。團隊為兩個偏振設定記錄可見光干涉。\n\n就 (b) 及 (c) 部，假設該 $1550\\ \\mathrm{nm}$ 光喺真空中傳播，而且這些光子都具有呢個波長。\n\n已知：\n- $c = 3.00 \\times 10^{8}\\ \\mathrm{m\\ s^{-1}}$\n- $h = 6.63 \\times 10^{-34}\\ \\mathrm{J\\ s}$\n- $1\\ \\mathrm{nm} = 10^{-9}\\ \\mathrm{m}$\n\n(a) 寫出光嘅偏振係咩意思，並解釋點解光可以偏振，但空氣中嘅聲音唔可以。（3 分）\n\n(b) 計算該 $1550\\ \\mathrm{nm}$ 光喺真空中嘅頻率。（2 分）\n\n(c) 計算此光一粒光子嘅能量，以焦耳為單位。（2 分）\n\n(d) 可見光干涉係為兩個偏振設定記錄嘅。計算所需影像總數：\n(i) 用離軸全息術；（1 分）\n(ii) 用相移全息術。（1 分）",
+    "answer_en": "(a)\n- Polarization means that the oscillations of the electric field of the light are restricted to one direction perpendicular to the direction of propagation. (1)\n- Light is a transverse wave, so it can be polarized. (1)\n- Sound in air is a longitudinal wave, so it cannot be polarized. (1)\n\n(b)\n- $f = \\dfrac{c}{\\lambda} = \\dfrac{3.00 \\times 10^{8}}{1550 \\times 10^{-9}}$ (1M)\n- $= 1.935 \\times 10^{14}\\ \\mathrm{Hz} \\approx 1.94 \\times 10^{14}\\ \\mathrm{Hz}$ (1A)\n\n(c)\n- $E = \\dfrac{hc}{\\lambda} = \\dfrac{6.63 \\times 10^{-34} \\times 3.00 \\times 10^{8}}{1550 \\times 10^{-9}}$ (1M)\n- $= 1.283 \\times 10^{-19}\\ \\mathrm{J} \\approx 1.28 \\times 10^{-19}\\ \\mathrm{J}$ (1A)\n\n(d)\n(i)\n- $1 \\times 2 = 2$ images (1A)\n(ii)\n- $4 \\times 2 = 8$ images (1A)",
+    "answer_zh": "(a)\n- 偏振係指光嘅電場振盪被限制喺垂直於傳播方向嘅一個方向上。（1）\n- 光係橫波，所以可以偏振。（1）\n- 空氣中嘅聲音係縱波，所以唔可以偏振。（1）\n\n(b)\n- $f = \\dfrac{c}{\\lambda} = \\dfrac{3.00 \\times 10^{8}}{1550 \\times 10^{-9}}$（1M）\n- $= 1.935 \\times 10^{14}\\ \\mathrm{Hz} \\approx 1.94 \\times 10^{14}\\ \\mathrm{Hz}$（1A）\n\n(c)\n- $E = \\dfrac{hc}{\\lambda} = \\dfrac{6.63 \\times 10^{-34} \\times 3.00 \\times 10^{8}}{1550 \\times 10^{-9}}$（1M）\n- $= 1.283 \\times 10^{-19}\\ \\mathrm{J} \\approx 1.28 \\times 10^{-19}\\ \\mathrm{J}$（1A）\n\n(d)\n(i)\n- $1 \\times 2 = 2$ 幅影像（1A）\n(ii)\n- $4 \\times 2 = 8$ 幅影像（1A）"
+  }
+}
