@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-20",
+  "news": [
+    {
+      "title": "加那利天體物理研究所：GTC 自適應光學系統每秒修正大氣湍流 1,000 次，紅外空間解像度約 25–40 毫角秒；6 月 30 日觀測 G231-52 時斯特列爾比超過 70%，高於 65% 嘅性能要求",
+      "summary": "地面望遠鏡觀測夜空時，星光經過大氣，溫度、濕度同氣壓嘅變化令影像模糊。自適應光學量度呢種變形，再用可變形鏡修正。2026 年 4 月起，GRANCAIN 紅外相機開始接收經 GTCAO 修正嘅光。報道指 GTCAO 每秒修正光線 1,000 次，令 GTC 做到接近衍射極限嘅紅外成像，空間解像度約 25–40 毫角秒；比冇大氣修正時好超過 10 倍，比哈勃太空望遠鏡好四倍，比詹姆斯·韋伯太空望遠鏡好大約 1.5 倍。DG CVn 係距離約 59 光年嘅年輕雙星，由兩顆相同嘅紅矮星組成；修正後，每顆星嘅核心都可以用接近衍射極限嘅解像度睇到。6 月 30 日晚上觀測恆星 G231-52、仰角 57.7° 時，斯特列爾比超過 70%，高於系統 65% 嘅性能要求。主鏡 36 塊鏡片嘅對準精度達到數十納米。",
+      "topic": "波動（光的反射、折射、衍射）、天文學和航天科學（望遠鏡）",
+      "source_name": "Phys.org / IAC",
+      "source_url": "https://phys.org/news/2026-12-optics-sharpen-ground-based-telescope.html",
+      "source_date": "19/12"
+    },
+    {
+      "title": "伯明翰大學：LIGO–Virgo–KAGRA 確認 100 個新引力波訊號，累積偵測達 490 個；當中 GW250207 由約 35 同 30 倍太陽質量嘅黑洞喺約 6.5 億光年外合併產生",
+      "summary": "最新結果來自第四次觀測，時間由 2023 年 5 月至 2025 年 11 月，收錄於引力波暫現源目錄 GWTC-6.0。新確認 100 個訊號，令總數達 490。其中 8 個事件顯示形成質量約為太陽 100 倍或以上嘅黑洞殘骸；報道指這類黑洞通常不能由單一恆星塌縮形成。9 個訊號顯示黑洞自轉喺引力波上留下可量度痕跡，研究人員認為部分黑洞或來自星團等擠迫環境。GW250207 嘅訊號特別清晰，可以研究黑洞互相旋近時嘅擺動。另有 6 個事件喺黑洞自旋測量上出現輕微差異；目錄首次對系統誤差作詳細統計評估，而這些差異同詮釋訊號所用理論模型嘅假設有關。",
+      "topic": "波動（引力波）、天文學和航天科學（黑洞）",
+      "source_name": "Phys.org / University of Birmingham",
+      "source_url": "https://phys.org/news/2026-12-gravitational-discoveries-reveal-black-hole.html",
+      "source_date": "19/12"
+    },
+    {
+      "title": "華沙大學等：約 2 特斯拉磁場令層狀磁性半導體 CrSBr 中激子能量大幅移動；一條光學躍遷向低能量移動超過 100 meV，另一條向相反方向移動約 85 meV",
+      "summary": "鉻硫溴（CrSBr）由原子級薄層組成，係半導體，亦有磁性。溫度低於 132 K 時出現反鐵磁序：每一層被磁化，相鄰層嘅磁化方向相反。光被吸收會產生激子，即短壽命嘅電子–電洞對；激子能量強烈取決於相鄰層磁矩嘅取向。團隊研究較高能量範圍，發現兩條對磁場特別敏感嘅光學躍遷。外加磁場會令相鄰層嘅磁化傾斜，到大約 2 T 時所有磁矩指向同一方向。團隊嘅計算顯示，這會改變材料嘅能帶結構，因而改變激子能量，並解釋點解一條躍遷能量下降、另一條上升。報道指這效應係光能量嘅幾個百分比，比至今喺其他材料觀察到嘅效應強接近一個數量級。",
+      "topic": "電和磁（磁場）、原子世界（能級、光譜）",
+      "source_name": "Phys.org / University of Warsaw",
+      "source_url": "https://phys.org/news/2026-12-tesla-field-shifts-exciton-energies.html",
+      "source_date": "19/12"
+    },
+    {
+      "title": "ESO 等：恆星 DESI 1917 嘅鐵含量少於太陽嘅百萬分之一，卻有異常高嘅鍶同鋇；按其特殊化學組成，估計可能超過 130 億歲",
+      "summary": "天文學家用包括 ESO 甚大望遠鏡在內嘅望遠鏡，辨認出古老恆星 DESI 1917。它的鐵含量少於太陽嘅百萬分之一，屬已知最貧鐵嘅恆星之一，但同時有相對較高嘅較重元素，尤其係鍶同鋇，這種組合以前未見過。研究人員認為它很可能由宇宙首批恆星之一嘅殘餘物形成。領導作者 David Aguado 表示，目前未能確定它何時誕生，但其特殊化學組成顯示它可能超過 130 億歲；這係根據成分作出嘅估計，並非直接測定年齡。比鐵更重嘅元素可以經中子俘獲形成，但現有、針對鐵含量如此低嘅恆星嘅超新星模型，未能解釋所見嘅鍶同鋇含量。",
+      "topic": "放射現象和核能（核反應、中子俘獲）、天文學和航天科學（恆星）",
+      "source_name": "Phys.org / ESO",
+      "source_url": "https://phys.org/news/2026-12-star-billion-years-reveals-unexpected.html",
+      "source_date": "18/12"
+    },
+    {
+      "title": "雙子望遠鏡（TTT）：追蹤 249 顆細小近地小行星，測定其中 161 顆嘅自轉週期；156 顆快過 2.2 小時嘅碎石堆極限，87 顆喺 10 分鐘內自轉一周",
+      "summary": "Universe Today 報道，天文學家用西班牙泰德天文台新投入運作嘅雙子望遠鏡（TTT），追蹤 249 顆細小近地小行星，並測定其中 161 顆嘅自轉週期。其中 156 顆自轉快過每 2.2 小時一周；報道指，較大嘅碎石堆小行星若自轉快過這個限度，會被拆散。87 顆喺少於 10 分鐘內自轉一周。按大小分類後，越細嘅小行星越常係快速自轉者：闊 60 至 140 米嘅約 61–80%，25 至 60 米嘅約 77–89%，細過 25 米嘅約 94–96%。2025 WR7 每 5.44 秒自轉一周。較細小行星可以靠固體結構或微粒之間微弱嘅范德華力維持完整。這些比例係按估計大小分類得出嘅範圍。",
+      "topic": "力和運動（圓周運動、自轉）、天文學和航天科學（小行星）",
+      "source_name": "Universe Today",
+      "source_url": "https://www.universetoday.com/articles/most-small-near-earth-asteroids-are-spinning-wildly-fast",
+      "source_date": "17/12"
+    }
+  ],
+  "question": {
+    "based_on": 1,
+    "topic": "waves",
+    "story": "加那利天體物理研究所：GTC 自適應光學系統每秒修正大氣湍流 1,000 次，紅外空間解像度約 25–40 毫角秒；6 月 30 日觀測 G231-52 時斯特列爾比超過 70%，高於 65% 嘅性能要求",
+    "question_en": "The Gran Telescopio Canarias (GTC) uses an adaptive optics system, GTCAO, to correct the blurring caused by Earth's atmosphere. Variations in temperature, humidity and pressure in the atmosphere distort the light arriving from space. GTCAO measures this distortion and corrects it with a deformable mirror. The system corrects the light 1,000 times per second.\n\nOn the night of 30 June 2026, while observing the star G231-52 at an elevation of 57.7°, GTCAO achieved a Strehl ratio of more than 70%. The Strehl ratio compares the image obtained with the ideal image that the telescope would produce if it were not affected by atmospheric turbulence. The closer the Strehl ratio is to 100%, the greater the concentration of light at the centre of the image. The system's performance requirement was 65%.\n\nAssume that the corrections are made at regular intervals.\n\n(a) Calculate the time interval between two successive corrections made by GTCAO, in milliseconds. (2 marks)\n\n(b) Using the idea of refraction, explain why variations in temperature, humidity and pressure in the atmosphere can blur the image of a star. (2 marks)\n\n(c) In a calculation model, a ray of starlight strikes the deformable mirror at an angle of incidence of 30°. This angle is chosen for this calculation; it is not a value reported in the news. At the point of incidence, treat the mirror as a plane reflecting surface. The angle of incidence is measured from the normal.\n(i) State the angle of reflection. (1 mark)\n(ii) Calculate the angle between the incident ray and the reflected ray. (1 mark)\n\n(d) State whether the Strehl ratio of more than 70% exceeded the performance requirement of 65%, and state what a Strehl ratio closer to 100% indicates about the concentration of light in the image. (2 marks)",
+    "question_zh": "加那利大型望遠鏡（GTC）用自適應光學系統 GTCAO，修正地球大氣造成嘅模糊。大氣中溫度、濕度同氣壓嘅變化，會令來自太空嘅光變形。GTCAO 量度這種變形，再用可變形鏡修正。系統每秒修正光線 1,000 次。\n\n2026 年 6 月 30 日晚上，觀測恆星 G231-52、仰角 57.7° 時，GTCAO 達到超過 70% 嘅斯特列爾比。斯特列爾比比較所得影像，同望遠鏡如果不受大氣湍流影響時會產生嘅理想影像。斯特列爾比越接近 100%，光就越集中喺影像中央。系統嘅性能要求係 65%。\n\n假設修正以均勻嘅時間間隔進行。\n\n(a) 計算 GTCAO 兩次相繼修正之間嘅時間間隔，以毫秒表示。（2 分）\n\n(b) 用折射嘅概念，解釋點解大氣中溫度、濕度同氣壓嘅變化會令恆星影像變模糊。（2 分）\n\n(c) 喺一個計算模型中，一條星光光線以 30° 嘅入射角射向可變形鏡。這個角度係為這個計算而揀選，並唔係新聞報道嘅數值。喺入射點，把鏡視為平面反射面。入射角由法線量度。\n(i) 寫出反射角。（1 分）\n(ii) 計算入射線同反射線之間嘅夾角。（1 分）\n\n(d) 指出超過 70% 嘅斯特列爾比有冇超過 65% 嘅性能要求，並寫出斯特列爾比越接近 100%，代表影像中光嘅集中程度點樣。（2 分）",
+    "answer_en": "(a)\n- The corrections are made at regular intervals, so the interval is the reciprocal of 1,000 corrections per second. (1M)\n- Time interval $= \\dfrac{1}{1000}\\ \\mathrm{s} = 0.001\\ \\mathrm{s} = 1\\ \\mathrm{ms}$ (1A)\n\n(b)\n- Different parts of the atmosphere have different temperatures, humidity or pressure, so they have different refractive indices. (1)\n- Light from the star is refracted by different amounts, so the wavefront is distorted and the image is blurred. (1)\n\n(c)\n(i)\n- $30^{\\circ}$, because the angle of reflection equals the angle of incidence, both measured from the normal. (1A)\n(ii)\n- Angle between the incident ray and the reflected ray $= 30^{\\circ} + 30^{\\circ} = 60^{\\circ}$ (1A)\n\n(d)\n- More than 70% is greater than 65%, so the performance requirement was exceeded. (1)\n- A Strehl ratio closer to 100% means that more of the light is concentrated at the centre of the image, closer to the ideal image without atmospheric turbulence. (1)",
+    "answer_zh": "(a)\n- 修正以均勻嘅時間間隔進行，所以間隔係每秒 1,000 次修正嘅倒數。（1M）\n- 時間間隔 $= \\dfrac{1}{1000}\\ \\mathrm{s} = 0.001\\ \\mathrm{s} = 1\\ \\mathrm{ms}$（1A）\n\n(b)\n- 大氣不同部分嘅溫度、濕度或氣壓不同，所以折射率不同。（1）\n- 來自恆星嘅光被折射嘅程度不同，波前因而變形，影像變模糊。（1）\n\n(c)\n(i)\n- $30^{\\circ}$，因為反射角等於入射角，兩者都由法線量度。（1A）\n(ii)\n- 入射線同反射線之間嘅夾角 $= 30^{\\circ} + 30^{\\circ} = 60^{\\circ}$（1A）\n\n(d)\n- 超過 70% 大過 65%，所以性能要求被超過。（1）\n- 斯特列爾比越接近 100%，代表越多光集中喺影像中央，越接近冇大氣湍流時嘅理想影像。（1）"
+  }
+}
