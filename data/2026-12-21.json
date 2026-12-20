@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-21",
+  "news": [
+    {
+      "title": "科羅拉多大學博爾德分校：斑衣蠟蟬成蟲用尾部附肢底部嘅彈性結構儲存彈性勢能，再迅速彈出，把黏稠蜜露液滴彈走；附肢加速度約 32,000 ft s⁻²，報道指大約係獵豹加速至全速時加速度嘅 1,000 倍",
+      "summary": "斑衣蠟蟬吸食植物汁液，排出黏稠嘅含糖廢液，稱為蜜露。喺呢種昆蟲嘅尺度，表面張力可以強過重力，令液滴黏住昆蟲而唔會跌走。研究人員用微型電腦斷層掃描觀察尾部，並用高速攝影機拍攝排出廢液嘅過程。若蟲把稱為肛刺突嘅尾部附肢好像門鉸咁擺動，把液滴擠走。成蟲嘅刺突較長，底部有彈性結構：蜜露積聚時，刺突向後移動並壓縮呢個結構，然後向前彈出，好像彈弓咁把液滴彈走。報道指刺突加速度可達約每秒平方 32,000 呎，大約係獵豹加速至全速時加速度嘅 1,000 倍。研究於 2026 年 12 月 15 日發表於 PNAS Nexus。",
+      "topic": "力和運動（加速度、能量）、表面張力",
+      "source_name": "Phys.org / University of Colorado Boulder",
+      "source_url": "https://phys.org/news/2026-12-lanternfly-sticky-built-catapult.html",
+      "source_date": "20/12"
+    },
+    {
+      "title": "蓋亞望遠鏡第四批數據：公布約 4,000 個新系外行星候選體，其中 362 個來自星光變暗，約 3,600 個來自恆星位置擺動；候選體仍須後續觀測確認",
+      "summary": "蓋亞合作組於 2026 年 12 月 2 日發布第四批數據，精確描繪銀河系約 20 億顆恆星嘅位置同運動。報道指這批數據找出約 4,000 個新系外行星候選體，多過當時已發現、仍待確認嘅系外行星數目嘅一半。凌星方法利用行星經過恆星前方時，恆星亮度出現微小而週期性嘅下降；蓋亞並非為此設計，對每顆星嘅取樣相隔數月，但仍公布 362 個新凌星行星候選體，已排除先前確認或報道過嘅對象。天體測量方法則追蹤恆星受伴星引力牵引而產生嘅輕微擺動，追蹤時間超過五年。這種方法較易偵測質量較大嘅天體，目前未能偵測類地行星。報道指，即使不計估計質量超過約 13 倍木星質量嘅天體測量候選體，仍有約 3,600 個潛在系外行星；傳統上，約 13 倍木星質量被視為行星質量上限，超過這個質量嘅天體預期核心溫度足以開始核聚變氘。候選體仍須獨立觀測，先可以確認或排除，並改善質量估計。",
+      "topic": "力和運動（引力）、天文學和航天科學（系外行星）",
+      "source_name": "Phys.org / The Conversation",
+      "source_url": "https://phys.org/news/2026-12-thousands-potential-planets-solar-huge.html",
+      "source_date": "20/12"
+    },
+    {
+      "title": "西南研究院：NASA PUNCH 用簡化幾何模型追蹤 2025 年 5 月一次日冕物質拋射，喺實際撞擊前八小時，估計到達時間已穩定喺與實際相差約 30 分鐘以內；論文仍屬提交稿",
+      "summary": "太陽風暴嘅到達時間一直難以準確預測。舊有日冕儀例如 1995 年發射嘅 SOHO，視野只覆蓋太陽附近，報道指風暴前往地球約 9,300 萬英里路程中，約八成要靠推估。PUNCH 由四顆位於地球兩極上空約 350 英里軌道嘅小型衛星組成，合成以太陽為中心、約 90° 嘅視野。2025 年 5 月 30 日晚上，活動區 AR 4100 嘅 M8.2 耀斑發出日冕物質拋射，速度超過每小時 400 萬英里。當時 PUNCH 尚未正式開始科學運作，影像未經校準，亦未用偏振資料，但仍每八分鐘拍攝一次。研究人員用一個簡化模型，把風暴近似為頂部有球體嘅圓錐，並忽略漩渦、阻力同湍流。他們每 30 分鐘用當時已收集嘅數據重新計算到達時間，並較着重最近六小時嘅觀測。估計喺實際撞擊前八小時穩定下來，與實際到達時間相差約 30 分鐘以內。作為比較，提交到 NASA 相關評分板、針對同一風暴嘅另外十一個模型，方均根誤差為五小時。論文已提交 Space Weather，尚未見刊。PUNCH 標準科學影像約需 20 小時先傳到地面，任務正推出較快嘅 QuickPUNCH 處理流程。",
+      "topic": "力和運動（速率、時間）、天文學和航天科學（太陽風暴）",
+      "source_name": "Universe Today",
+      "source_url": "https://www.universetoday.com/articles/nasas-new-sun-watching-quartet-just-nailed-a-solar-storm-arrival-time-to-within-30-minutes",
+      "source_date": "19/12"
+    },
+    {
+      "title": "華沙大學量子光學技術中心：模擬顯示，128 面各闊 20 cm 嘅小鏡以級聯相干光束組合收集深空激光訊號，夜間表現與 2.28 m Aristarchos 望遠鏡相若；日間在 0.8 AU 以內下載速度更高",
+      "summary": "深空激光通訊速度快，但訊號傳到地球時很弱。研究提出用大量較細、較便宜嘅望遠鏡，取代一面巨大望遠鏡，並用級聯相干光束組合把訊號合起來。方案把收集光線嘅工作分給 128 面各闊 20 cm 嘅鏡。在良好大氣條件下，約 20 cm 接近一個相對平穩嘅空氣團尺度，理論上每面小鏡可以望穿一片較平滑嘅空氣，減少對自適應光學嘅需要。大氣湍流仍可能令不同小鏡收到嘅光波不同步。系統把望遠鏡兩兩配對，每對光束進入 50/50 分束器：若光波同步，會相長干涉並從亮端輸出；若不同步，部分光會進入暗端，由單光子探測器記錄，再由移相器把光束調回同相。太陽光缺乏相干性，報道指每經過一級分束器，背景陽光雜訊約減半。模擬顯示，夜間這個陣列嘅下載速度與 2.28 m 嘅 Aristarchos 望遠鏡相若；日間則表現更好，在 0.8 天文單位以內，下載速度高過該望遠鏡。這些是模擬結果，並非實測。相關論文早於 2025 年 12 月以預印本公開。",
+      "topic": "波動（干涉、相干）、電磁波（激光通訊）",
+      "source_name": "Universe Today",
+      "source_url": "https://www.universetoday.com/articles/swapping-giant-telescopes-for-tiny-arrays-could-supercharge-deep-space-lasers",
+      "source_date": "18/12"
+    },
+    {
+      "title": "分子科學研究所／名古屋大學／總合研究大學院大學：光線追蹤設計顯示，緊湊減速透鏡可把電子動能減至原來嘅 1/50，並在 ±50° 接收角內修正球面像差；預測能量分辨率約 0.1% 或更好",
+      "summary": "X 射線光電子能譜量度 X 射線從材料打出嘅電子能量，從而得知元素組成同化學狀態。能量介乎 2–5 keV 嘅中能（tender）X 射線同 5–15 keV 嘅硬 X 射線，比傳統光電子能譜所用嘅 X 射線探測得更深，但打出嘅電子較少，所以要在較大角度範圍收集電子。精確量度能量需要把高能電子減速，但普通減速透鏡有較大球面像差。團隊用軌跡計算，設計一個六電極廣角減速透鏡，第一個電極是橢球形網。報道指透鏡把電子動能減至原來嘅約 1/50，即約 100 eV 或以下，並在 ±50° 接收角內修正球面像差；對 5 keV 電子，所加電壓不會比 −4.9 kV 更負。透鏡配合出口光闌，預測在中心角以外能量分辨率約 0.1% 或更好。中心約 ±10° 內，能量過濾較弱。若再接上圓筒鏡分析器，預測光譜分辨率相對電子最初動能約 0.01% 或更好。這些是光線追蹤同設計預測，並非已建成儀器嘅測量結果。設計目標包括空間有限嘅 X 射線吸收精細結構光束線。",
+      "topic": "原子世界（光電子、電子動能）、電和磁（電子）",
+      "source_name": "Phys.org / National Institutes of Natural Sciences",
+      "source_url": "https://phys.org/news/2026-12-lens-electron-energy-sharpen-ray.html",
+      "source_date": "18/12"
+    }
+  ],
+  "question": {
+    "based_on": 1,
+    "topic": "mechanics",
+    "story": "科羅拉多大學博爾德分校：斑衣蠟蟬成蟲用尾部附肢底部嘅彈性結構儲存彈性勢能，再迅速彈出，把黏稠蜜露液滴彈走；附肢加速度約 32,000 ft s⁻²，報道指大約係獵豹加速至全速時加速度嘅 1,000 倍",
+    "question_en": "Adult spotted lanternflies eject sticky honeydew with a rear appendage called the stylus. As a droplet accumulates, the stylus moves backward and compresses a flexible structure at its base, storing elastic potential energy. The stylus then snaps forward and flings the droplet away. The stylus can reach an acceleration of about 32,000 ft s⁻². The report describes this as roughly 1,000 times the acceleration of a cheetah getting up to full speed.\n\nAt the small scale of the insect, surface tension can overcome gravity, so a droplet may cling to the insect instead of falling away.\n\nGiven:\n- $1\\ \\mathrm{ft} = 0.3048\\ \\mathrm{m}$\n- $g = 9.81\\ \\mathrm{m\\,s^{-2}}$\n\n(a) Convert the reported stylus acceleration of about $32{,}000\\ \\mathrm{ft\\,s^{-2}}$ into $\\mathrm{m\\,s^{-2}}$. (2 marks)\n\n(b) Using $32{,}000\\ \\mathrm{ft\\,s^{-2}}$ as the stylus acceleration, and treating the reported factor of roughly 1,000 as exactly 1,000 for this estimate, estimate the acceleration of the cheetah in $\\mathrm{m\\,s^{-2}}$. State how this estimate compares with $g$. (3 marks)\n\n(c) Explain why a honeydew droplet may cling to a spotted lanternfly instead of falling away. (2 marks)\n\n(d) Describe the energy transfer involving the flexible structure at the base of the stylus\n(i) while the stylus moves backward and compresses the structure; (1 mark)\n(ii) while the stylus snaps forward. (1 mark)",
+    "question_zh": "斑衣蠟蟬成蟲用稱為肛刺突嘅尾部附肢，排出黏稠嘅蜜露。液滴積聚時，刺突向後移動，並壓縮底部嘅彈性結構，儲存彈性勢能。刺突然後向前彈出，把液滴彈走。刺突加速度可達約 $32{,}000\\ \\mathrm{ft\\,s^{-2}}$。報道指這大約係獵豹加速至全速時加速度嘅 1,000 倍。\n\n喺這種昆蟲嘅細小尺度，表面張力可以強過重力，所以液滴可能黏住昆蟲，而唔會跌走。\n\n已知：\n- $1\\ \\mathrm{ft} = 0.3048\\ \\mathrm{m}$\n- $g = 9.81\\ \\mathrm{m\\,s^{-2}}$\n\n(a) 把報道中刺突約 $32{,}000\\ \\mathrm{ft\\,s^{-2}}$ 嘅加速度，換算成 $\\mathrm{m\\,s^{-2}}$。（2 分）\n\n(b) 以 $32{,}000\\ \\mathrm{ft\\,s^{-2}}$ 作為刺突加速度，並在這個估算中把報道所說「大約 1,000 倍」當作剛好 1,000 倍，估算獵豹嘅加速度，以 $\\mathrm{m\\,s^{-2}}$ 表示。指出這個估算值與 $g$ 比較的結果。（3 分）\n\n(c) 解釋點解蜜露液滴可能黏住斑衣蠟蟬，而唔會跌走。（2 分）\n\n(d) 描述刺突底部彈性結構所涉及嘅能量轉移\n(i) 當刺突向後移動並壓縮該結構時；（1 分）\n(ii) 當刺突向前彈出時。（1 分）",
+    "answer_en": "(a)\n- $32{,}000\\ \\mathrm{ft\\,s^{-2}} \\times 0.3048\\ \\mathrm{m\\,ft^{-1}}$ (1M)\n- $= 9{,}753.6\\ \\mathrm{m\\,s^{-2}}$ (1A)\n\n(b)\n- Estimated cheetah acceleration $= \\dfrac{9{,}753.6}{1{,}000}\\ \\mathrm{m\\,s^{-2}}$ (1M)\n- $= 9.7536\\ \\mathrm{m\\,s^{-2}} \\approx 9.75\\ \\mathrm{m\\,s^{-2}}$ (1A)\n- $9.75\\ \\mathrm{m\\,s^{-2}}$ is slightly less than $g = 9.81\\ \\mathrm{m\\,s^{-2}}$, and is close to $g$. (1)\n\n(c)\n- At the scale of the spotted lanternfly, surface tension can be stronger than the weight of the droplet. (1)\n- The droplet can therefore remain attached to the insect instead of falling away under gravity. (1)\n\n(d)\n(i)\n- Work is done in compressing the flexible structure, and energy is stored as elastic potential energy. (1)\n(ii)\n- Elastic potential energy is converted into kinetic energy of the stylus and the droplet. (1)",
+    "answer_zh": "(a)\n- $32{,}000\\ \\mathrm{ft\\,s^{-2}} \\times 0.3048\\ \\mathrm{m\\,ft^{-1}}$（1M）\n- $= 9{,}753.6\\ \\mathrm{m\\,s^{-2}}$（1A）\n\n(b)\n- 獵豹加速度嘅估算值 $= \\dfrac{9{,}753.6}{1{,}000}\\ \\mathrm{m\\,s^{-2}}$（1M）\n- $= 9.7536\\ \\mathrm{m\\,s^{-2}} \\approx 9.75\\ \\mathrm{m\\,s^{-2}}$（1A）\n- $9.75\\ \\mathrm{m\\,s^{-2}}$ 略小於 $g = 9.81\\ \\mathrm{m\\,s^{-2}}$，並且接近 $g$。（1）\n\n(c)\n- 喺斑衣蠟蟬嘅尺度，表面張力可以強過液滴嘅重量。（1）\n- 因此液滴可以繼續附着在昆蟲身上，而唔會在重力作用下跌走。（1）\n\n(d)\n(i)\n- 壓縮彈性結構時做了功，能量以彈性勢能形式儲存。（1）\n(ii)\n- 彈性勢能轉化為刺突同液滴嘅動能。（1）"
+  }
+}
