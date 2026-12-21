@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-22",
+  "news": [
+    {
+      "title": "NASA 哈勃太空望遠鏡：二十年數據顯示蛋形矮行星妊神星（Haumea）內部已分層，模擬較符合緻密岩石核心外包約一百英里厚冰層；自轉週期約 3.9 小時",
+      "summary": "妊神星位於海王星以外嘅柯伊伯帶，外形似蛋。報道指它自轉快到幾乎會散開，自轉週期約 3.9 小時，因此被壓扁：赤道闊 1,250 英里，即地球闊度嘅 16%，高度只有赤道闊度嘅一半。由佛羅里達中央大學 Ben Proudfoot 領導嘅團隊，用哈勃太空望遠鏡橫跨 20 年嘅數據，追蹤妊神星兩顆已知衛星嘅軌道位置。衛星沿略呈橢圓嘅軌道運行，同時受妊神星引力牵引，由此可推算衛星質量，以及妊神星引力場被壓扁嘅程度。引力場形狀反映內部質量分佈。結合先前由恆星掩星觀測得到嘅外形，團隊比較唔同內部模型。結果顯示單層模型唔成立；兩層模型較吻合，大致推斷妊神星有緻密岩石核心，外層冰厚約一百英里。一個可以協調各項測量嘅情景，係兩層結構加上「凍結」外形：妊神星以前較熱、自轉較快，冷卻後把當時嘅形狀固定下來，所以現時自轉較慢，仍保留赤道隆起。研究指出，內部已分層令人想到它過去可能曾有地下水，但研究本身未能回答這個問題。結果於 2026 年 12 月 21 日發表於 The Astrophysical Journal Letters。",
+      "topic": "力和運動（圓周運動、引力）、天文學和航天科學",
+      "source_name": "NASA Science",
+      "source_url": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
+      "source_date": "21/12"
+    },
+    {
+      "title": "查爾姆斯理工大學等：芯片級光學參量振盪器把約 1.5 m 螺旋波導放入小芯片，產生光嘅頻率漲落比泵浦激光細 15 倍",
+      "summary": "高精度測量同傳感需要頻率準確而且長時間穩定嘅激光，亦希望同一套裝置可以產生多個波長。查爾姆斯理工大學、ALUVIA Photonics 同特文特大學團隊，在氮化硅光子芯片上做出緊湊嘅光學參量振盪器。光學參量振盪器用某一頻率嘅激光，產生其他頻率嘅光，因此可以覆蓋較闊波長範圍。以往要產生極穩定嘅光，驅動系統嘅激光本身也要非常穩定。新方法把一部分產生出來嘅光，送入長光學反饋迴路，再送回系統，反饋會抵消頻率漲落。要有效抑制漲落，光需要走較長路程，同時盡量減少功率損失。團隊把約 1.5 m 嘅反饋光路盤成螺旋，放在小芯片上。產生光嘅頻率漲落，比驅動它嘅泵浦激光細 15 倍。報道指結果與現有光纖激光系統相若或更好，而且可以在更闊嘅波長範圍產生同樣穩定嘅光。研究發表於 Nature Communications。",
+      "topic": "波動（光、頻率）、電磁波（激光）",
+      "source_name": "Phys.org / Chalmers University of Technology",
+      "source_url": "https://phys.org/news/2026-12-tiny-laser-chip-extreme-precision.html",
+      "source_date": "21/12"
+    },
+    {
+      "title": "杜倫大學等：LOFAR 兩米巡天高分辨率項目首次公開發布超過 4,000 幅射電影像，角分辨率比以前精細 20 倍",
+      "summary": "由杜倫大學領導嘅國際團隊，發布 LOFAR 兩米巡天高分辨率項目（LoTSS-HR）首批公開數據，超過 4,000 幅高分辨率射電影像，角分辨率比以前精細 20 倍。LOFAR 是歐洲低頻陣列，由超過 100,000 支天線組成嘅國際網絡。以前製作一幅高分辨率射電影像，處理時間可以長達數星期甚至數月；現在大量影像公開，供各地天文學家使用。較清晰嘅影像可以分辨超大質量黑洞噴出嘅噴流結構。這些噴流以接近光速嘅速率前進，並可延伸很遠。影像也可以顯示引力透鏡：一個天體嘅引力，把來自更遠源頭嘅無線電波彎曲。結果發表於 Monthly Notices of the Royal Astronomical Society。團隊計劃在未來數年繼續發布更多數據。",
+      "topic": "電磁波（無線電波）、波動（引力透鏡令波彎曲）",
+      "source_name": "Phys.org / Durham University",
+      "source_url": "https://phys.org/news/2026-12-radio-survey-reveals-distant-universe.html",
+      "source_date": "21/12"
+    },
+    {
+      "title": "SpaceX：星艦第 16 次試飛中，發射塔機械臂在半空接住超重型助推器；這是首次接住加強版 V3 助推器，上層船艦預定其後返回",
+      "summary": "SpaceX 星艦系統第 16 次試飛，於美國中部時間 12 月 21 日下午 3:13（協調世界時晚上 9:13）在德克薩斯州 Starbase 升空。超重型助推器的 33 台以甲烷為燃料的猛禽引擎把火箭送上天空。數分鐘後，上層船艦 Ship 43 與助推器分離，繼續爬升。助推器重新點燃部分引擎，飛回發射塔，由一對稱為「筷子」的巨型機械臂，在半空夾住這枚高 236 呎（72 m）的助推器。SpaceX 以前只成功接住星艦助推器三次，最近一次在 2025 年 3 月；今次是首次接住加強版 V3 助推器。上個月一次試飛原計劃接住 V3，但因低燃料警報放棄返回發射台，改為在墨西哥灣安全濺落。其後上層釋放 24 顆 Starlink V3 衛星。報道指 Ship 43 預定繞行 15 圈後，於 12 月 22 日返回 Starbase；接住助推器時，上層尚未返回。若其後亦成功接住星艦上層，SpaceX 希望這會是首次回收軌道發射系統的全部部分。",
+      "topic": "力和運動（火箭、力和運動）",
+      "source_name": "Universe Today",
+      "source_url": "https://www.universetoday.com/articles/spacex-catches-starship-booster-setting-stage-for-a-rocket-milestone",
+      "source_date": "21/12"
+    },
+    {
+      "title": "印度物理研究實驗室：全球磁流體模擬顯示，1999 年 5 月地球附近太陽風幾乎消失，較符合慢速等離子體像移動牆壁般擋住後方較快太陽風；這是模擬結果",
+      "summary": "太陽風是從太陽外層大氣流出的帶電粒子流，主要是質子和電子，並帶着太陽磁場。1999 年 5 月 11 日，地球附近太陽風密度由平時每立方厘米約 5 至 8 個粒子，降至每立方厘米少於 1 個，並維持超過一日。地球磁場向外回彈；太陽風遇上地球磁場而突然減速的弓形激波，由距地心約 10 個地球半徑，擴展至約 60 個地球半徑。印度物理研究實驗室的 Sandeep Kumar 與 Nandita Srivastava，首次用全球磁流體模擬重建這次事件。他們發現兩種情況都可以令太陽風變得極稀薄：較快的等離子體脈衝本身膨脹；或者慢速脈衝像移動牆壁，阻擋後方較快的太陽風，而牆壁前方的太陽風繼續向外流，愈來愈稀薄。多數「脈衝自行膨脹」的模擬，會在脈衝前方出現密度尖峰，但 1999 年監察太陽風的太空船沒有見到這種尖峰。移動牆壁情景則同時重現極低密度，以及當時不尋常的速率和方向；部分模擬中，密度降至每立方厘米 0.1 個粒子，接近太空船測量值。這些是模擬結果，用來判斷哪一種情景較符合觀測，並非直接看見那道牆壁。研究已獲 The Astrophysical Journal 接收，並公開於預印本 arXiv。",
+      "topic": "電和磁（帶電粒子、磁場）、天文學和航天科學（太陽風）",
+      "source_name": "ScienceAlert",
+      "source_url": "https://www.sciencealert.com/something-strange-happened-between-the-sun-and-earth-in-1999-we-may-finally-know-why",
+      "source_date": "21/12"
+    }
+  ],
+  "question": {
+    "based_on": 1,
+    "topic": "mechanics",
+    "story": "NASA 哈勃太空望遠鏡：二十年數據顯示蛋形矮行星妊神星（Haumea）內部已分層，模擬較符合緻密岩石核心外包約一百英里厚冰層；自轉週期約 3.9 小時",
+    "question_en": "Data from the Hubble Space Telescope spanning 20 years have been used to confirm that the interior of the egg-shaped dwarf planet Haumea is differentiated. Haumea is in the Kuiper Belt beyond Neptune. It is reported to spin almost as fast as it can without flying apart, with a rotation period of approximately 3.9 hours. The spin has flattened it: its equator measures 1,250 miles, which is 16% of the width of Earth, but its height is only half that.\n\nGiven:\n- $1\\ \\mathrm{mile} = 1.609\\ \\mathrm{km}$\n- $\\pi = 3.14$\n\n(a) Convert the equatorial width of $1{,}250\\ \\mathrm{miles}$ into kilometres. Taking the reported equatorial width as the equatorial diameter, find the equatorial radius, in km. (2 marks)\n\n(b) Taking the reported rotation period of approximately 3.9 hours as $3.9\\ \\mathrm{h}$, express this period in seconds. (1 mark)\n\n(c) Model a point on Haumea's equator as moving in uniform circular motion, and model the equator as a circle whose diameter is the equatorial width found in (a). Calculate the speed of this point, in $\\mathrm{m\\,s^{-1}}$. (3 marks)\n\n(d) Using the same model and your answer in (c), calculate the centripetal acceleration of this point, in $\\mathrm{m\\,s^{-2}}$. (2 marks)\n\n(e) Explain, in terms of the centripetal force needed for circular motion, why a very rapid rotation can flatten a spinning body such as Haumea. (2 marks)",
+    "question_zh": "哈勃太空望遠鏡橫跨 20 年的數據，被用來確認蛋形矮行星妊神星的內部已分層。妊神星位於海王星以外的柯伊伯帶。報道指它自轉快到幾乎會散開，自轉週期約 3.9 小時。自轉把它壓扁：赤道闊 1,250 英里，即地球闊度的 16%，高度只有赤道闊度的一半。\n\n已知：\n- $1\\ \\mathrm{mile} = 1.609\\ \\mathrm{km}$\n- $\\pi = 3.14$\n\n(a) 把赤道闊度 $1{,}250\\ \\mathrm{miles}$ 換算成千米。把報道中的赤道闊度當作赤道直徑，求赤道半徑，以 km 表示。（2 分）\n\n(b) 把報道中約 3.9 小時的自轉週期當作 $3.9\\ \\mathrm{h}$，把這個週期以秒表示。（1 分）\n\n(c) 把妊神星赤道上的一點，模擬為作勻速圓周運動，並把赤道模擬為一個圓，其直徑等於 (a) 所求得的赤道闊度。計算這一點的速率，以 $\\mathrm{m\\,s^{-1}}$ 表示。（3 分）\n\n(d) 用同一模型及 (c) 的答案，計算這一點的向心加速度，以 $\\mathrm{m\\,s^{-2}}$ 表示。（2 分）\n\n(e) 以圓周運動所需的向心力，解釋為什麼非常急速的自轉可以把妊神星這類自轉天體壓扁。（2 分）",
+    "answer_en": "(a)\n- $1{,}250 \\times 1.609 = 2{,}011.25\\ \\mathrm{km}$ (1M)\n- Equatorial radius $= \\dfrac{2{,}011.25}{2} = 1{,}005.625\\ \\mathrm{km}$ (1A)\n\n(b)\n- $3.9 \\times 3{,}600 = 14{,}040\\ \\mathrm{s}$ (1A)\n\n(c)\n- $r = 1{,}005.625\\ \\mathrm{km} = 1{,}005{,}625\\ \\mathrm{m}$ (1M)\n- $v = \\dfrac{2\\pi r}{T} = \\dfrac{2 \\times 3.14 \\times 1{,}005{,}625}{14{,}040}$ (1M)\n- $= 449.8\\ \\mathrm{m\\,s^{-1}} \\approx 450\\ \\mathrm{m\\,s^{-1}}$ (1A)\n\n(d)\n- $a = \\dfrac{v^{2}}{r} = \\dfrac{449.8^{2}}{1{,}005{,}625}$ (1M)\n- $= 0.201\\ \\mathrm{m\\,s^{-2}}$ (1A)\n\n(e)\n- A point on the equator needs a centripetal force directed towards the axis of rotation in order to move in a circle. (1)\n- If the rotation is very rapid, the centripetal force required is large, and the material near the equator bulges outward, so the body becomes flattened. (1)",
+    "answer_zh": "(a)\n- $1{,}250 \\times 1.609 = 2{,}011.25\\ \\mathrm{km}$（1M）\n- 赤道半徑 $= \\dfrac{2{,}011.25}{2} = 1{,}005.625\\ \\mathrm{km}$（1A）\n\n(b)\n- $3.9 \\times 3{,}600 = 14{,}040\\ \\mathrm{s}$（1A）\n\n(c)\n- $r = 1{,}005.625\\ \\mathrm{km} = 1{,}005{,}625\\ \\mathrm{m}$（1M）\n- $v = \\dfrac{2\\pi r}{T} = \\dfrac{2 \\times 3.14 \\times 1{,}005{,}625}{14{,}040}$（1M）\n- $= 449.8\\ \\mathrm{m\\,s^{-1}} \\approx 450\\ \\mathrm{m\\,s^{-1}}$（1A）\n\n(d)\n- $a = \\dfrac{v^{2}}{r} = \\dfrac{449.8^{2}}{1{,}005{,}625}$（1M）\n- $= 0.201\\ \\mathrm{m\\,s^{-2}}$（1A）\n\n(e)\n- 赤道上的一點要作圓周運動，需要一個指向自轉軸的向心力。（1）\n- 若自轉非常急速，所需的向心力很大，赤道附近的物質向外隆起，因此天體被壓扁。（1）"
+  }
+}
