@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-23",
+  "news": [
+    {
+      "title": "NASA：旅行者 1 號停送科學數據一個多月後恢復傳送；探測器距地球略多於一光日，指令以無線電波傳送，單程約要一日",
+      "summary": "NASA 表示，旅行者 1 號停送科學數據一個多月之後，再次把科學數據傳返地球。任務團隊喺 12 月 17 日指令太空船開始傳送科學儀器數據，首批數據喺 12 月 19 日到達深空網絡。旅行者 1 號喺 11 月 14 日停止傳送科學數據同工程數據，但仍繼續發出平時承載數據嘅載波無線電訊號。工程數據（遙測）喺 12 月 8 日恢復，當時團隊把飛行數據子系統——負責把數據打包以便傳送嘅機載電腦——恢復正常設定；45 年前一次類似事件嘅文件協助咗今次修復。工程師其後讓太空船維持只傳送遙測嘅運作模式，直至確定可以安全恢復科學觀測。隨住科學數據，太空船亦傳回三部機載電腦之中兩部嘅完整記憶體內容，工程師會喺其後一個星期分析，以確認呢兩個系統正常；第三部電腦（電腦指令子系統）嘅記憶體內容其後先會傳回。由於今次故障，工程師預期電腦指令子系統嘅時鐘會同飛行數據子系統唔同步，計劃喺 2027 年初修正；控制太空船指向嘅已儲存序列，其指向時間亦計劃一併修正。儘管可能有時間偏差，旅行者 1 號仍然可以把天線對準到足以同地球通訊，但完全微調指向可能要幾個月。報道指旅行者 1 號距地球略多於一光日，即光喺 24 小時內所走嘅距離，約 161 億英里或 259 億公里。指令以無線電波（光嘅一種形式）傳送，所以團隊要等整整一日指令先到達，再等整整一日先收到回應。旅行者 1 號時速約 38,000 英里（61,155 km/h），喺 2012 年成為首個離開太陽圈、進入星際空間嘅太空船；太陽圈係太陽產生嘅粒子同磁場形成嘅泡狀區域，能夠偏轉宇宙輻射。旅行者 2 號沿唔同軌道，喺 2018 年越過呢個邊界。",
+      "topic": "波動（電磁波、無線電波）、光速、天文學和航天科學",
+      "source_name": "NASA Science",
+      "source_url": "https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/",
+      "source_date": "22/12"
+    },
+    {
+      "title": "佛羅里達理工大學／揚斯敦州立大學：把熒光染料加入霓虹燈魚皮膚的虹彩細胞後，細胞發出有方向性、有偏好偏振的黃綠激光；這是首次用動物細胞做到",
+      "summary": "霓虹燈魚係常見嘅觀賞魚，身上有藍色同紅色條紋。佛羅里達理工大學同揚斯敦州立大學嘅研究人員，把熒光染料分子加入霓虹燈魚條紋中嘅細胞，令呢啲細胞變成能夠發出相干、有方向性嘅光嘅激光。團隊聚焦稱為虹彩細胞（iridophores）嘅特殊細胞。呢啲細胞令尾部條紋呈亮藍色，但並唔靠染料或色素，而係靠多層反射結構，喺特定角度同波長同光相互作用，產生閃爍嘅虹彩。呢種多層結構同一類激光所用嘅結構好相似。作者 Nathan Dawson 話，選擇霓虹燈魚，係因為其顏色條紋區嘅虹彩細胞可以調校到喺整個可見光譜共振，而且結構似多層布拉格鏡，呢個係多層分佈反饋激光常用嘅結構。共振同反饋能夠把少量初始光變成明亮、聚焦嘅光束；細胞本身已有呢啲結構，欠缺嘅只係初始光，研究人員用喺某些條件下會發出亮光嘅熒光染料嚟提供。結果係一個有方向性、並有偏好偏振嘅激光，報道指呢個係首次用動物細胞做到。實驗用嘅係已人道處死嘅魚嘅組織，先浸泡熒光染料，再以脈衝激光提供能量。發出嘅係黃綠光。發出光嘅顏色同其他可量度性質，會隨觀察角度改變，顯示呢啲微小結構唔只係反射光，亦影響光點樣射出。改變輸入激光嘅能量，亦會影響發出光嘅亮度、質素同顏色。按一個為生物結構改寫嘅物理模型所作嘅計算顯示，呢啲規律同傳統激光出現嘅性質相符。由於呢啲激光完全由生物成分構成，或者可以用於重視生物相容性嘅植入式醫療裝置。研究喺 2026 年 12 月 22 日發表於 APL Photonics。",
+      "topic": "波動（光、激光）、電磁波、原子世界（激光）",
+      "source_name": "EurekAlert! / AIP Publishing",
+      "source_url": "https://www.eurekalert.org/news-releases/1156485",
+      "source_date": "22/12",
+      "links": [
+        {
+          "label": "Science News",
+          "url": "https://www.sciencenews.org/article/neon-tetra-fish-cells-lasers-light"
+        }
+      ]
+    },
+    {
+      "title": "MIT／SMART：不含液體的瓶刷狀聚合物 IP-BBE-PEG 可作超聲波耦合介質；九天乾燥測試中即使完全乾透仍能成像，對照水凝膠兩天內失去聲耦合",
+      "summary": "可穿戴超聲波貼片或者可以用於臨床以外嘅實時監測同治療，但壽命有限。問題在貼片入面嘅水基水凝膠：佢負責超聲波換能器同皮膚之間嘅聲耦合，但可以喺數天內乾掉，損害聲耦合同影像質素。美國同新加坡嘅工程師研發出一種不含液體、柔軟可彎嘅聚合物，喺長時間乾燥或劇烈運動期間仍然能夠維持有效嘅超聲波耦合。呢種材料結合咗凝膠嘅傳聲性質同橡膠狀物質嘅柔韌性。團隊用分子「瓶刷」結構：好多短聚合物鏈好似刷毛咁接到一條長分子主鏈上。呢啲側鏈阻止主鏈嚴重纏結，令材料保持柔軟，同時減少能量耗散；側鏈嘅化學成分亦經過挑選，以進一步減少超聲波衰減。材料由兩個互相穿插嘅聚合物網絡組成，兩者都係帶聚乙二醇側鏈嘅瓶刷彈性體。其中一個交聯較疏嘅瓶刷網絡，加固另一個機械上較脆弱嘅網絡，而不會明顯增加聲衰減。材料名為 IP-BBE-PEG，可以同商用便攜超聲波系統整合。研究人員用超聲波仿組織模型，比較 IP-BBE-PEG 同一種典型水凝膠（PDMAA）嘅耦合表現。兩者先處於含水狀態，喺環境乾燥條件下、固定成像設定同探頭壓力進行測試。雖然空間分辨率、對比度同對比度雜訊比隨水分蒸發而變差，IP-BBE-PEG 喺整個九天測試中仍然能夠成像，即使完全乾透都一樣；PDMAA 就喺兩天內失去聲耦合。喺跑步機上跑 10 分鐘嘅流汗測試中，IP-BBE-PEG 能夠把汗水導走，積液好少，成像質素亦冇可量度嘅下降。喺一次包括爬陡坡、長 30 分鐘嘅街頭踩單車中，踩單車者頸部貼上連接到小型超聲波換能器同便攜系統嘅貼片，裝置喺整個路程中持續以多普勒方式監測頸動脈血流。團隊表示，下一步包括擴大生產、降低成本、同微型超聲波裝置整合，以及透過臨床研究驗證長期安全同性能。研究發表於 Science。",
+      "topic": "波動（超聲波、多普勒效應）、醫學物理",
+      "source_name": "Physics World",
+      "source_url": "https://physicsworld.com/a/no-gel-required-dry-and-stretchy-material-enables-long-lasting-wearable-ultrasound/",
+      "source_date": "22/12"
+    },
+    {
+      "title": "NASA：國際太空站兩條外部冷卻迴路之一在 12 月 21 日意外停運，故障泵重啟失敗；另一條迴路運作正常，計劃 12 月 24 日開始太空漫步更換泵組",
+      "summary": "NASA 表示，國際太空站兩條外部冷卻迴路之一喺 12 月 21 日意外停運。呢兩條迴路協助調節溫度。NASA 將會轉播一系列美國太空漫步，以恢復呢條迴路嘅功能。第一次太空漫步定於美國東部時間 12 月 24 日上午 7 時開始。機組人員安全，太空站處於穩定運作狀態，另一條冷卻迴路 Loop A 運作正常。把兩條迴路都恢復全面運作，可以提供安全運作所需嘅關鍵後備。太空漫步期間，太空人會用已經喺太空站上嘅備件，更換桁架上嘅故障泵。12 月 24 日嘅太空漫步稱為美國太空漫步 102，由 NASA 太空人 Anil Menon 同加拿大太空局太空人 Joshua Kutryk 進行。佢哋會拆除液體連接同電纜，並安裝跳線，為更換故障泵做準備，然後為第二次太空漫步安裝備件做準備。12 月 26 日計劃進行美國太空漫步 103：移除故障泵組並暫時存放，再安裝備件泵組。如果時間許可，亦會把故障泵放到永久存放位置。12 月 29 日可能進行第三次太空漫步，完成存放同清理。呢啲太空漫步將會係支援太空站組裝、維修同升級嘅第 287 次同第 288 次；如果需要第三次，就係第 289 次。",
+      "topic": "熱和氣體（熱傳遞、冷卻）",
+      "source_name": "NASA",
+      "source_url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+      "source_date": "22/12"
+    },
+    {
+      "title": "加州理工學院等：韋伯望遠鏡追蹤土衛二一整圈軌道，水蒸氣變化最多只有幾個百分點；冰粒噴流強度則已知在軌道內變化六倍或以上",
+      "summary": "土衛二有厚冰殼，下面藏住全球性海洋，係太陽系中搜尋地外生命最受關注嘅地方之一。卡西尼號喺 2005 年發現，水蒸氣同冰粒從厚冰嘅裂縫噴出，形成間歇泉。當時天文學家推論呢啲物質來自下面嘅海洋。詹姆斯·韋伯太空望遠鏡嘅新觀測卻顯示，噴出嘅水蒸氣同冰粒表現唔同，意味佢哋可能來自相當唔同嘅地方。加州理工學院行星科學家 Mike Brown 話，水蒸氣喺整個軌道上都冇變化；佢本來頗肯定數據會顯示水蒸氣好似冰粒咁變化。土衛二繞土星嘅軌道略呈橢圓，土星引力把它拉伸同壓縮，稱為潮汐屈伸。冰殼因此受力，裂縫會隨軌道張大同收窄：裂縫張開時，粒子通量較大；收窄時就減少。如果蒸氣同冰來自同一個源頭，兩者通量應該一齊升降。研究人員喺 2026 年 12 月 10 日美國地球物理聯盟年會上發表嘅摘要寫道：粒子噴流已經被拍攝數千次，已知喺單一軌道內以極可重複嘅模式改變強度，近土點同遠土點之間相差六倍或以上；相比之下，羽流嘅蒸氣成分喺整個卡西尼任務期間嘅變化睇嚟唔超過正負 15%。卡西尼數據較稀疏，所以雖然差異已經被注意到，仍然可能只係觀測時間造成嘅假象。韋伯望遠鏡讓團隊可以追蹤水蒸氣走過土衛二一整圈軌道。Brown 告訴 ScienceAlert，粒子噴流強度已知變化六倍或以上，而水蒸氣嘅變化最多只有幾個百分點。至於水蒸氣從何而來，其中一個可能性係大部分由昇華產生，即固體直接變成氣體。呢啲結果係會議報告，報道冇講已經喺期刊發表。",
+      "topic": "熱和氣體（昇華）、力和運動（軌道）、天文學",
+      "source_name": "ScienceAlert",
+      "source_url": "https://www.sciencealert.com/something-doesnt-add-up-about-the-famous-geysers-of-saturns-moon-enceladus",
+      "source_date": "22/12"
+    }
+  ],
+  "question": {
+    "based_on": 1,
+    "story": "NASA：旅行者 1 號停送科學數據一個多月後恢復傳送；探測器距地球略多於一光日，指令以無線電波傳送，單程約要一日",
+    "topic": "waves",
+    "question_en": "For the first time in more than a month, NASA's Voyager 1 is returning science data to Earth. The spacecraft is just over one light-day from Earth, which is the distance light travels in 24 hours, about 16.1 billion miles, or 25.9 billion kilometers. Commands travel to the spacecraft as radio waves, a form of light, so the team must wait a full day for a command to arrive and another full day for the spacecraft's response to reach Earth. Voyager 1 is travelling at about 38,000 mph (61,155 km/h).\n\nGiven:\n- speed of light in vacuum, $c = 3.00 \\times 10^{8}\\ \\mathrm{m\\,s^{-1}}$\n- $1\\ \\mathrm{billion} = 10^{9}$\n\n(a) Express the reported distance of 25.9 billion kilometers in metres. (1 mark)\n\n(b) Model the radio waves carrying a command as travelling in vacuum at speed $c$, and take the Earth–Voyager 1 distance to be 25.9 billion kilometers. Calculate the time for a command to travel from Earth to Voyager 1, in hours. (3 marks)\n\n(c) Assume that Voyager 1 sends its response immediately after the command arrives, and that the response travels back under the same conditions as in (b). Using your answer in (b), find the time from sending a command to receiving the response, in hours. (2 marks)\n\n(d) Assume that Voyager 1 travels at a constant speed of 61,155 km/h. Using your answer in (c), calculate the distance travelled by Voyager 1 during the time found in (c), in km. Compare this distance with the Earth–Voyager 1 distance of 25.9 billion kilometers. Neglecting the motion of Earth, explain whether the Earth–Voyager 1 distance can be treated as constant while a command and its response are travelling. (3 marks)\n\n(e) The report describes radio waves as a form of light. State one property that radio waves and visible light have in common. (1 mark)",
+    "question_zh": "NASA 的旅行者 1 號在停送科學數據一個多月後，再次把科學數據傳回地球。太空船距地球略多於一光日，即光在 24 小時內所走的距離，約 161 億英里或 259 億公里。指令以無線電波（光的一種形式）傳送到太空船，所以團隊要等整整一日指令才到達，再等整整一日太空船的回應才到達地球。旅行者 1 號的時速約 38,000 英里（61,155 km/h）。\n\n已知：\n- 真空中的光速 $c = 3.00 \\times 10^{8}\\ \\mathrm{m\\,s^{-1}}$\n- $1\\ \\mathrm{billion} = 10^{9}$\n\n(a) 把報道中的距離 259 億公里以米表示。（1 分）\n\n(b) 把傳送指令的無線電波模擬為在真空中以速率 $c$ 傳播，並把地球與旅行者 1 號的距離當作 259 億公里。計算指令由地球傳到旅行者 1 號所需的時間，以小時表示。（3 分）\n\n(c) 假設旅行者 1 號在指令到達後立即發出回應，而回應在與 (b) 相同的條件下傳回。利用 (b) 的答案，求由發出指令至收到回應所需的時間，以小時表示。（2 分）\n\n(d) 假設旅行者 1 號以 61,155 km/h 的恆定速率飛行。利用 (c) 的答案，計算旅行者 1 號在 (c) 所求得的時間內飛行的距離，以 km 表示。把這個距離與地球和旅行者 1 號之間的距離 259 億公里比較。忽略地球的運動，解釋在指令及其回應傳播期間，地球與旅行者 1 號的距離可否當作不變。（3 分）\n\n(e) 報道把無線電波描述為光的一種形式。說出無線電波和可見光的一個共同性質。（1 分）",
+    "answer_en": "(a)\n- $25.9\\ \\mathrm{billion\\ km} = 25.9 \\times 10^{9} \\times 10^{3}\\ \\mathrm{m} = 2.59 \\times 10^{13}\\ \\mathrm{m}$ (1A)\n\n(b)\n- $t = \\dfrac{d}{c} = \\dfrac{2.59 \\times 10^{13}}{3.00 \\times 10^{8}}$ (1M)\n- $= 8.63 \\times 10^{4}\\ \\mathrm{s}$ (1A)\n- $= \\dfrac{8.63 \\times 10^{4}}{3600} = 24.0\\ \\mathrm{h}$ (1A)\n\n(c)\n- The response travels the same distance under the same conditions, so it takes the same time as the command. (1M)\n- Total time $= 2 \\times 24.0 = 48.0\\ \\mathrm{h}$ (1A)\n\n(d)\n- Distance $= 61\\,155 \\times 48.0$ (1M)\n- $= 2.94 \\times 10^{6}\\ \\mathrm{km}$ (1A)\n- This is only about $0.011\\%$ of $25.9\\ \\mathrm{billion\\ km}$. Neglecting the motion of Earth, the Earth–Voyager 1 distance can therefore be treated as constant while the command and its response are travelling. (1)\n\n(e)\n- Both are electromagnetic waves. / Both travel at the speed of light $c$ in vacuum. / Both can travel through vacuum. (1)",
+    "answer_zh": "(a)\n- 259 億公里 $=25.9 \\times 10^{9} \\times 10^{3}\\ \\mathrm{m} = 2.59 \\times 10^{13}\\ \\mathrm{m}$（1A）\n\n(b)\n- $t = \\dfrac{d}{c} = \\dfrac{2.59 \\times 10^{13}}{3.00 \\times 10^{8}}$（1M）\n- $= 8.63 \\times 10^{4}\\ \\mathrm{s}$（1A）\n- $= \\dfrac{8.63 \\times 10^{4}}{3600} = 24.0\\ \\mathrm{h}$（1A）\n\n(c)\n- 回應在相同條件下傳播相同距離，所以所需時間與指令相同。（1M）\n- 總時間 $= 2 \\times 24.0 = 48.0\\ \\mathrm{h}$（1A）\n\n(d)\n- 距離 $= 61\\,155 \\times 48.0$（1M）\n- $= 2.94 \\times 10^{6}\\ \\mathrm{km}$（1A）\n- 這只是 259 億公里的約 $0.011\\%$。忽略地球的運動，因此在指令及其回應傳播期間，地球與旅行者 1 號的距離可以當作不變。（1）\n\n(e)\n- 兩者都是電磁波。／兩者在真空中都以光速 $c$ 傳播。／兩者都可以在真空中傳播。（1）"
+  }
+}
