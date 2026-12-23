@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-24",
+  "news": [
+    {
+      "title": "田納西大學等：FRIB 量度富中子鉀-54（35 粒中子、19 粒質子）β 衰變成鈣-54，實驗結果與計入「兩體弱流」的從頭計算吻合，解釋 Gamow–Teller β 衰變為何比簡單模型預測慢",
+      "summary": "報道指，參與鍛造金和鉑的核衰變比理論預測慢，原因一直有爭議。田納西大學物理學家與合作者利用新的理論計算，以及密歇根州立大學稀有同位素束流設施（FRIB），協助解釋這種減慢。結果刊於 Nature Communications。β 衰變是弱相互作用引致的天然放射現象，會把一種元素變成另一種：一個中子變成一個質子，並放出一個電子和一個電子反中微子。其中一類重要的 β 衰變，放出的電子和反中微子自旋方向相同，1936 年由 Gamow 和 Teller 首次描述，但在核素圖各處都比簡單模型預測慢，這種減慢稱為 Gamow–Teller 淬滅（quenching）。科學家曾提出，弱力與兩個核子耦合的「兩體弱流」是主要原因，但一直缺乏對非常富中子原子核的實驗檢驗。FRIB 把原子核束流加速至接近一半光速，再撞向靶，產生宇宙中同樣會出現的稀有同位素。研究人員用伽瑪射線譜儀和中子飛行時間譜儀，量度富中子鉀-54（35 粒中子、19 粒質子）β 衰變成鈣-54 的詳細模式。報道指，鈣-54 有 20 粒質子和 34 粒中子，屬於雙幻數原子核，束縛較緊、較穩定。實驗結果與最先進的從頭計算比較，在計入兩體弱流後吻合得很好，是兩體弱流令富中子原子核的 Gamow–Teller 躍遷、從而令 β 衰變減慢的有力證據。Grzywacz 形容這是首次在富中子原子核上，以實驗驗證 Gamow–Teller 躍遷的預測。鉀-54 在 FRIB 這類設施的產生率低，實驗難度高。研究人員指，富中子原子核的 β 衰變主導 r 過程和重元素的合成，了解衰變過程亦有助找出核子無法再束縛在一起的核景觀邊界。",
+      "topic": "放射現象和核能（β 衰變、原子核組成）",
+      "source_name": "Phys.org（田納西大學諾克斯維爾分校）",
+      "source_url": "https://phys.org/news/2026-12-mystery-beta-decays-curious-case.html",
+      "source_date": "22/12",
+      "links": [
+        {
+          "label": "Nature Communications 論文",
+          "url": "https://doi.org/10.1038/s41467-026-79731-y"
+        }
+      ]
+    },
+    {
+      "title": "NASA：羅曼太空望遠鏡日冕儀把恆星 11 Ursae Minoris 的星光抑制超過一千萬倍，提早達到任務成功所需的最低水平；報道指約比哈勃的日冕儀好 100 倍",
+      "summary": "NASA 的 Nancy Grace Roman 太空望遠鏡上的日冕儀通過一個關鍵里程碑。這部儀器抑制遙遠恆星的光，以揭示它們周圍暗淡的行星，今次把一顆恆星的光阻擋了超過一千萬倍，超越 NASA 為儀器成功所訂的最低水平。12 月 7 日公布的羅曼日冕儀影像，顯示儀器逐步把船底座 β 的星光阻擋了幾百萬倍。要達到目標，團隊須把船底座 β 的星光再多抑制十倍，並驗證儀器能對另一顆較暗的恆星達到相同程度的減弱。團隊選擇了恆星 11 Ursae Minoris，在 12 月 1 日至 4 日之間觀測。儀器先用遮罩蓋住恆星明亮的中心，擋住大部分星光。羅曼日冕儀更進一步，用兩面每面比高爾夫球稍大的柔性鏡，減少溢出到遮罩周圍的星光；每面鏡後面約有 1,600 個活塞，把反射面輕微變形，以修正望遠鏡硬件上的微細瑕疵。由於太空中溫度變化和失重會影響這些瑕疵，修正須在發射後進行；調節柔性鏡用了數十次、每次歷時數小時的迭代。完成船底座 β 的程序後，柔性鏡已調好，轉到 11 Ursae Minoris 時立即看到雜散星光減少。團隊最後再用「角度差分成像」：把太空船旋轉，從稍為不同的角度觀測這顆星。望遠鏡瑕疵造成的光斑會隨觀測站一起移動，像鏡頭上的污漬，軟件便可藉此再去除更多星光眩光。這個里程碑在試運行階段提早達成。報道指，憑柔性鏡和軟件，羅曼日冕儀抑制星光的能力已約比哈勃的日冕儀好 100 倍。未來的宜居世界天文台概念任務，目標是直接觀測類似地球的行星；報道指地球約比太陽暗 100 億倍，因此要偵測像地球的行星，日冕儀須把主星的光抑制 100 億倍。",
+      "topic": "波動（光）、天文學和航天科學",
+      "source_name": "Phys.org（NASA）",
+      "source_url": "https://phys.org/news/2026-12-nasa-roman-coronagraph-key-goal.html",
+      "source_date": "23/12"
+    },
+    {
+      "title": "恆星 S301 每 8.7 年繞銀河系中心黑洞人馬座 A* 一圈，最近時距黑洞約 24 天文單位，速度超過光速的 8%；近黑洞點每圈前進約 2 度",
+      "summary": "報道介紹一顆繞銀河系中心超大質量黑洞運行的恆星 S301，認為它或可幫助物理學家探討愛因斯坦廣義相對論的極限。報道指，牛頓萬有引力定律對大部分實際用途已足夠準確，甚至可以描述大部分繞人馬座 A* 運行的恆星。S301 是已知 S 星目錄中的第 301 顆，質量稍大於太陽，每 8.7 年完成一圈軌道，是已知 S 星中軌道週期最短的。它的軌道非常扁長：最近時，S301 在約 140 個黑洞半徑之內經過黑洞，相當於約 24 天文單位，即地球與太陽平均距離的 24 倍。報道形容，如果人馬座 A* 取代太陽位於太陽系中心，其事件視界會在水星軌道之內，而 S301 會在天王星與海王星軌道之間的距離掠過黑洞，速度超過光速的 8%。天文學家已觀測到 S301 的軌道進動：恆星每次繞黑洞一圈，軌道的方向都會逐漸移動，最近點每繞一圈前進約 2 度。報道指，水星軌道也有類似效應，是廣義相對論最早、最著名的確認之一，但水星的相對論性軌道移動極小。S301 的高速和強引力環境亦令更細微的相對論效應出現，包括引力紅移，以及與高速運動的時間膨脹相關的橫向多普勒效應。報道指，這些現象已在實驗室示範過。未來的觀測站，包括巨型麥哲倫望遠鏡，預期能分析 S301 的光譜，量度與 (v/c) 的二次方或三次方成正比的相對論效應。不過，銀河系中心被濃密的氣體和塵埃雲遮蔽，目前要取得足夠詳細的 S301 觀測仍然困難。",
+      "topic": "力和運動（軌道）、波動（多普勒效應）、天文學",
+      "source_name": "ScienceDaily（Universe Today）",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261216074042.htm",
+      "source_date": "22/12"
+    },
+    {
+      "title": "NASA：好奇號在第 5,112 個火星日超越機會號，成為火星表面運作時間最長的任務；一個火星日為 24 小時 39 分鐘",
+      "summary": "NASA 的好奇號火星車在星期三打破火星表面運作時間最長任務的紀錄，並為此拍攝自拍照。自 2012 年在蓋爾撞擊坑着陸以來，好奇號已運作 5,112 個火星日（sol），比 NASA 的機會號在火星運作的日數多一日。一個火星日為 24 小時 39 分鐘。自拍照在 12 月 11 日和 12 月 17 日拍攝，即任務的第 5,101 和第 5,106 個火星日，顯示滿佈塵埃的火星車位於暱稱「Valle Grande」的谷地，後面是暱稱「Cordillera」的孤山。好奇號最近在這裏鑽取岩石樣本，科學家留意到由結晶沉積物形成、米粒大小的薄片。着陸兩年後，好奇號開始攀登從蓋爾撞擊坑底部升起 3 英里（5 公里）的夏普山。2026 年 8 月 26 日，好奇號攀升到達 3,281 呎（1 公里），創下另一項紀錄。好奇號的自拍照由機械臂末端的火星手持透鏡成像儀（MAHLI）拍攝，機械臂長 7 呎（2.5 米）。新自拍照包括 12 月 11 日由 MAHLI 拍攝的最初 57 張影像，每張都需要移動機械臂，然後在地球上拼合；桅杆相機在 12 月 17 日再拍一系列影像，補上自拍照頂部的景色。機械臂依靠制動機制控制移動，近年工程師主要把機械臂移動留作科學活動，以減少制動器損耗；火星車上一次拍自拍照已是五年前。負責設計動作的駕駛員調整程序，把對制動器的需求減至與一日正常科學運作相若。",
+      "topic": "力和運動（時間）、天文學和航天科學",
+      "source_name": "Phys.org（NASA）",
+      "source_url": "https://phys.org/news/2026-12-nasa-curiosity-mars-rover-longest.html",
+      "source_date": "23/12"
+    },
+    {
+      "title": "早稻田大學／RIKEN：把平均 155 個銫原子囚禁在沿光學納米光纖排列的 200 個光鑷位置，每個原子都可單獨激發，放出的光子耦合入光纖；沒有主動冷卻下囚禁時間最長達 460 ms",
+      "summary": "把量子器件連接成更大的網絡，需要把可個別控制的原子與光纖中的光子連繫起來的接口。日本研究人員開發了一個量子接口，把超過 100 個可個別尋址的銫原子耦合到一條光學納米光纖。光學納米光纖是極幼的玻璃絲，部分被導引的光場會延伸到表面以外，因此光可以與附近的原子相互作用。光鑷是用來囚禁原子的緊聚焦激光束，可以精確控制個別原子的位置。由早稻田大學應用物理學系及 RIKEN 量子計算中心的青木隆朗教授領導的團隊，先在超高真空腔內安裝一條只有 310 nm 粗的光學納米光纖，再用空間光調製器把激光整形成特定圖案，沿光纖投射 200 個相距 5 μm 的光鑷陷阱。這些陷阱把激光冷卻的銫原子困在足夠接近光纖的位置，使其與被導引的光相互作用，而毋須讓高功率的囚禁光穿過光纖本身。團隊用另一束聚焦激光掃描 200 個位置，選擇性地激發個別原子，原子放出的光子耦合入納米光纖的導模；在光纖兩端探測到這些光子，顯示可以對整個陣列中的個別原子進行光學存取。實驗測量顯示平均囚禁了 155 個銫原子，並確認個別位置囚禁的是單個原子而非原子團。在沒有主動冷卻的情況下，原子仍可被囚禁數百毫秒；改用更幼、只有 280 nm 的光纖時，囚禁時間最長達 460 ms。報道指這比以往的納米光纖陷阱改進了一個數量級。這個陣列將來或可作為量子網絡節點：可個別存取的原子可作為量子記憶元件，儲存資料，再經沿光纖傳播的光子取出和傳送。",
+      "topic": "波動（光、光纖）、原子世界（光子）",
+      "source_name": "Phys.org（早稻田大學）",
+      "source_url": "https://phys.org/news/2026-12-quantum-interface-links-atoms-optical.html",
+      "source_date": "23/12"
+    }
+  ],
+  "question": {
+    "based_on": 1,
+    "topic": "radioactivity",
+    "story": "田納西大學等：FRIB 量度富中子鉀-54（35 粒中子、19 粒質子）β 衰變成鈣-54，實驗結果與計入「兩體弱流」的從頭計算吻合，解釋 Gamow–Teller β 衰變為何比簡單模型預測慢",
+    "question_en": "Physicists at the University of Tennessee and colleagues studied the beta decay of neutron-rich potassium-54 into calcium-54. The report states that potassium-54 has 35 neutrons and 19 protons, and that calcium-54 has 20 protons and 34 neutrons. In beta decay, a neutron becomes a proton, emitting an electron and an electron antineutrino. The Facility for Rare Isotope Beams (FRIB) accelerates a beam of nuclei to nearly half the speed of light and crashes it into a target, producing rare isotopes.\n\nGiven:\n- speed of light in vacuum, $c = 3.00 \\times 10^{8}\\ \\mathrm{m\\,s^{-1}}$\n\n(a) Show that a potassium-54 nucleus has a nucleon number of 54. (1 mark)\n\n(b) Write the nuclear equation for the $\\beta^{-}$ decay of potassium-54 into calcium-54. Include the electron antineutrino. (3 marks)\n\n(c) Use the proton number and neutron number of calcium-54 given in the report to show that the nucleon number does not change in this decay. (2 marks)\n\n(d) Explain why potassium-54 and calcium-54 are nuclei of different elements. (1 mark)\n\n(e) The $\\beta^{-}$ particle emitted in this decay is an electron. State the charge of this particle in terms of the elementary charge $e$. (1 mark)\n\n(f) The report says that FRIB accelerates a beam of nuclei to nearly half the speed of light. For an estimate only, take the speed of the nuclei to be $0.500c$. Calculate this speed in $\\mathrm{m\\,s^{-1}}$. (2 marks)",
+    "question_zh": "田納西大學的物理學家與合作者研究了富中子鉀-54 β 衰變成鈣-54。報道指出，鉀-54 有 35 粒中子和 19 粒質子，而鈣-54 有 20 粒質子和 34 粒中子。在 β 衰變中，一個中子變成一個質子，並放出一個電子和一個電子反中微子。稀有同位素束流設施（FRIB）把原子核束流加速至接近一半光速，再撞向靶，產生稀有同位素。\n\n已知：\n- 真空中的光速 $c = 3.00 \\times 10^{8}\\ \\mathrm{m\\,s^{-1}}$\n\n(a) 證明鉀-54 原子核的核子數為 54。（1 分）\n\n(b) 寫出鉀-54 $\\beta^{-}$ 衰變成鈣-54 的核反應方程。須包括電子反中微子。（3 分）\n\n(c) 利用報道所給鈣-54 的質子數和中子數，證明在這次衰變中核子數不變。（2 分）\n\n(d) 解釋為何鉀-54 和鈣-54 是不同元素的原子核。（1 分）\n\n(e) 這次衰變放出的 $\\beta^{-}$ 粒子是一個電子。以基本電荷 $e$ 表示這個粒子的電荷。（1 分）\n\n(f) 報道指 FRIB 把原子核束流加速至接近一半光速。僅作估算，把原子核的速率當作 $0.500c$。計算這個速率，以 $\\mathrm{m\\,s^{-1}}$ 表示。（2 分）",
+    "answer_en": "(a)\n- Nucleon number $= 35 + 19 = 54$ (1A)\n\n(b)\n$$ {}^{54}_{19}\\mathrm{K} \\rightarrow {}^{54}_{20}\\mathrm{Ca} + {}^{0}_{-1}\\mathrm{e} + \\bar{\\nu}_{\\mathrm{e}} $$\n- Parent nucleus ${}^{54}_{19}\\mathrm{K}$ and daughter nucleus ${}^{54}_{20}\\mathrm{Ca}$ correct (1A)\n- ${}^{0}_{-1}\\mathrm{e}$ correct (1A)\n- $\\bar{\\nu}_{\\mathrm{e}}$ included, and the equation is balanced in nucleon number and in charge (1A)\n\n(c)\n- Nucleon number of calcium-54 $= 20 + 34 = 54$ (1M)\n- This equals the nucleon number of potassium-54, so the nucleon number does not change. (1A)\n\n(d)\n- The proton number changes from 19 to 20. An element is defined by its proton number, so the daughter nucleus is a different element. (1)\n\n(e)\n- $-e$ (1A)\n\n(f)\n- $v = 0.500c = 0.500 \\times 3.00 \\times 10^{8}$ (1M)\n- $= 1.50 \\times 10^{8}\\ \\mathrm{m\\,s^{-1}}$ (1A)",
+    "answer_zh": "(a)\n- 核子數 $= 35 + 19 = 54$（1A）\n\n(b)\n$$ {}^{54}_{19}\\mathrm{K} \\rightarrow {}^{54}_{20}\\mathrm{Ca} + {}^{0}_{-1}\\mathrm{e} + \\bar{\\nu}_{\\mathrm{e}} $$\n- 母核 ${}^{54}_{19}\\mathrm{K}$ 和子核 ${}^{54}_{20}\\mathrm{Ca}$ 正確（1A）\n- ${}^{0}_{-1}\\mathrm{e}$ 正確（1A）\n- 包括 $\\bar{\\nu}_{\\mathrm{e}}$，而且方程的核子數和電荷都平衡（1A）\n\n(c)\n- 鈣-54 的核子數 $= 20 + 34 = 54$（1M）\n- 這與鉀-54 的核子數相等，所以核子數不變。（1A）\n\n(d)\n- 質子數由 19 變為 20。元素由其質子數界定，所以子核是另一種元素。（1）\n\n(e)\n- $-e$（1A）\n\n(f)\n- $v = 0.500c = 0.500 \\times 3.00 \\times 10^{8}$（1M）\n- $= 1.50 \\times 10^{8}\\ \\mathrm{m\\,s^{-1}}$（1A）"
+  }
+}
