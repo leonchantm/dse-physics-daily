@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-25",
+  "news": [
+    {
+      "title": "靜岡大學等：把激光波長由 415 nm 改為 390 nm 而毋須移動光束，單個 C₆₀ 分子放出的電子在探測器上由橢圓環變成兩個瓣；與模擬比較後，估計造成兩個瓣的兩個發射區域相距約 0.6 nm",
+      "summary": "靜岡大學的 Hirofumi Yanagisawa 與近畿大學、理化學研究所量子計算研究中心的合作者，發現可以用光的顏色（波長）控制電子從單個分子逸出的位置。激光一直聚焦在同一點。波長稍為改變，到達探測器的電子圖案就由橢圓環變成兩個分開的瓣；改回原來的波長，環狀圖案恢復。研究刊於 Nature Communications。報道指出，光照射物料可以令它放出電子。改變光的波長，會改變電子在放出之前的能量，從而較有利於電子經過不同形狀的量子態，因此電子較可能從分子的不同部分出現。實驗把激光脈衝射向置於尖銳金屬針尖頂端的單個富勒烯分子 C₆₀。C₆₀ 由 60 個碳原子排成足球形。波長為 415 nm 時，電子在探測器上形成橢圓環；波長為 390 nm 時，則形成兩個瓣的圖案。研究人員把量得的圖案與模擬比較，估計在分子附近、造成兩個瓣的兩個發射區域相距約 0.6 nm。結果顯示，單靠改變光的顏色，就可以在小於一納米的尺度上轉換電子出現的位置。報道指，這為在同一個分子內設置多個超快開關提供方向，而不必把分子做大。",
+      "topic": "原子世界（光子、光電效應）、電磁波",
+      "source_name": "Phys.org（近畿大學）",
+      "source_url": "https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html",
+      "source_date": "24/12"
+    },
+    {
+      "title": "NASA 哈勃：年輕系外行星 DS Tucanae A b 被剝走的大氣，被主星磁場沿磁力線導向主星；氫氣以每秒 100 至 400 km 朝主星流動",
+      "summary": "NASA 表示，哈勃太空望遠鏡發現一顆行星的大氣不單被剝走，還被主星的磁場導向主星。這是首次見到的磁虹吸現象，屬於磁星—行星相互作用。結果於 12 月 24 日刊於 Nature Astronomy。行星 DS Tucanae A b 是一顆溫暖、海王星大小的世界，每 8 日繞主星一周，距離少於 800 萬英里（1300 萬公里）。主星 DS Tuc A 是年輕、類似太陽的恆星，距地球約 140 光年。哈勃的紫外觀測顯示，氫氣以每秒 60 至 250 英里（每秒 100 至 400 公里）的高速朝主星流動；團隊原本預期氣體會在恆星風作用下向外流，而不是向內流。與模型比較後，團隊認為最能解釋觀測的，是行星逸出的大氣被主星磁力線捕獲，並沿磁力線流向主星。研究人員估計，行星可能以每 10 億年多於 4 個地球質量的速率失去物質。行星質量少於地球的 15 倍，這或意味濃厚大氣最終會完全蒸發，只留下緻密的岩石核心。不過，隨着恆星老化、活動減弱，而且大氣因失去氫而變得更富金屬，蒸發速率很可能會減慢。",
+      "topic": "電和磁（磁場）、天文學和航天科學",
+      "source_name": "NASA Science",
+      "source_url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+      "source_date": "24/12"
+    },
+    {
+      "title": "MIT：用極化激元量度單個原子的量子態，而沒有直接照射該原子；讀出在數十微秒內完成，報道指比常用探測方法快超過 100 倍",
+      "summary": "MIT 物理學家在 Physical Review X 報道，用光量度單個原子的量子態，而沒有直接照射該原子。這種非破壞性方法或有助加快未來量子電腦讀出量子比特。研究人員先把普通光子變成「極化激元」——部分是光、部分是物質的準粒子。光子通常不會與其他光子相互作用。當光子穿過一團強烈相互作用的原子時，可以變成極化激元，繼承原子相互作用的能力，但仍能以接近光速傳播。團隊把單個光子送入一團里德伯原子，製成極化激元束，再研究這些準粒子如何與光束以外的單個強烈相互作用原子相互作用。里德伯原子是被激發到很高能態的原子。他們改變極化激元與該原子的距離，量度相互作用強度，首次觀察到相互作用如何由較似經典轉為量子行為。極化激元離開原子雲後會變回光子。研究人員量度離開原子雲的光子數目，發現其中帶有該原子是否存在、以及其量子態的印記。他們量度的光子並非來自該原子，因而能夠保留原子的量子性質。報道指，讀出在數十微秒內完成，比常用探測方法快超過 100 倍。",
+      "topic": "原子世界（光子、原子能態）",
+      "source_name": "MIT News",
+      "source_url": "https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223",
+      "source_date": "23/12"
+    },
+    {
+      "title": "LUX-ZEPLIN：2023 年 6 月 16 日錄得一次估計約 248 keV 的事件，光和電荷訊號看似核反衝；全球統計顯著性為 2.6σ，未達宣稱發現所需的 5σ",
+      "summary": "ScienceAlert 報道，位於南達科他州一座舊金礦、地下約 1.5 km 的 LUX-ZEPLIN 實驗，在 2023 年 6 月 16 日於 7 噸液氙室深處錄得一次異常高能量的事件。多數暗物質搜尋集中於傳給原子核、低於 100 keV 的能量。這次事件的能量估計為 248 keV。三年多以後，物理學家仍未能確定成因。布里斯托大學的 Sam Eriksen 表示，這是氙深處一次單一、乾淨的相互作用，遠離牆壁，而否決探測器沒有看到訊號；光和電荷訊號看似能量約 248 keV 的核反衝。他說，在整個數據集中，該處預期的背景事件約只有 0.01 個。事件出現在探測器內遠離牆壁的位置。標準暗物質若要造成這麼高的反衝能量，粒子需要相當重，但那樣也應看到許多較低能量的事件，而實驗並沒有看到。團隊檢查了中子、訊號的隨機配對、在看不見電荷的探測器部分散射的伽瑪射線，以及大氣中微子等背景，沒有找到背景解釋，但不能排除這是一種不尋常的背景。最終，這次事件的全球統計顯著性為 2.6 個標準差，遠低於物理學家宣稱發現所要求的 5 個標準差。",
+      "topic": "放射現象和核能（輻射探測、能量）",
+      "source_name": "ScienceAlert",
+      "source_url": "https://www.sciencealert.com/a-dark-matter-detector-has-picked-up-a-mysterious-signal-physicists-cant-explain",
+      "source_date": "23/12"
+    },
+    {
+      "title": "中國科學院合肥物質科學研究院：氧化鎵 α 粒子探測器的能量分辨率由 4.3% 改善至 3.05%",
+      "summary": "中國科學院合肥物質科學研究院韓運成教授團隊的新研究，把氧化鎵（Ga₂O₃）α 粒子探測器的能量分辨率由 4.3% 改善至 3.05%，進一步提升其能譜表現。研究於 12 月 17 日刊於 IEEE Transactions on Nuclear Science。報道指，β-Ga₂O₃ 具有超寬能隙、高擊穿電場和良好的耐輻照能力，因此是有潛力的輻射探測材料。團隊以往透過異質結設計和器件結構優化，降低漏電流和背景噪聲，並曾在高達 350 °C 的溫度下演示 α 粒子探測。今次研究進一步優化垂直 p-NiO/β-Ga₂O₃ 異質結探測器，並升級輻射探測實驗系統。新系統整合真空環境控制、高壓偏置、訊號處理、波形採集，以及基於核電子學的能譜分析。研究人員透過理論模擬和實驗量度，找出影響電荷收集效率和能量分辨率的主要因素，並說明限制探測器表現的機制。研究人員表示，結果可為進一步改善外延材料質量、控制界面缺陷和優化載流子輸運提供指引。",
+      "topic": "放射現象和核能（α 粒子、輻射探測）",
+      "source_name": "Phys.org（中國科學院）",
+      "source_url": "https://phys.org/news/2026-12-gallium-oxide-detector-energy-resolution.html",
+      "source_date": "24/12"
+    }
+  ],
+  "question": {
+    "based_on": 1,
+    "topic": "atomic",
+    "story": "靜岡大學等：把激光波長由 415 nm 改為 390 nm 而毋須移動光束，單個 C₆₀ 分子放出的電子在探測器上由橢圓環變成兩個瓣；與模擬比較後，估計造成兩個瓣的兩個發射區域相距約 0.6 nm",
+    "question_en": "Researchers led by Hirofumi Yanagisawa at Shizuoka University aimed laser pulses at a single fullerene molecule (C₆₀) sitting at the apex of a sharp metal tip. The laser stayed focused on the same spot. At a wavelength of 415 nm, the electrons arriving at a detector formed an oval ring. At 390 nm, they formed a two-lobed pattern. Switching back to the original wavelength restored the ring. The report says that shining light on a material can cause it to release electrons. By comparing the measured patterns with simulations, the researchers estimated that the two emission regions near the molecule that give rise to the lobes were about 0.6 nm apart.\n\nFor this question, treat both wavelengths as wavelengths in vacuum.\n\nGiven:\n- $c = 3.00 \\times 10^{8}\\ \\mathrm{m\\,s^{-1}}$\n- $h = 6.63 \\times 10^{-34}\\ \\mathrm{J\\,s}$\n- $1\\ \\mathrm{nm} = 10^{-9}\\ \\mathrm{m}$\n- $1\\ \\mathrm{eV} = 1.60 \\times 10^{-19}\\ \\mathrm{J}$\n\n(a) Name the phenomenon in which light shining on a material causes it to release electrons. (1 mark)\n\n(b) Calculate the frequency of the 415 nm laser light in vacuum. (2 marks)\n\n(c) Calculate the energy of one photon of the 415 nm light, in eV. (3 marks)\n\n(d) Calculate the energy of one photon of the 390 nm light, in eV. Hence state which of the two wavelengths gives photons of higher energy. (3 marks)\n\n(e) The separation of about 0.6 nm is an estimate obtained by comparing the measured patterns with simulations, not a directly measured distance. Express 0.6 nm in metres, in scientific notation. (1 mark)",
+    "question_zh": "靜岡大學的 Hirofumi Yanagisawa 與合作者把激光脈衝射向置於尖銳金屬針尖頂端的單個富勒烯分子（C₆₀）。激光一直聚焦在同一點。波長為 415 nm 時，到達探測器的電子形成橢圓環。波長為 390 nm 時，電子形成兩個瓣的圖案。改回原來的波長，環狀圖案恢復。報道指出，光照射物料可以令它放出電子。研究人員把量得的圖案與模擬比較，估計在分子附近、造成兩個瓣的兩個發射區域相距約 0.6 nm。\n\n本題把兩個波長都當作真空中的波長。\n\n已知：\n- $c = 3.00 \\times 10^{8}\\ \\mathrm{m\\,s^{-1}}$\n- $h = 6.63 \\times 10^{-34}\\ \\mathrm{J\\,s}$\n- $1\\ \\mathrm{nm} = 10^{-9}\\ \\mathrm{m}$\n- $1\\ \\mathrm{eV} = 1.60 \\times 10^{-19}\\ \\mathrm{J}$\n\n(a) 寫出光照射物料而令它放出電子的現象名稱。（1 分）\n\n(b) 計算 415 nm 激光在真空中的頻率。（2 分）\n\n(c) 計算一個 415 nm 光子的能量，以 eV 表示。（3 分）\n\n(d) 計算一個 390 nm 光子的能量，以 eV 表示。從而指出兩個波長之中，哪一個的光子能量較高。（3 分）\n\n(e) 約 0.6 nm 的間距，是把量得的圖案與模擬比較而得到的估計，並不是直接量度的距離。把 0.6 nm 以科學記數法寫成以米為單位。（1 分）",
+    "answer_en": "(a)\n- Photoelectric effect. (1A)\n\n(b)\n- $\\lambda = 415\\ \\mathrm{nm} = 4.15 \\times 10^{-7}\\ \\mathrm{m}$ (1M)\n- $f = \\dfrac{c}{\\lambda} = \\dfrac{3.00 \\times 10^{8}}{4.15 \\times 10^{-7}} = 7.23 \\times 10^{14}\\ \\mathrm{Hz}$ (1A)\n\n(c)\n- $E = \\dfrac{hc}{\\lambda} = \\dfrac{(6.63 \\times 10^{-34})(3.00 \\times 10^{8})}{4.15 \\times 10^{-7}}$ (1M)\n- $E = 4.793 \\times 10^{-19}\\ \\mathrm{J}$ (1M)\n- Using the unrounded energy, $E = \\dfrac{4.793 \\times 10^{-19}}{1.60 \\times 10^{-19}} = 3.00\\ \\mathrm{eV}$ (1A)\n\n(d)\n- $E = \\dfrac{hc}{\\lambda} = \\dfrac{(6.63 \\times 10^{-34})(3.00 \\times 10^{8})}{3.90 \\times 10^{-7}} = 5.10 \\times 10^{-19}\\ \\mathrm{J}$ (1M)\n- $E = \\dfrac{5.10 \\times 10^{-19}}{1.60 \\times 10^{-19}} = 3.19\\ \\mathrm{eV}$ (1A)\n- $3.19\\ \\mathrm{eV} > 3.00\\ \\mathrm{eV}$, so the 390 nm light gives photons of higher energy. (1A)\n\n(e)\n- $0.6\\ \\mathrm{nm} = 6.0 \\times 10^{-10}\\ \\mathrm{m}$ (1A)",
+    "answer_zh": "(a)\n- 光電效應。（1A）\n\n(b)\n- $\\lambda = 415\\ \\mathrm{nm} = 4.15 \\times 10^{-7}\\ \\mathrm{m}$（1M）\n- $f = \\dfrac{c}{\\lambda} = \\dfrac{3.00 \\times 10^{8}}{4.15 \\times 10^{-7}} = 7.23 \\times 10^{14}\\ \\mathrm{Hz}$（1A）\n\n(c)\n- $E = \\dfrac{hc}{\\lambda} = \\dfrac{(6.63 \\times 10^{-34})(3.00 \\times 10^{8})}{4.15 \\times 10^{-7}}$（1M）\n- $E = 4.793 \\times 10^{-19}\\ \\mathrm{J}$（1M）\n- 使用未修約的能量，$E = \\dfrac{4.793 \\times 10^{-19}}{1.60 \\times 10^{-19}} = 3.00\\ \\mathrm{eV}$（1A）\n\n(d)\n- $E = \\dfrac{hc}{\\lambda} = \\dfrac{(6.63 \\times 10^{-34})(3.00 \\times 10^{8})}{3.90 \\times 10^{-7}} = 5.10 \\times 10^{-19}\\ \\mathrm{J}$（1M）\n- $E = \\dfrac{5.10 \\times 10^{-19}}{1.60 \\times 10^{-19}} = 3.19\\ \\mathrm{eV}$（1A）\n- $3.19\\ \\mathrm{eV} > 3.00\\ \\mathrm{eV}$，所以 390 nm 的光的光子能量較高。（1A）\n\n(e)\n- $0.6\\ \\mathrm{nm} = 6.0 \\times 10^{-10}\\ \\mathrm{m}$（1A）"
+  }
+}
