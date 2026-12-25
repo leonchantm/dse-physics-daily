@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-26",
+  "news": [
+    {
+      "title": "中山大學等：可移動超低頻磁電天線陣列在礦井環境傳送可偵測訊號達 660 m；同一環境下，以每秒 60 比特傳送數據的示範距離是 420 m。陣列以 2.28 kHz 發射",
+      "summary": "中山大學與其他機構的研究人員，在 Nature Communications 報道一個可移動的超低頻磁電天線陣列原型。發射器由 25 個層狀複合材料磁電天線組成，排成 5×5 網格，尺寸為 90 × 80 × 80 cm，發射頻率 2.28 kHz。這類天線利用機械振動產生電磁波，研究人員指它可比傳統超低頻天線更小、更省電。在地下礦井測試中，原型把可偵測訊號傳過 660 m；數據傳送則在較短距離示範：420 m、每秒 60 比特。在空氣中，研究人員報道距離陣列 1000 m 處的磁通量密度為 3.28 fT。另一篇報道指出，在 660 m 處，研究人員計算出噪聲功率超過訊號功率；其模型估計在該距離、以每秒 60 比特傳送時，超過 40% 的比特會被讀錯。這是理論估計，不是量得的誤碼率。研究人員把這項原型視為邁向可迅速部署、在不同物料之間通訊的系統，用途包括緊急救援或資源勘探；但實地測試並未確立原型在塌方之後，或在地質與電噪聲不同的礦井中，能否可靠送達訊息。",
+      "topic": "波動（電磁波）、電和磁",
+      "source_name": "Tech Help Canada",
+      "source_url": "https://techhelp.ca/underground-mine-wireless-signal-660-metres/",
+      "source_date": "22/12",
+      "links": [
+        {
+          "label": "Nature Communications",
+          "url": "https://www.nature.com/articles/s41467-026-80526-4"
+        },
+        {
+          "label": "DexScience",
+          "url": "https://dexscience.eu/physics/mobile-antenna-array-sends-signals-over-660-m-in-a-mine-test/"
+        }
+      ]
+    },
+    {
+      "title": "黑磷傳感器從 2–9 μm 的熱源重組寬中紅外光譜，報道的光譜分辨率約 12 nm；同一器件在芯片上分類高光譜圖案，報道測試中準確率最高達 99.7%",
+      "summary": "研究人員在 Nature Communications 報道一種黑磷傳感器，可以還原入射中紅外光的光譜，並在同一芯片上根據這類資訊識別圖案。高光譜成像會分開記錄許多波長的光。團隊把傳感和計算放在同一個器件，以應付現有系統的兩個限制：光學裝置笨重，以及數據要離開芯片才處理。傳感器利用不同厚度的黑磷區域相接而成的一個結。研究人員可以調節電壓，改變器件對不同波長的響應。測試中，傳感器從熱源還原了 2–9 μm 的寬光譜，也能還原集中在單一波長附近的訊號。團隊報道光譜分辨率約 12 nm，這是衡量傳感器能把波長分得多細的指標。器件亦在 3600–3800 nm 範圍成像，用可見顏色表示紅外資訊。同一傳感器在芯片上分類高光譜圖案，報道的測試中準確率最高達 99.7%。研究人員表示器件也能應付噪聲，並認為這設計有助發展較省電的便攜高光譜系統。Nature Communications 發布的是可能仍會在正式出版前修改的早期版本。",
+      "topic": "波動（電磁波）、原子世界",
+      "source_name": "DexScience",
+      "source_url": "https://dexscience.eu/physics/black-phosphorus-sensor-captures-infrared-spectra-and-classifies/",
+      "source_date": "25/12",
+      "links": [
+        {
+          "label": "Nature Communications",
+          "url": "https://www.nature.com/articles/s41467-026-79883-x"
+        }
+      ]
+    },
+    {
+      "title": "研究人員用光子，把分別嵌入不同片上波導的兩個鑽石錫空位自旋量子比特糾纏起來，並得到顯示糾纏嘗試是否成功的訊號",
+      "summary": "研究人員在 Science 報道，利用光把兩個分別嵌入不同片上波導的鑽石自旋量子比特糾纏起來。波導是引導光的結構。每個量子比特把量子資訊儲存在鑽石中的錫空位中心，這個中心也發出用來連接兩個量子比特的光。兩個量子比特糾纏時，不能靠分別指定每一個的狀態來描述它們的聯合狀態。研究人員指出，以往在器件內的發射體之間實現遠距離糾纏，都使用光學腔來增強發射。那些系統有兩個實際困難：一是製造出來能用的器件比例，二是要令發射體發出的光，對準該腔所支持的特定波長，即光譜匹配。團隊利用錫空位中心能有效發射光子的特性，並把它們放在可傳送寬波長範圍的波導中。這樣得到較高比例的可用器件，也不必把發射波長對準腔的波長。他們報道兩個光子之間有高可見度干涉，即量得的干涉訊號對比度高。這個過程是預示式的：實驗會產生訊號，告訴研究人員某次嘗試是否成功。成功的嘗試可以產生不同的訊號圖案。研究人員即時利用這些圖案，使不同圖案下的糾纏態保持一致。這種用測量訊號指導實驗下一步的做法稱為前饋。研究人員認為這些鑽石器件可作為量子網絡節點的候選。",
+      "topic": "原子世界（光子）、波動",
+      "source_name": "DexScience",
+      "source_url": "https://dexscience.eu/physics/researchers-entangle-diamond-spin-qubits-in-separate-on-chip-waveguides/",
+      "source_date": "25/12",
+      "links": [
+        {
+          "label": "Science",
+          "url": "https://doi.org/10.1126/science.aej9605"
+        }
+      ]
+    },
+    {
+      "title": "電場塗佈令鈣鈦礦太陽能器件中的自組裝分子層更均勻；電池穩定功率轉換效率為 27.4%，面積超過 20 cm² 的模組經認證的穩定效率為 25.4%",
+      "summary": "研究人員在 Science 報道，在塗佈過程中施加電場，使鈣鈦礦太陽能器件中的分子層更均勻。這些分子可能不均勻地附着在應覆蓋的表面上。施加電場後，分子分佈得更均勻，也更牢固地附着在該表面。塗層含有研究人員所稱的自組裝分子（SAM）。團隊在甲醇中處理這些分子，分子以離子形式存在。他們在刮刀塗佈期間施加電場，離子在塗層形成時對電場作出響應。研究人員報道，較牢固的附着有助穩定這個界面。團隊在環境條件下刮刀塗佈電池和模組。功率轉換效率衡量太陽能器件把入射光功率轉成電能的比例。團隊報道電池的穩定功率轉換效率為 27.4%。模組面積超過 20 平方厘米，經認證的穩定功率轉換效率為 25.4%。耐久測試追蹤電池在 85°C、相對濕度 50% 下運行的情況，並使用最大功率點追蹤。經過 2300 小時後，電池保留初始效率的 93.7%。這個保留比例適用於在上述溫度和濕度、並以最大功率點追蹤運行的太陽能電池。",
+      "topic": "能量、電和磁",
+      "source_name": "DexScience",
+      "source_url": "https://dexscience.eu/chemistry/electric-field-coating-evens-out-a-layer-in-perovskite-solar-devices/",
+      "source_date": "25/12",
+      "links": [
+        {
+          "label": "Science",
+          "url": "https://doi.org/10.1126/science.aei7982"
+        }
+      ]
+    },
+    {
+      "title": "You-Cai Lv 等：晶體在單光子水平把光保存 42 s，讀出時訊號強過噪聲；儲存 5.6 s 後，以光子到達時間編碼的量子比特保真度為 88.0 ± 1.3%",
+      "summary": "You-Cai Lv 與同事在 Nature Communications 報道，一塊晶體在單光子水平把光保存了 42 s。研究人員讀出記憶時，訊號強過噪聲。作者指出，以往儲存光所攜帶量子資訊的記憶，壽命短於一秒，這次結果把儲存時間延長。團隊把磁場調到一個設定，使晶體中的自旋能把量子資訊保留得更久。研究人員使用光子回波技術，讓晶體吸收光，之後再放出訊號。資訊儲存在晶體的自旋之中時，一組脈衝幫助保護它。他們也測試記憶把量子比特交回時有多忠實；這裏的量子比特編碼在光子何時到達。儲存 5.6 s 後，保真度為 88.0 ± 1.3%，超過經典策略所能達到的最佳保真度。保真度衡量讀出的量子態與原來的態有多接近。團隊量得 1/e 儲存壽命為 27.6 ± 0.5 s，即儲存效率降至初始值的 1/e 所需的時間。作者表示，全球量子網絡需要秒至分鐘量級的儲存。在有助自旋保存量子資訊的磁場下，晶體對光的吸收較弱；光子回波技術正是利用這種弱吸收。",
+      "topic": "原子世界（光子）、電和磁（磁場）",
+      "source_name": "DexScience",
+      "source_url": "https://dexscience.eu/physics/quantum-memory-stores-light-at-the-single-photon-level-for-42-s/",
+      "source_date": "24/12",
+      "links": [
+        {
+          "label": "Nature Communications",
+          "url": "https://www.nature.com/articles/s41467-026-80188-2"
+        }
+      ]
+    }
+  ],
+  "question": {
+    "based_on": 1,
+    "topic": "waves",
+    "story": "中山大學等：可移動超低頻磁電天線陣列在礦井環境傳送可偵測訊號達 660 m；同一環境下，以每秒 60 比特傳送數據的示範距離是 420 m。陣列以 2.28 kHz 發射",
+    "question_en": "Researchers from Sun Yat-sen University and other institutions built a prototype mobile antenna array and tested it in an underground mine. The transmitter used 25 magnetoelectric antenna elements arranged in a 5 × 5 grid. The array emitted waves at 2.28 kHz. In the mine, a detectable signal was transmitted over 660 m. Data transmission at 60 bits per second was demonstrated over a shorter distance, 420 m.\n\nFor this question, assume that the waves travel at a constant speed equal to the speed of light in vacuum, $c = 3.00 \\times 10^{8}\\ \\mathrm{m\\,s^{-1}}$.\n\nGiven:\n- $c = 3.00 \\times 10^{8}\\ \\mathrm{m\\,s^{-1}}$\n- $1\\ \\mathrm{kHz} = 1000\\ \\mathrm{Hz}$\n\n(a) The magnetoelectric antennas use mechanical vibrations to produce the waves that carry the signal. State whether the wave that carries the signal is a mechanical wave or an electromagnetic wave. (1 mark)\n\n(b) Calculate the wavelength of the 2.28 kHz waves under the assumption above. (2 marks)\n\n(c) Calculate the period of the 2.28 kHz waves. (2 marks)\n\n(d) Calculate the time taken for the waves to travel 660 m under the assumption above. (2 marks)\n\n(e) At 660 m, the researchers calculated that the noise power exceeded the signal power. A model estimated that, at this distance and at 60 bits per second, more than 40% of bits would be read incorrectly. State whether this percentage is a measured error rate or a theoretical estimate. (1 mark)",
+    "question_zh": "中山大學與其他機構的研究人員，製作了一個可移動天線陣列原型，並在地下礦井進行測試。發射器使用 25 個磁電天線元件，排成 5 × 5 的網格。陣列以 2.28 kHz 發射波。在礦井中，可偵測的訊號傳送了 660 m。以每秒 60 比特傳送數據的示範，則在較短的距離 420 m 完成。\n\n本題假設這些波以等於真空中光速的恆定速率傳播，$c = 3.00 \\times 10^{8}\\ \\mathrm{m\\,s^{-1}}$。\n\n已知：\n- $c = 3.00 \\times 10^{8}\\ \\mathrm{m\\,s^{-1}}$\n- $1\\ \\mathrm{kHz} = 1000\\ \\mathrm{Hz}$\n\n(a) 磁電天線利用機械振動產生攜帶訊號的波。指出攜帶訊號的波是機械波還是電磁波。（1 分）\n\n(b) 在上述假設下，計算 2.28 kHz 波的波長。（2 分）\n\n(c) 計算 2.28 kHz 波的週期。（2 分）\n\n(d) 在上述假設下，計算這些波傳播 660 m 所需的時間。（2 分）\n\n(e) 在 660 m 處，研究人員計算出噪聲功率超過訊號功率。一個模型估計，在這個距離並以每秒 60 比特傳送時，超過 40% 的比特會被讀錯。指出這個百分率是量得的誤碼率，還是理論估計。（1 分）",
+    "answer_en": "(a)\n- Electromagnetic wave. (1A)\n\n(b)\n- $f = 2.28\\ \\mathrm{kHz} = 2.28 \\times 10^{3}\\ \\mathrm{Hz}$ (1M)\n- $\\lambda = \\dfrac{c}{f} = \\dfrac{3.00 \\times 10^{8}}{2.28 \\times 10^{3}} = 1.32 \\times 10^{5}\\ \\mathrm{m}$ (1A)\n\n(c)\n- $T = \\dfrac{1}{f}$ (1M)\n- $T = \\dfrac{1}{2.28 \\times 10^{3}} = 4.39 \\times 10^{-4}\\ \\mathrm{s}$ (1A)\n\n(d)\n- $t = \\dfrac{s}{c} = \\dfrac{660}{3.00 \\times 10^{8}}$ (1M)\n- $t = 2.20 \\times 10^{-6}\\ \\mathrm{s}$ (1A)\n\n(e)\n- It is a theoretical estimate, not a measured error rate. (1A)",
+    "answer_zh": "(a)\n- 電磁波。（1A）\n\n(b)\n- $f = 2.28\\ \\mathrm{kHz} = 2.28 \\times 10^{3}\\ \\mathrm{Hz}$（1M）\n- $\\lambda = \\dfrac{c}{f} = \\dfrac{3.00 \\times 10^{8}}{2.28 \\times 10^{3}} = 1.32 \\times 10^{5}\\ \\mathrm{m}$（1A）\n\n(c)\n- $T = \\dfrac{1}{f}$（1M）\n- $T = \\dfrac{1}{2.28 \\times 10^{3}} = 4.39 \\times 10^{-4}\\ \\mathrm{s}$（1A）\n\n(d)\n- $t = \\dfrac{s}{c} = \\dfrac{660}{3.00 \\times 10^{8}}$（1M）\n- $t = 2.20 \\times 10^{-6}\\ \\mathrm{s}$（1A）\n\n(e)\n- 這是理論估計，不是量得的誤碼率。（1A）"
+  }
+}
