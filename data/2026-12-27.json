@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-27",
+  "news": [
+    {
+      "title": "NASA 公布的 MAGGIE 初步設計研究：擬議的太陽能火星飛機翼展 14 m、質量 153 kg；按氣流模擬和任務分析，研究預計它在一個火星年的任務中可飛行超過 40,000 km",
+      "summary": "NASA 於 12 月 18 日公布 Ge-Cheng Zha（Coflow Jet Aerospace Inc.）的 MAGGIE 概念摘要。MAGGIE 是擬議的緊湊固定翼、太陽能、電動、可垂直起降飛機，設計翼展 14 m、質量 153 kg。第一階段研究按經驗證的計算流體力學模擬和任務分析，認為這個概念在設計層面可行，可在火星大部分地點飛行和着陸，並在一個火星年的任務中達到超過 40,000 km 的全球活動範圍。這是設計研究的預計，不是已經完成的飛行。研究指出各組件是分開設計的，整個系統尚未整合成互相配合的整體。擬議的第二階段會研究整合後的螺旋槳和微型壓縮機，以及由懸停轉入向前飛行的過程。",
+      "topic": "力和運動、能量",
+      "source_name": "DexScience",
+      "source_url": "https://dexscience.eu/space/design-study-suggests-a-solar-powered-aircraft-could-fly-across-much-of/",
+      "source_date": "26/12",
+      "links": [
+        {
+          "label": "NASA",
+          "url": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/"
+        }
+      ]
+    },
+    {
+      "title": "NASA ESCAPADE：Gold 探測器在 2026 年 11 月 9 日、最接近地球約三小時後，從約 62,000 km 外拍攝地球的可見光和紅外影像",
+      "summary": "NASA 地球觀測站報道，ESCAPADE 任務的 Gold 探測器在 2026 年 11 月 9 日，於最接近地球約三小時後，從約 38,500 英里（62,000 km）外拍攝地球西半球的可見光和紅外影像。Gold 和孖生探測器 Blue 在 2025 年 11 月發射後，曾在拉格朗日點 L2 附近的等待軌道停留約一年。2026 年 11 月它們返回地球附近，進行奔向火星的注入點火，報道指速度由每秒 6.3 英里增至每秒 6.7 英里，並借助地球引力彈弓飛向火星。VISIONS 相機系統由北亞利桑那大學研發：可見光相機探測反射陽光中的紅、綠、藍波長；紅外相機探測 8 至 14 μm 的輻射，可用來繪製表面物料的亮溫，並追蹤行星如何吸收和釋放能量。NASA 預期兩艘探測器在 2027 年 9 月進入火星軌道，研究太陽風如何影響火星。",
+      "topic": "力和運動、熱和氣體（輻射）、電磁波",
+      "source_name": "DexScience",
+      "source_url": "https://dexscience.eu/space/nasas-escapade-probe-photographs-earth-after-a-boost-toward-mars/",
+      "source_date": "26/12",
+      "links": [
+        {
+          "label": "NASA Earth Observatory",
+          "url": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/"
+        }
+      ]
+    },
+    {
+      "title": "NASA 蜻蜓號：伽馬射線和中子譜儀 DraGNS 在 11 月下旬裝上旋翼機；伽馬射線傳感器裝在着陸滑橇，中子傳感器裝在機身內",
+      "summary": "NASA 報道，約翰霍普金斯應用物理實驗室在 2026 年 11 月下旬，把蜻蜓號伽馬射線和中子譜儀 DraGNS 裝上準備前往土衛六的旋翼機。伽馬射線譜儀裝在其中一條着陸滑橇上，每次着陸時用伽馬射線了解下方地面。中子譜儀裝在機身內部，量度從土衛六表面反射回來的中子。兩種讀數都可用來評估表面的元素組成，並判斷哪些地點值得做更詳細的化學分析。儀器科學家 Jack Wilson 表示，DraGNS 可以量度近表面水冰層的深度。土衛六濃厚大氣令宇宙射線難以到達地面，因此蜻蜓號會自備中子源；團隊計劃在 2027 年春季安裝這個中子源。NASA 預定蜻蜓號在 2028 年 7 月發射，並在 2034 年年底抵達土衛六。",
+      "topic": "放射現象和核能、電磁波",
+      "source_name": "DexScience",
+      "source_url": "https://dexscience.eu/space/nasas-dragonfly-gets-an-instrument-to-identify-elements-on-titan/",
+      "source_date": "26/12",
+      "links": [
+        {
+          "label": "NASA",
+          "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/"
+        }
+      ]
+    },
+    {
+      "title": "研究人員用偏振敏感相機，同時量度成像平面內太赫茲電場的兩個分量，追蹤偏振圖案隨時間的變化；追蹤薄膜相對相位延遲變化的等效精度約為 ±1 fs",
+      "summary": "研究人員在 Nature Communications 報道一種方法，可拍攝太赫茲波的電場如何在空間和時間上變化。方法同時量度成像平面內電場的兩個分量，從而顯示電場強度和方向如何隨波前進而改變，並追蹤偏振，即電場的取向及其在振盪時如何改變。團隊用圓偏振探測光，並以對偏振敏感的相機芯片讀出。測試時，他們用工程硅結構產生太赫茲波，拍攝了線偏振、圓偏振，以及繞中心呈徑向或切向排列的場。在具有手性的場中，影像顯示波前與偏振在單一個太赫茲週期內有關聯。另一項示範中，研究人員在薄膜演變時追蹤穿過薄膜的波的相位延遲變化；他們固定光學延遲，每次相機曝光只用一個脈衝。報道指，追蹤相對相位延遲變化的等效精度約為 ±1 fs。場的量度只涵蓋成像平面內的分量。",
+      "topic": "波動（偏振、電磁波）",
+      "source_name": "DexScience",
+      "source_url": "https://dexscience.eu/physics/imaging-tracks-how-terahertz-polarization-patterns-change-over-time/",
+      "source_date": "24/12",
+      "links": [
+        {
+          "label": "Nature Communications",
+          "url": "https://www.nature.com/articles/s41467-026-80753-9"
+        }
+      ]
+    },
+    {
+      "title": "NASA：2026–2027 年南極長時間氣球季的首次科學氣球飛行到達漂浮高度，當時高度約 127,000 呎；氣球搭載用來研究系外行星大氣的 EXCITE 望遠鏡",
+      "summary": "NASA 報道，本年度南極長時間氣球活動的首次科學氣球飛行已到達漂浮高度，即氣球上升後改為平飛的高度。氣球於新西蘭夏令時間 12 月 19 日星期六上午 9:50（美國東部時間 12 月 18 日星期五下午 3:50），從羅斯冰架上、鄰近美國國家科學基金會麥克默多站的 NASA 設施升空。氣球搭載 EXCITE，即系外行星氣候紅外望遠鏡，設計用來研究太陽系以外行星的大氣。NASA 在更新中表示，氣球當時在地球表面以上約 127,000 呎。這是約數，而且是該次更新當時的高度。",
+      "topic": "波動（電磁波）、熱和氣體",
+      "source_name": "DexScience",
+      "source_url": "https://dexscience.eu/space/nasas-first-antarctic-science-balloon-of-the-season-reaches-float/",
+      "source_date": "25/12",
+      "links": [
+        {
+          "label": "NASA",
+          "url": "https://www.nasa.gov/blogs/scientific-balloons/2026/12/21/nasa-launches-first-balloon-of-2026-2027-antarctic-season/"
+        }
+      ]
+    }
+  ],
+  "question": {
+    "based_on": 1,
+    "topic": "mechanics",
+    "story": "NASA 公布的 MAGGIE 初步設計研究：擬議的太陽能火星飛機翼展 14 m、質量 153 kg；按氣流模擬和任務分析，研究預計它在一個火星年的任務中可飛行超過 40,000 km",
+    "question_en": "NASA reported a preliminary design study of MAGGIE, a proposed solar-powered aircraft for Mars. The design calls for a fixed-wing aircraft with a wingspan of 14 m and a mass of 153 kg. Based on airflow simulations and mission analysis, the study projects that MAGGIE could travel more than 40,000 km during a one-Martian-year mission. The aircraft described is a design concept.\n\nGiven:\n- gravitational field strength on Earth, $g_{\\mathrm{E}} = 9.81\\ \\mathrm{N\\,kg^{-1}}$\n- gravitational field strength on the surface of Mars, $g_{\\mathrm{M}} = 3.71\\ \\mathrm{N\\,kg^{-1}}$\n- take one Martian year as 687 Earth days\n- $1\\ \\mathrm{day} = 86400\\ \\mathrm{s}$\n- $1\\ \\mathrm{km} = 1000\\ \\mathrm{m}$\n\n(a) State whether the distance of more than 40,000 km is a measured flight distance or a projection from a design study. (1 mark)\n\n(b) Calculate the weight of the aircraft on Earth. (2 marks)\n\n(c) Calculate the weight of the aircraft on the surface of Mars. (2 marks)\n\n(d) Explain why the mass of the aircraft is the same on Earth and on Mars, but its weight is smaller on Mars. (2 marks)\n\n(e) For comparison only, suppose the aircraft travelled exactly 40,000 km at constant speed over 687 Earth days. Calculate this average speed, in $\\mathrm{m\\,s^{-1}}$. Explain why this calculated speed is not a measured speed of MAGGIE. (3 marks)",
+    "question_zh": "NASA 報道了一項關於 MAGGIE 的初步設計研究。MAGGIE 是擬議用於火星的太陽能飛機。設計採用固定翼，翼展 14 m，質量 153 kg。根據氣流模擬和任務分析，研究預計 MAGGIE 在一個火星年的任務中可飛行超過 40,000 km。文中描述的飛機是一個設計概念。\n\n已知：\n- 地球的重力場強度，$g_{\\mathrm{E}} = 9.81\\ \\mathrm{N\\,kg^{-1}}$\n- 火星表面的重力場強度，$g_{\\mathrm{M}} = 3.71\\ \\mathrm{N\\,kg^{-1}}$\n- 取一個火星年為 687 個地球日\n- $1\\ \\mathrm{day} = 86400\\ \\mathrm{s}$\n- $1\\ \\mathrm{km} = 1000\\ \\mathrm{m}$\n\n(a) 指出超過 40,000 km 這個距離是量得的飛行距離，還是設計研究的預計。（1 分）\n\n(b) 計算這架飛機在地球上的重量。（2 分）\n\n(c) 計算這架飛機在火星表面的重量。（2 分）\n\n(d) 解釋為甚麼這架飛機的質量在地球和火星相同，但它在火星的重量較小。（2 分）\n\n(e) 只作比較：假設這架飛機在 687 個地球日內，以恆定速率剛好飛行 40,000 km。計算這個平均速率，以 $\\mathrm{m\\,s^{-1}}$ 表示。解釋為甚麼這個計算出來的速率不是 MAGGIE 的量得速率。（3 分）",
+    "answer_en": "(a)\n- It is a projection from a design study, not a measured flight distance. (1A)\n\n(b)\n- $W = mg$ (1M)\n- $W = 153 \\times 9.81 = 1500.93\\ \\mathrm{N} \\approx 1.50 \\times 10^{3}\\ \\mathrm{N}$ (1A)\n\n(c)\n- $W = mg$ (1M)\n- $W = 153 \\times 3.71 = 567.63\\ \\mathrm{N} \\approx 568\\ \\mathrm{N}$ (1A)\n\n(d)\n- Mass is the amount of matter in the aircraft, so it does not depend on the gravitational field strength. (1)\n- Weight is the gravitational force on the aircraft, $W = mg$. The gravitational field strength on Mars is smaller than on Earth, so the weight is smaller on Mars. (1)\n\n(e)\n- $t = 687 \\times 86400 = 5.93568 \\times 10^{7}\\ \\mathrm{s}$ (1M)\n- $v = \\dfrac{s}{t} = \\dfrac{4.00 \\times 10^{7}}{5.93568 \\times 10^{7}} = 0.674\\ \\mathrm{m\\,s^{-1}}$ (1A)\n- The 40,000 km used here is the lower end of a projected distance of more than 40,000 km, and the constant-speed motion is only a comparison assumption. MAGGIE has not flown, so this is not a measured speed. (1A)",
+    "answer_zh": "(a)\n- 這是設計研究的預計，不是量得的飛行距離。（1A）\n\n(b)\n- $W = mg$（1M）\n- $W = 153 \\times 9.81 = 1500.93\\ \\mathrm{N} \\approx 1.50 \\times 10^{3}\\ \\mathrm{N}$（1A）\n\n(c)\n- $W = mg$（1M）\n- $W = 153 \\times 3.71 = 567.63\\ \\mathrm{N} \\approx 568\\ \\mathrm{N}$（1A）\n\n(d)\n- 質量是飛機所含物質的多少，所以不取決於重力場強度。（1）\n- 重量是作用於飛機的重力，$W = mg$。火星的重力場強度比地球小，所以在火星的重量較小。（1）\n\n(e)\n- $t = 687 \\times 86400 = 5.93568 \\times 10^{7}\\ \\mathrm{s}$（1M）\n- $v = \\dfrac{s}{t} = \\dfrac{4.00 \\times 10^{7}}{5.93568 \\times 10^{7}} = 0.674\\ \\mathrm{m\\,s^{-1}}$（1A）\n- 這裏用的 40,000 km 是「超過 40,000 km」這個預計距離的下限，而恆定速率只是比較用的假設。MAGGIE 並未飛行過，所以這不是量得的速率。（1A）"
+  }
+}
