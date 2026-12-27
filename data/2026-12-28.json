@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-28",
+  "news": [
+    {
+      "title": "國防科技大學團隊：在單一陣列中把 10,621 束激光相干合成為單一亮點；經相位修正後，透過微細小孔量得的平均亮度提高 365 倍",
+      "summary": "長沙國防科技大學研究團隊在《中國激光》發表結果，於單一陣列中控制 10,621 個獨立光學單元，把激光波相干合成為單一亮點，數目約為上月 5,167 束的兩倍（團隊過往進度為 2020 年 107 束、2023 年 1,027 束）。實驗中所有光束均由單一激光源分光而成，並非 10,621 部獨立激光器。研究人員加入人為干擾以模擬真實環境，由高速相機量度時間／相位誤差，再由另一器件即時修正，令各光束保持同相，在中心點相長干涉、其餘位置相消。報道提醒，透過微細小孔量得的平均亮度提高 365 倍只反映光束聚焦集中程度，並不代表系統產生了 365 倍的總能量或總輸出功率，報告亦未公布總輸出功率。",
+      "topic": "波動（干涉、相干波源）",
+      "source_name": "Technology.org",
+      "source_url": "https://www.technology.org/2026/12/26/china-10621-laser-beams-coherent-combining-single-spot-record/",
+      "source_date": "26/12"
+    },
+    {
+      "title": "NASA 羅曼太空望遠鏡試測觀測：記錄 715 個類星體的 1.0–1.9 μm 近紅外光譜；在 340 個類星體的紅移比較中，79% 與 DESI 目錄吻合在 500 km/s 以內",
+      "summary": "研究團隊在 arXiv 預印本（尚未經同行評審）報告，羅曼太空望遠鏡（Nancy Grace Roman Space Telescope）在調試試測期間，記錄了 715 個已收錄於暗能量光譜儀（DESI）巡天目錄的類星體近紅外光譜，波段為 1.0–1.9 μm。結合地面光學數據，研究人員得以比較同一批類星體的紫外、可見光及近紅外發射光譜線。團隊選出 446 個光譜質素良好且至少有一條可辨識發射線的類星體，紅移 z 約由 0.08 至 4.57；再利用氧和氫發射線，把 340 個類星體（至 z ≈ 2.8）的紅移與 DESI 目錄比較，其中 79% 吻合在 500 km/s 以內、95% 在 1000 km/s 以內。這是一項基於調試數據的先導研究。",
+      "topic": "波動（電磁波）、原子世界（光譜線）、天文學",
+      "source_name": "DexScience",
+      "source_url": "https://dexscience.eu/space/roman-telescopes-test-observations-capture-spectra-from-715-quasars/",
+      "source_date": "27/12"
+    },
+    {
+      "title": "NASA 國際太空站：兩名太空人完成 6 小時 9 分鐘第二次太空漫步，拆走故障冷卻泵組並安裝後備泵組，地面控制中心已成功完成短時間馬達啟動測試",
+      "summary": "NASA 太空人 Anil Menon 與加拿大太空總署太空人 Joshua Kutryk 於美國東岸時間 12 月 27 日下午 1 時 23 分完成歷時 6 小時 9 分鐘的太空漫步（美國第 103 次太空漫步），繼續維修國際太空站其中一條外部冷卻迴路。兩人先拆解快速接頭上提供機械槓桿作用的手柄（bail handle），移除 12 月 24 日首次漫步時卡住的定位裝置，繼而斷開其餘流體管線及電纜、拆走故障泵組並暫存於桁架上。其後兩人把後備泵組固定到左舷桁架並接上五條電纜；兩人返回氣閘艙時，地面控制中心完成短時間啟動後備泵馬達的測試並通過。第三次太空漫步最早安排在 12 月 29 日，負責接回四條流體管線。",
+      "topic": "熱和氣體（熱傳遞）、力和運動（槓桿）、電和磁",
+      "source_name": "NASA",
+      "source_url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/",
+      "source_date": "27/12"
+    },
+    {
+      "title": "三維有機硫化物–碘化物鈣鈦礦晶體用於弱光成像：常溫存放 5 個月後仍保持結構與光學特性，在低至 63.69 nW cm⁻² 照度下重建高對比影像",
+      "summary": "研究人員在 Wiley-VCH 旗下同行評審期刊發表新型三維有機硫化物–碘化物鈣鈦礦晶體，並製成光電探測器用於弱光成像，在低至 63.69 nW cm⁻² 的照度下仍可重建高對比影像。一般三維有機金屬鹵化物鈣鈦礦較難穩定，原因之一是帶電離子可在晶體內移動；團隊透過加入 3-methylthiopropylamine 引入鉛–硫鍵，以阻礙離子遷移。新材料的表觀活化能高於對照材料 MAPbI₃，暗電流變化亦很小，研究人員指出這兩項量度為離子移動受阻提供了間接證據。材料在常溫環境存放 5 個月後仍保持結構與光學特性，並於 298–353 K 溫度範圍內維持成像能力。",
+      "topic": "波動（電磁波）、電和磁、熱和氣體",
+      "source_name": "DexScience",
+      "source_url": "https://dexscience.eu/chemistry/a-3d-organosulfide-iodide-perovskite-enables-weak-light-imaging/",
+      "source_date": "27/12"
+    },
+    {
+      "title": "暗物質粒子探測衛星「悟空號」（DAMPE）十年觀測目錄：收錄 421 個 2–814 GeV 伽馬射線源，包括 312 個活動星系核及 70 顆脈衝星",
+      "summary": "Francesca Alemanno 等人在 arXiv 預印本（尚未經同行評審）發表「悟空號」（DAMPE）由 2016 年 1 月至 2026 年 1 月、累計 2,803 日有效曝光的伽馬射線源目錄，能量範圍覆蓋 2 GeV 至 814 GeV。目錄共收錄 421 個伽馬射線源，其中 312 個為活動星系核、70 個為脈衝星（佔目錄 17%），另有 14 個探測結果尚未對應至已知天體。團隊亦把當中 17 顆脈衝星的伽馬射線抵達時間與已發表的脈衝時間預測核對，獨立確認了它們的身份。",
+      "topic": "放射現象和核能（伽馬射線）、波動（電磁波）、天文學",
+      "source_name": "DexScience",
+      "source_url": "https://dexscience.eu/space/dampe-catalogs-421-gamma-ray-sources-after-ten-years-of-observations/",
+      "source_date": "27/12"
+    }
+  ],
+  "question": {
+    "based_on": 1,
+    "topic": "waves",
+    "story": "國防科技大學團隊：在單一陣列中把 10,621 束激光相干合成為單一亮點；經相位修正後，透過微細小孔量得的平均亮度提高 365 倍",
+    "question_en": "Researchers in Changsha reported combining 10,621 laser beams in a single array into one bright spot by coherent beam combining. In the experiment, the light came from a single laser source split across the array rather than from 10,621 independent lasers. After a feedback system corrected timing errors caused by artificial disturbances, the average light passing through a tiny pinhole increased by 365 times.\n\nGiven:\n- speed of light in vacuum, $c = 3.00 \\times 10^{8}\\ \\mathrm{m\\,s^{-1}}$\n- $1\\ \\mathrm{nm} = 10^{-9}\\ \\mathrm{m}$\n\n(a) State the two conditions for two light waves to be coherent, and explain why splitting a single laser source helps produce coherent beams. (2 marks)\n\n(b) State the conditions required for two coherent light beams meeting at a point to undergo:\n(i) constructive interference; and (1 mark)\n(ii) almost complete destructive interference. (2 marks)\n\n(c) In a simplified model, suppose a single laser emits light of wavelength $\\lambda = 600\\ \\mathrm{nm}$ in vacuum, and is split into two coherent beams of equal amplitude that start in phase and travel in vacuum to a point $P$.\n(i) Calculate the frequency of this laser light. (2 marks)\n(ii) Suppose an artificial disturbance introduces a path difference of $300\\ \\mathrm{nm}$ in vacuum between the two beams before they reach $P$. State the type of interference that occurs at $P$, and calculate the time delay $\\Delta t$ in vacuum corresponding to this path difference. (3 marks)\n\n(d) State whether the 365-fold increase in average light passing through the tiny pinhole means the array produced 365 times more total light energy, and explain briefly. (2 marks)",
+    "question_zh": "長沙的研究人員報道，他們在單一陣列中透過相干光束合成，把 10,621 束激光合成為單一亮點。實驗中所有光束均由單一激光源分光而成，並非來自 10,621 部獨立激光器。反饋系統修正人為干擾引起的時間誤差後，透過微細小孔量得的平均光亮度提高了 365 倍。\n\n已知：\n- 真空中的光速，$c = 3.00 \\times 10^{8}\\ \\mathrm{m\\,s^{-1}}$\n- $1\\ \\mathrm{nm} = 10^{-9}\\ \\mathrm{m}$\n\n(a) 寫出兩列光波成為相干波的兩個條件，並解釋為甚麼把單一激光源分光有助產生相干光束。（2 分）\n\n(b) 寫出兩束相干激光在一點相遇時，產生以下現象所需的條件：\n(i) 相長干涉；及（1 分）\n(ii) 幾乎完全相消干涉。（2 分）\n\n(c) 在一個簡化模型中，假設單一激光器在真空中發出波長 $\\lambda = 600\\ \\mathrm{nm}$ 的激光，並分成兩束振幅相等、起初同相的相干光束，兩束光都在真空中傳播至 $P$ 點。\n(i) 計算這束激光的頻率。（2 分）\n(ii) 假設人為干擾在兩束光抵達 $P$ 點前，於真空中引入了 $300\\ \\mathrm{nm}$ 的光程差。指出 $P$ 點會出現哪一種干涉，並計算這段真空光程差對應的時間延遲 $\\Delta t$。（3 分）\n\n(d) 指出透過微細小孔量得的平均光亮度提高 365 倍，是否代表這個陣列產生了 365 倍的總光能，並簡略解釋。（2 分）",
+    "answer_en": "(a)\n- Two coherent waves must have the same frequency and a constant phase difference. (1)\n- Splitting light from a single laser source ensures the beams originate from the same wave train, so they have the same frequency and maintain a constant phase relationship when undisturbed. (1)\n\n(b)\n- (i) Constructive interference: the two waves arrive in phase (phase difference of $0^\\circ$, or an integer multiple of $360^\\circ$). (1)\n- (ii) Almost complete destructive interference: the two waves arrive in antiphase (phase difference of $180^\\circ$, or an odd integer multiple of $180^\\circ$), (1)\n- and they have nearly equal amplitudes. (1)\n\n(c)\n- (i) $f = \\dfrac{c}{\\lambda}$ (1M)\n- $f = \\dfrac{3.00 \\times 10^{8}}{600 \\times 10^{-9}} = 5.00 \\times 10^{14}\\ \\mathrm{Hz}$ (1A)\n- (ii) Since the path difference $\\Delta x = 300\\ \\mathrm{nm} = \\tfrac{1}{2}\\lambda$ and the two beams have equal amplitude, destructive interference occurs at $P$. (1A)\n- $\\Delta t = \\dfrac{\\Delta x}{c}$ (1M)\n- $\\Delta t = \\dfrac{300 \\times 10^{-9}}{3.00 \\times 10^{8}} = 1.00 \\times 10^{-15}\\ \\mathrm{s}$ (1A)\n\n(d)\n- No, it does not mean the array produced 365 times more total light energy. (1A)\n- Phase correction redistributes and concentrates the light energy into the central pinhole through constructive interference (while light cancels elsewhere by destructive interference); it does not create extra energy, so the 365-fold figure measures focus rather than total output power. (1)",
+    "answer_zh": "(a)\n- 兩列相干波必須具有相同頻率及恆定相位差。（1）\n- 把單一激光源分光可確保各光束來自同一列波，因此具有相同頻率，在不受干擾時亦能保持恆定的相位關係。（1）\n\n(b)\n- (i) 相長干涉：兩列波同相抵達（相位差為 $0^\\circ$，或 $360^\\circ$ 的整數倍）。（1）\n- (ii) 幾乎完全相消干涉：兩列波反相抵達（相位差為 $180^\\circ$，或 $180^\\circ$ 的奇數倍），（1）\n- 而且兩列波的振幅幾乎相等。（1）\n\n(c)\n- (i) $f = \\dfrac{c}{\\lambda}$（1M）\n- $f = \\dfrac{3.00 \\times 10^{8}}{600 \\times 10^{-9}} = 5.00 \\times 10^{14}\\ \\mathrm{Hz}$（1A）\n- (ii) 由於光程差 $\\Delta x = 300\\ \\mathrm{nm} = \\tfrac{1}{2}\\lambda$ 且兩束光振幅相等，因此 $P$ 點會出現相消干涉。（1A）\n- $\\Delta t = \\dfrac{\\Delta x}{c}$（1M）\n- $\\Delta t = \\dfrac{300 \\times 10^{-9}}{3.00 \\times 10^{8}} = 1.00 \\times 10^{-15}\\ \\mathrm{s}$（1A）\n\n(d)\n- 不是，這並不代表陣列產生了 365 倍的總光能。（1A）\n- 相位修正只是透過相長干涉把光能重新分布並集中到中央小孔（同時在其他位置相消干涉），並沒有憑空產生額外能量；365 倍反映的是聚焦程度，而非總輸出功率。（1）"
+  }
+}
