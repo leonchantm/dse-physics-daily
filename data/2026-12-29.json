@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-29",
+  "news": [
+    {
+      "title": "上智大學／岡山大學團隊：在 0.3–250 K 及 3–16 T 磁場下進行核磁共振實驗，顯示超氧化鈉的磁相互作用主要沿一維氧分子鏈進行；低於約 34 K 時出現自旋能隙並趨向非磁性基態",
+      "summary": "日本上智大學與岡山大學研究團隊在《Physical Review B》發表研究，利用 ²³Na 核磁共振（NMR），在 3 至 16 T 磁場及 0.3 至 250 K 溫度範圍內研究超氧化鈉（NaO₂）粉末樣本的微觀磁性。結果提供微觀證據，顯示雖然 NaO₂ 是三維晶體，但氧分子中 π 軌道未配對電子的磁相互作用主要沿一維分子鏈進行。當溫度降至約 34 K 以下時，材料出現「自旋能隙」，相鄰電子自旋似乎配對成淨自旋為零的單重態（singlet pairs），與一維量子自旋系統中類似 spin-Peierls 的非磁性基態一致。團隊亦在 13–15 K 附近量到磁弛豫率的小幅異常，但認為較可能源於雜質而非另一次磁相變。",
+      "topic": "熱和氣體（開爾文溫標、絕對零度）、電和磁（磁場）",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261223070414.htm",
+      "source_date": "27/12"
+    },
+    {
+      "title": "香港大學與北京師範大學團隊：首次以三維直接波模擬預測「模糊暗物質」的引力透鏡效應，模擬結果比傳統模型更貼近已知類星體多重影像的位置",
+      "summary": "香港大學物理系與香港天文及天體物理研究所（HKIAA）研究人員聯同北京師範大學團隊，在《The Astrophysical Journal Letters》發表研究，首次在三維空間直接模擬超輕「模糊暗物質」（fuzzy dark matter）的波狀干涉密度分布，並據此預測遠方天體經引力透鏡形成的影像。與研究檢視的其他傳統模型相比，新模擬預測一個著名類星體多重影像的位置更接近觀測結果。研究人員強調，結果尚未能證明暗物質由超輕粒子組成，但展示了如何透過高精細引力透鏡觀測來檢驗暗物質是否具波動性質。",
+      "topic": "波動（波的干涉）、力和運動（萬有引力）、天文學",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+      "source_date": "28/12"
+    },
+    {
+      "title": "麻省理工學院團隊：以單光子穿過里德伯原子雲產生極化激元，在數十微秒內讀取光束外單一原子的量子態，讀出速度較常見方法快逾 100 倍",
+      "summary": "麻省理工學院（MIT）物理學家領導的團隊在《Physical Review X》發表實驗結果，把單光子射入高激發態的里德伯原子（Rydberg atoms）雲，令光子在原子雲內轉化為兼具光與物質特性的準粒子「極化激元」（polaritons）。當極化激元離開原子雲並重新轉為光子時，輸出光子的數目取決於位於光束及原子雲之外另一顆里德伯原子的量子態，令團隊毋須直接照射該原子或收集其放出的光子，也能在數十微秒內完成讀取，速度比常見偵測方法快逾 100 倍。研究同時改變原子與極化激元的距離，觀察到相互作用由近似經典轉變為量子行為的條件。",
+      "topic": "原子世界（光子、激發態與能級）",
+      "source_name": "DexScience",
+      "source_url": "https://dexscience.eu/physics/physicists-read-an-atoms-quantum-state-while-it-stays-outside-the-light/",
+      "source_date": "27/12"
+    },
+    {
+      "title": "NASA 每日天文圖：加拿大曼尼托巴省寒冬月夜同時出現月華、22° 月暈、幻月及上下切弧，示範冰晶與微細水滴的折射、反射與衍射現象",
+      "summary": "NASA 每日天文圖（APOD）分享加拿大曼尼托巴省一個嚴寒冬晨的月景合成照片，畫面中月光受空中數以百萬計飄落冰晶與微細水滴的折射、反射及衍射影響，同時呈現多種大氣光學現象：緊貼月亮外圍的彩色圓環是「月華」（corona），由微細水滴或冰粒衍射月光形成；其外一圈 22° 月暈由月光穿過六角柱狀冰晶折射而成；兩側的「幻月」（moon dogs）源自扁平六角板狀冰晶的折射；而 22° 月暈頂部及底部的上下切弧，則由接近水平飄落的六角柱狀冰晶折射月光產生。",
+      "topic": "波動（折射、反射、衍射）",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+      "source_date": "28/12"
+    }
+  ],
+  "question": {
+    "based_on": 1,
+    "topic": "heat",
+    "story": "上智大學／岡山大學團隊：在 0.3–250 K 及 3–16 T 磁場下進行核磁共振實驗，顯示超氧化鈉的磁相互作用主要沿一維氧分子鏈進行；低於約 34 K 時出現自旋能隙並趨向非磁性基態",
+    "question_en": "Researchers in Japan studied powdered sodium superoxide ($\\mathrm{NaO_2}$) using nuclear magnetic resonance (NMR) at temperatures between $0.3\\ \\mathrm{K}$ and $250\\ \\mathrm{K}$. They observed that below approximately $34\\ \\mathrm{K}$, neighbouring electron spins along one-dimensional oxygen-molecule chains appeared to pair up into a nonmagnetic state.\n\nGiven:\n- relation between Kelvin temperature $T$ and Celsius temperature $\\theta$: $T / \\mathrm{K} = \\theta / ^\\circ\\mathrm{C} + 273$\n\n(a) Convert the following temperatures to degrees Celsius ($^\\circ\\mathrm{C}$):\n(i) $34\\ \\mathrm{K}$; and (1 mark)\n(ii) $0.3\\ \\mathrm{K}$. (1 mark)\n\n(b) State the physical meaning of absolute zero ($0\\ \\mathrm{K}$) according to the kinetic theory of an ideal gas. (1 mark)\n\n(c) In a simplified cooling model, a powdered sample of mass $2.0\\ \\mathrm{g}$ is cooled from $250\\ \\mathrm{K}$ to $34\\ \\mathrm{K}$ with no change of state. Assume that the sample has a constant average specific heat capacity of $800\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$ over this temperature range and that no thermal energy enters the sample from the surroundings.\n(i) Calculate the thermal energy $Q$ removed from the sample. (2 marks)\n(ii) If the cooling system removes thermal energy from the sample at a constant rate of $1.5\\ \\mathrm{W}$, calculate the time $t$ required for this cooling process. (2 marks)\n\n(d) To help cool the sample, helium exchange gas is sealed inside a rigid chamber of constant volume. Treat the helium as an ideal gas and assume no gas leaks out. At $250\\ \\mathrm{K}$, the pressure of the helium gas is $1.00 \\times 10^{5}\\ \\mathrm{Pa}$.\n(i) Calculate the pressure of the helium gas when the chamber is cooled to $34\\ \\mathrm{K}$. (2 marks)\n(ii) Explain, in terms of the kinetic theory of gases, why the gas pressure decreases as the temperature drops at constant volume. (2 marks)",
+    "question_zh": "日本研究人員在 $0.3\\ \\mathrm{K}$ 至 $250\\ \\mathrm{K}$ 的溫度範圍內，利用核磁共振（NMR）研究超氧化鈉（$\\mathrm{NaO_2}$）粉末樣本。他們觀察到當溫度低於約 $34\\ \\mathrm{K}$ 時，沿一維氧分子鏈排列的相鄰電子自旋似乎配對成非磁性狀態。\n\n已知：\n- 開爾文溫度 $T$ 與攝氏溫度 $\\theta$ 的關係：$T / \\mathrm{K} = \\theta / ^\\circ\\mathrm{C} + 273$\n\n(a) 把以下溫度換算為攝氏度（$^\\circ\\mathrm{C}$）：\n(i) $34\\ \\mathrm{K}$；及（1 分）\n(ii) $0.3\\ \\mathrm{K}$。（1 分）\n\n(b) 根據理想氣體分子運動論，寫出絕對零度（$0\\ \\mathrm{K}$）的物理意義。（1 分）\n\n(c) 在一個簡化的冷卻模型中，一份質量為 $2.0\\ \\mathrm{g}$ 的粉末樣本由 $250\\ \\mathrm{K}$ 冷卻至 $34\\ \\mathrm{K}$，過程中沒有物態改變。假設樣本在此溫度範圍內的平均比熱容量恆為 $800\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$，而且沒有熱能從周圍環境進入樣本。\n(i) 計算從樣本移走的熱能 $Q$。（2 分）\n(ii) 若冷卻系統以 $1.5\\ \\mathrm{W}$ 的恆定功率從樣本移走熱能，計算此冷卻過程所需的時間 $t$。（2 分）\n\n(d) 為協助冷卻樣本，氦氣被密封在一個體積恆定的剛性腔室內作為熱交換氣體。把氦氣視為理想氣體，並假設沒有氣體洩漏。在 $250\\ \\mathrm{K}$ 時，氦氣的壓強為 $1.00 \\times 10^{5}\\ \\mathrm{Pa}$。\n(i) 計算腔室冷卻至 $34\\ \\mathrm{K}$ 時氦氣的壓強。（2 分）\n(ii) 利用氣體分子運動論，解釋為甚麼在體積不變下溫度下降時，氣體壓強會減少。（2 分）",
+    "answer_en": "(a)\n- (i) $\\theta = 34 - 273 = -239\\ ^\\circ\\mathrm{C}$ (1A)\n- (ii) $\\theta = 0.3 - 273 = -272.7\\ ^\\circ\\mathrm{C}$ (1A)\n\n(b)\n- In the kinetic theory of an ideal gas, absolute zero ($0\\ \\mathrm{K}$) is the lowest possible temperature, at which the gas molecules have zero average translational kinetic energy (minimum possible kinetic energy). (1)\n\n(c)\n- (i) $Q = m c \\Delta T = (2.0 \\times 10^{-3})(800)(250 - 34)$ (1M)\n- $Q = 345.6\\ \\mathrm{J} \\approx 346\\ \\mathrm{J}$ (1A)\n- (ii) $t = \\dfrac{Q}{P} = \\dfrac{345.6}{1.5}$ (1M)\n- $t = 230.4\\ \\mathrm{s} \\approx 230\\ \\mathrm{s}$ (1A)\n\n(d)\n- (i) $\\dfrac{p_1}{T_1} = \\dfrac{p_2}{T_2} \\Rightarrow p_2 = 1.00 \\times 10^{5} \\times \\dfrac{34}{250}$ (1M)\n- $p_2 = 1.36 \\times 10^{4}\\ \\mathrm{Pa}$ (1A)\n- (ii) As the temperature decreases, the average kinetic energy (and root-mean-square speed) of the helium molecules decreases. (1)\n- At constant volume, the molecules therefore collide with the chamber walls less frequently and with a smaller change in momentum per collision (smaller average force per collision), so the gas pressure decreases. (1)",
+    "answer_zh": "(a)\n- (i) $\\theta = 34 - 273 = -239\\ ^\\circ\\mathrm{C}$（1A）\n- (ii) $\\theta = 0.3 - 273 = -272.7\\ ^\\circ\\mathrm{C}$（1A）\n\n(b)\n- 根據理想氣體分子運動論，絕對零度（$0\\ \\mathrm{K}$）是理論上最低的溫度，此時氣體分子的平均平動動能為零（分子動能達到最低可能值）。（1）\n\n(c)\n- (i) $Q = m c \\Delta T = (2.0 \\times 10^{-3})(800)(250 - 34)$（1M）\n- $Q = 345.6\\ \\mathrm{J} \\approx 346\\ \\mathrm{J}$（1A）\n- (ii) $t = \\dfrac{Q}{P} = \\dfrac{345.6}{1.5}$（1M）\n- $t = 230.4\\ \\mathrm{s} \\approx 230\\ \\mathrm{s}$（1A）\n\n(d)\n- (i) $\\dfrac{p_1}{T_1} = \\dfrac{p_2}{T_2} \\Rightarrow p_2 = 1.00 \\times 10^{5} \\times \\dfrac{34}{250}$（1M）\n- $p_2 = 1.36 \\times 10^{4}\\ \\mathrm{Pa}$（1A）\n- (ii) 溫度下降時，氦氣分子的平均動能（及方均根速率）減少。（1）\n- 在體積不變下，分子撞擊腔室內壁的頻率減少，而且每次碰撞的動量變化亦較小（平均碰撞力較小），因此氣體壓強減少。（1）"
+  }
+}
