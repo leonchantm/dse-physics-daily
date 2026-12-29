@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-30",
+  "news": [
+    {
+      "title": "多波長連續波激光導星：研究團隊以 60 W（589 nm）與 40 W（569 nm）連續波激光射向高層大氣鈉層，成功測得 589 nm、569 nm 及 330 nm 三種波長回波",
+      "summary": "Manuel Brekenfeld 等研究人員喺 arXiv 預印本（尚未經同行評審）報告，首次以兩束連續波（steady）激光射向中氣層（mesosphere）鈉原子層嘅同一位置，造出多波長人造激光導星。團隊分別發射 60 W 的 589 nm 激光同 40 W 的 569 nm 激光，並喺地面量度到鈉層返回嘅三種波長光訊號：589 nm 約 2 × 10⁷ photons m⁻² s⁻¹、569 nm 約 3 × 10⁴ photons m⁻² s⁻¹，以及 330 nm 約 3.5 × 10³ photons m⁻² s⁻¹，結果與量子力學模型吻合。團隊指出，這種多波長人造導星有望為自適應光學系統提供全天區大氣影像抖動（tip-tilt）測量基礎，毋須再受限於附近有沒有合適嘅自然導星，不過實際全天區應用仍有待進一步驗證。",
+      "topic": "原子世界（光子、激發態與能級）、波動（電磁波）",
+      "source_name": "DexScience",
+      "source_url": "https://dexscience.eu/space/laser-guide-star-made-with-steady-beams-shines-at-three-wavelengths/",
+      "source_date": "28/12"
+    },
+    {
+      "title": "香港城市大學李瀟教授團隊聯同以色列魏茨曼科學研究所：在扭轉二碲化鉬（MoTe₂）陳絕緣體理論模型中，電子集體重排可令軌道磁化率正負號反轉",
+      "summary": "香港城市大學物理學系李瀟教授領導嘅團隊，聯同以色列魏茨曼科學研究所 Eli Zeldov 教授合作，喺《Physical Review Letters》發表理論研究。早前以色列團隊利用高靈敏度 SQUID-on-tip 顯微鏡，喺弱磁場下量度超薄二維材料微弱磁訊號時，發現結果偏離傳統單粒子公式。城大團隊以扭轉二碲化鉬（MoTe₂）陳絕緣體模型進行直接模擬，發現施加弱磁場時，電子間嘅相互作用會引發集體電子環境重排；當電子態具強貝里曲率（Berry curvature）時，這種集體效應可主導整體反應，甚至把軌道磁化率（orbital magnetic susceptibility）嘅正負號反轉，為解讀納米尺度磁成像實驗提供重要理論框架。",
+      "topic": "電和磁（磁場）",
+      "source_name": "Phys.org",
+      "source_url": "https://phys.org/news/2026-12-physicists-reveal-electron-interactions-reverse.html",
+      "source_date": "28/12"
+    },
+    {
+      "title": "銀河系中心高速恆星 S1-13：近 20 年觀測測得其三維加速度，將人馬座 A* 周邊延伸質量上限測量推遠至 0.07 秒差距（pc）",
+      "summary": "研究團隊喺 arXiv 預印本（尚未經同行評審）報告，結合近 20 年嘅天球位置同視線方向速度觀測，量度出銀河系中心超大質量黑洞人馬座 A* 附近高速恆星 S1-13 嘅三維加速度。這項測量把黑洞周邊「延伸質量」（黑洞以外物質）嘅探測範圍推展至 S1-13 目前距離 0.07 pc，並為該範圍內嘅延伸質量定出 5.5 × 10⁵ M☉（55 萬倍太陽質量）嘅上限。軌道計算顯示 S1-13 速度太快，唔足以受黑洞局部引力束縛，但仍受整個銀河系引力束縛，起源可能涉及星系中心嘅恆星碰撞或超新星拋射。",
+      "topic": "力和運動（萬有引力、加速度）、天文學",
+      "source_name": "DexScience",
+      "source_url": "https://dexscience.eu/space/a-fast-star-extends-the-reach-of-mass-measurements-around-the-milky/",
+      "source_date": "28/12"
+    },
+    {
+      "title": "無陽極鈉金屬電池：納米銀塗層配合富鈉正極，於 −30°C 循環 3500 次後幾乎保持 100% 容量，軟包電池能量密度達 318 Wh kg⁻¹",
+      "summary": "研究人員喺 Wiley-VCH 同行評審期刊發表新型「初始無陽極」（anode-free）鈉金屬電池設計。這類電池充電時鈉金屬先沉積於負極側，但循環期間容易因保護膜生長同枝晶形成而永久損耗可用鈉量。團隊喺負極集流體加入納米銀表面處理，令鈉沉積更平整並限制保護膜過度生長，同時喺正極加入額外鈉補充損耗。電池可於 −30°C 至 60°C 穩定運作；喺 −30°C 測試中，經歷 3500 次充放電循環後仍幾乎保持 100% 容量；而軟包電池嘅能量密度達 318 Wh kg⁻¹，並穩定循環 250 次。",
+      "topic": "電和磁（電池與電能）、能量和能源的使用",
+      "source_name": "DexScience",
+      "source_url": "https://dexscience.eu/chemistry/an-anode-free-sodium-battery-nearly-holds-its-capacity-through-3500/",
+      "source_date": "29/12"
+    },
+    {
+      "title": "奧地利科技學院（ISTA）：以聲學懸浮避免接觸干擾，發現同質石英微粒碰撞起電方向由表面極薄環境含碳分子層主導",
+      "summary": "奧地利科技學院（ISTA）Scott Waitukaitis 團隊喺《Nature》發表研究，解開同種絕緣材料互相碰撞時點解仍會穩定朝單一方向轉移靜電荷嘅長期謎團。為免鑷子等儀器接觸改變樣本帶電量，團隊利用聲波嘅聲學懸浮（acoustic levitation）技術，懸空操控石英玻璃微粒反覆撞擊同材質石英板。結果發現，經加熱或等離子體清除表面環境含碳分子後，樣本與未處理石英碰撞時會一致帶負電；約一日後隨住空氣中含碳分子重新吸附，原本起電行為逐步恢復，而水分子回附速度則快得多，從而證實起電方向主要由表面極薄嘅環境含碳分子層而非水膜決定。",
+      "topic": "電和磁（靜電、電荷轉移）、波動（聲波）",
+      "source_name": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
+      "source_date": "20/12"
+    }
+  ],
+  "question": {
+    "based_on": 1,
+    "topic": "atomic",
+    "story": "多波長連續波激光導星：研究團隊以 60 W（589 nm）與 40 W（569 nm）連續波激光射向高層大氣鈉層，成功測得 589 nm、569 nm 及 330 nm 三種波長回波",
+    "question_en": "In an adaptive-optics experiment (reported in a preprint), researchers aimed two continuous-wave lasers at the same spot in a layer of sodium atoms in the upper atmosphere to create a polychromatic laser guide star. The lasers launched $60\\ \\mathrm{W}$ at wavelength $\\lambda_1 = 589\\ \\mathrm{nm}$ and $40\\ \\mathrm{W}$ at wavelength $\\lambda_2 = 569\\ \\mathrm{nm}$. The sodium beacon returned light at $589\\ \\mathrm{nm}$, $569\\ \\mathrm{nm}$ and $330\\ \\mathrm{nm}$, with approximate measured photon return rates at the detector of $2 \\times 10^7\\ \\mathrm{photons\\ m^{-2}\\ s^{-1}}$ at $589\\ \\mathrm{nm}$ and $3.5 \\times 10^3\\ \\mathrm{photons\\ m^{-2}\\ s^{-1}}$ at $330\\ \\mathrm{nm}$.\nTake the given wavelengths as vacuum wavelengths.\nGiven:\n- $h = 6.63 \\times 10^{-34}\\ \\mathrm{J\\ s}$\n- $c = 3.00 \\times 10^8\\ \\mathrm{m\\ s^{-1}}$\n- $1\\ \\mathrm{eV} = 1.60 \\times 10^{-19}\\ \\mathrm{J}$\n(a) Calculate the energy of a $589\\ \\mathrm{nm}$ photon in $\\mathrm{J}$ and in $\\mathrm{eV}$. (2 marks)\n(b) Assuming the entire $60\\ \\mathrm{W}$ output of the $589\\ \\mathrm{nm}$ laser is emitted as $589\\ \\mathrm{nm}$ photons, calculate the number of photons emitted by this laser per second. (2 marks)\n(c) Using photon energy calculations, explain why a ground-state sodium atom cannot emit a $330\\ \\mathrm{nm}$ photon after absorbing only one $589\\ \\mathrm{nm}$ or one $569\\ \\mathrm{nm}$ photon, but can do so after absorbing one $589\\ \\mathrm{nm}$ photon and one $569\\ \\mathrm{nm}$ photon in sequence. (3 marks)\n(d) Using the approximate measured photon return rates at the detector, estimate the ratio of the returned light intensity (power per unit area) at $589\\ \\mathrm{nm}$ to that at $330\\ \\mathrm{nm}$. (2 marks)",
+    "question_zh": "在一項自適應光學實驗中（載於預印本），研究人員將兩束連續波激光對準高層大氣鈉原子層的同一位置，以產生多波長激光導星。兩束激光分別在波長 $\\lambda_1 = 589\\ \\mathrm{nm}$ 發射 $60\\ \\mathrm{W}$ 功率，以及在波長 $\\lambda_2 = 569\\ \\mathrm{nm}$ 發射 $40\\ \\mathrm{W}$ 功率。鈉層信標返回 $589\\ \\mathrm{nm}$、$569\\ \\mathrm{nm}$ 和 $330\\ \\mathrm{nm}$ 三種波長的光，探測器測得的約略光子回波率在 $589\\ \\mathrm{nm}$ 為 $2 \\times 10^7\\ \\mathrm{photons\\ m^{-2}\\ s^{-1}}$，在 $330\\ \\mathrm{nm}$ 為 $3.5 \\times 10^3\\ \\mathrm{photons\\ m^{-2}\\ s^{-1}}$。\n將以上波長視為真空波長。\n已知：\n- $h = 6.63 \\times 10^{-34}\\ \\mathrm{J\\ s}$\n- $c = 3.00 \\times 10^8\\ \\mathrm{m\\ s^{-1}}$\n- $1\\ \\mathrm{eV} = 1.60 \\times 10^{-19}\\ \\mathrm{J}$\n(a) 計算一個 $589\\ \\mathrm{nm}$ 光子的能量，分別以 $\\mathrm{J}$ 和 $\\mathrm{eV}$ 表示。（2 分）\n(b) 假設該 $589\\ \\mathrm{nm}$ 激光器輸出的 $60\\ \\mathrm{W}$ 功率全部以 $589\\ \\mathrm{nm}$ 光子形式發出，計算該激光器每秒發出的光子數目。（2 分）\n(c) 透過光子能量計算，解釋為何處於基態的鈉原子只吸收一個 $589\\ \\mathrm{nm}$ 光子或一個 $569\\ \\mathrm{nm}$ 光子後，無法發出一個 $330\\ \\mathrm{nm}$ 光子；但若相繼吸收一個 $589\\ \\mathrm{nm}$ 光子及一個 $569\\ \\mathrm{nm}$ 光子，則可發出 $330\\ \\mathrm{nm}$ 光子。（3 分）\n(d) 利用探測器測得的約略光子回波率，估算 $589\\ \\mathrm{nm}$ 與 $330\\ \\mathrm{nm}$ 回波光強（單位面積功率）之比。（2 分）",
+    "answer_en": "(a)\n- $E_{589} = \\frac{hc}{\\lambda_1} = \\frac{6.63 \\times 10^{-34} \\times 3.00 \\times 10^8}{589 \\times 10^{-9}} \\approx 3.38 \\times 10^{-19}\\ \\mathrm{J}$ (1M)\n- $E_{589} = \\frac{3.377 \\times 10^{-19}}{1.60 \\times 10^{-19}} \\approx 2.11\\ \\mathrm{eV}$ (1A)\n(b)\n- $N = \\frac{P}{E_{589}} = \\frac{60}{3.377 \\times 10^{-19}}$ (1M)\n- $N \\approx 1.78 \\times 10^{20}\\ \\mathrm{s^{-1}}$ (1A)\n(c)\n- $E_{569} = \\frac{hc}{569 \\times 10^{-9}} \\approx 3.50 \\times 10^{-19}\\ \\mathrm{J} \\approx 2.18\\ \\mathrm{eV}$, and $E_{330} = \\frac{hc}{330 \\times 10^{-9}} \\approx 6.03 \\times 10^{-19}\\ \\mathrm{J} \\approx 3.77\\ \\mathrm{eV}$ (1M)\n- By conservation of energy, both $E_{589}$ ($2.11\\ \\mathrm{eV}$) and $E_{569}$ ($2.18\\ \\mathrm{eV}$) are smaller than $E_{330}$ ($3.77\\ \\mathrm{eV}$), so absorbing a single photon of either wavelength cannot excite a ground-state sodium atom to an energy level high enough to emit a $330\\ \\mathrm{nm}$ photon. (1A)\n- Absorbing one $589\\ \\mathrm{nm}$ photon and one $569\\ \\mathrm{nm}$ photon in sequence supplies total energy $E_{589} + E_{569} \\approx 4.30\\ \\mathrm{eV}$ (or $4.29\\ \\mathrm{eV}$ using rounded values), which exceeds $3.77\\ \\mathrm{eV}$; the excited atom can then de-excite via an intermediate energy level (releasing the excess $\\approx 0.53\\ \\mathrm{eV}$) and emit a $330\\ \\mathrm{nm}$ photon. (1A)\n(d)\n- Intensity $I = \\Phi E = \\Phi \\frac{hc}{\\lambda}$, so $\\frac{I_{589}}{I_{330}} = \\frac{2 \\times 10^7 \\times (hc / 589\\ \\mathrm{nm})}{3.5 \\times 10^3 \\times (hc / 330\\ \\mathrm{nm})} = \\frac{2 \\times 10^7}{3.5 \\times 10^3} \\times \\frac{330}{589}$ (1M)\n- $\\frac{I_{589}}{I_{330}} \\approx 3.2 \\times 10^3$ (accept $3200$ or $3.20 \\times 10^3$) (1A)",
+    "answer_zh": "(a)\n- $E_{589} = \\frac{hc}{\\lambda_1} = \\frac{6.63 \\times 10^{-34} \\times 3.00 \\times 10^8}{589 \\times 10^{-9}} \\approx 3.38 \\times 10^{-19}\\ \\mathrm{J}$（1M）\n- $E_{589} = \\frac{3.377 \\times 10^{-19}}{1.60 \\times 10^{-19}} \\approx 2.11\\ \\mathrm{eV}$（1A）\n(b)\n- $N = \\frac{P}{E_{589}} = \\frac{60}{3.377 \\times 10^{-19}}$（1M）\n- $N \\approx 1.78 \\times 10^{20}\\ \\mathrm{s^{-1}}$（1A）\n(c)\n- $E_{569} = \\frac{hc}{569 \\times 10^{-9}} \\approx 3.50 \\times 10^{-19}\\ \\mathrm{J} \\approx 2.18\\ \\mathrm{eV}$，而 $E_{330} = \\frac{hc}{330 \\times 10^{-9}} \\approx 6.03 \\times 10^{-19}\\ \\mathrm{J} \\approx 3.77\\ \\mathrm{eV}$（1M）\n- 根據能量守恆，$E_{589}$（$2.11\\ \\mathrm{eV}$）與 $E_{569}$（$2.18\\ \\mathrm{eV}$）均小於 $E_{330}$（$3.77\\ \\mathrm{eV}$），因此基態鈉原子只吸收其中一個光子，不足以被激發至足夠高的能級去發出 $330\\ \\mathrm{nm}$ 光子。（1A）\n- 相繼吸收一個 $589\\ \\mathrm{nm}$ 光子及一個 $569\\ \\mathrm{nm}$ 光子所獲得的總能量為 $E_{589} + E_{569} \\approx 4.30\\ \\mathrm{eV}$（若以約數相加為 $4.29\\ \\mathrm{eV}$），大於 $3.77\\ \\mathrm{eV}$；受激原子可先躍遷至中間能級（釋出約 $0.53\\ \\mathrm{eV}$ 剩餘能量），再發出一個 $330\\ \\mathrm{nm}$ 光子。（1A）\n(d)\n- 光強 $I = \\Phi E = \\Phi \\frac{hc}{\\lambda}$，故 $\\frac{I_{589}}{I_{330}} = \\frac{2 \\times 10^7 \\times (hc / 589\\ \\mathrm{nm})}{3.5 \\times 10^3 \\times (hc / 330\\ \\mathrm{nm})} = \\frac{2 \\times 10^7}{3.5 \\times 10^3} \\times \\frac{330}{589}$（1M）\n- $\\frac{I_{589}}{I_{330}} \\approx 3.2 \\times 10^3$（接受 $3200$ 或 $3.20 \\times 10^3$）（1A）"
+  }
+}
