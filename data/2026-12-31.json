@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-31",
+  "news": [
+    {
+      "title": "東京農工大學等：部分盛載矽油的試管由 135 mm 高度自由落下並撞擊剛性底板，撞擊後向上噴出幼射流，約 2.3 ms 後射流底部周圍出現環狀液片",
+      "summary": "東京農工大學、埼玉大學同英國帝國理工學院團隊喺《Physical Review Fluids》報告，部分盛載矽油的玻璃試管自由落下並撞擊剛性底板後，液面會出現向上幼射流，以及射流周圍的環狀液片同冠狀結構。Phys.org 喺 2026 年 12 月 30 日報道這項工作。論文寫明：試管內徑 14.2 mm，管內矽油柱高固定為 103 mm，由管底量度的跌落高度定為 135 mm；忽略空氣阻力時，名義撞擊速度 U₀ ≃ √(2gH) = 1.63 m/s。拍攝液面的高速攝影機以每秒 30,000 幅記錄。撞擊後，原本略向下凹的油面中央立即向上噴出幼射流；約 2.3 ms 後，射流底部周圍形成一片向上升起的薄環狀液片。跌落高度較大時，約 3.8 ms 後外側再出現另一片環狀液片，邊緣其後長出冠狀尖刺並甩出液滴。作者認為氣穴泡潰滅產生的壓力波可能促成環狀液片，但時間上吻合並未確立因果關係，並指出這項工作屬探索性、定性研究。",
+      "topic": "力和運動（自由落體、速度）、波動（液面波）",
+      "source_name": "Phys.org",
+      "source_url": "https://phys.org/news/2026-12-anatomy-simple-splash-liquid.html",
+      "source_date": "30/12",
+      "links": [
+        {
+          "label": "arXiv paper",
+          "url": "https://arxiv.org/html/2605.29328v1"
+        }
+      ]
+    },
+    {
+      "title": "日本分子科學研究所：掃描隧道顯微鏡的金針尖靠近鉑表面的一氧化碳分子至 1 nm 以內，針尖附近紅外光強度增強約一百萬倍，連續紅外脈衝把分子推至第三與第四振動能級之間的躍遷",
+      "summary": "日本分子科學研究所 Mochizuki 等研究人員利用掃描隧道顯微鏡的金針尖，把鉑表面上的一氧化碳分子推至較高的振動激發態。美國物理學會《Physics》報道，分子通常對紅外光吸收較弱；團隊把削尖的金針尖移到距離分子 1 nm 以內，再用紅外激光照射針尖。金裏面的自由電子一起振盪，令附近紅外光強度增強約一百萬倍，而且增強涵蓋頗闊的頻率範圍，因此可以針對需要不同頻率的振動躍遷。一束紅外脈衝令一氧化碳分子開始伸縮振動，第二束脈衝把振動響應轉成較高頻率的光。按次序施加紅外脈衝後，團隊到達第三與第四振動態之間的躍遷。驅動這些躍遷的光波長，比分子本身以及針尖增強光的區域大幾個數量級。",
+      "topic": "原子世界（能級、紅外光子）、波動（紅外線）",
+      "source_name": "DexScience",
+      "source_url": "https://dexscience.eu/physics/microscope-tip-drives-carbon-monoxide-into-highly-excited-vibrations/",
+      "source_date": "27/12"
+    },
+    {
+      "title": "自組裝液晶令 OLED 發出圓偏振白光：電驅動器件最高外量子效率 8.7%，不對稱度量值最高 0.21",
+      "summary": "研究人員喺 Wiley-VCH 同行評審期刊報告，用會自行組成螺旋結構的液晶薄膜，製成發出圓偏振白光的有機發光二極管（OLED）。圓偏振即光的電場在波前進時旋轉。兩種互為鏡像的液晶分子既可發光，亦可傳導電荷；經熱處理後，薄膜分子組成螺旋。為得到白光，團隊在薄膜加入微量橙色發光體。在光激發下，這片含橙色發光體的薄膜發出圓偏振白光。電驅動器件的最高外量子效率為 8.7%，即每單位注入電荷所逸出的光的量度；白光的不對稱度量值最高 0.21，描述發光偏向其中一個旋轉方向的程度。作者表示，這些器件在白光圓偏振 OLED 中，達到目前報道過最好的效率與不對稱度組合。",
+      "topic": "波動（偏振）、電和磁（發光器件）",
+      "source_name": "DexScience",
+      "source_url": "https://dexscience.eu/chemistry/self-organizing-liquid-crystals-help-oleds-emit-circularly-polarized/",
+      "source_date": "29/12"
+    },
+    {
+      "title": "彈性聚合物電解質幫助固態鋰金屬電池穩定循環：磷酸鐵鋰電池在 1C 下循環 4100 次後保持多於 90% 容量",
+      "summary": "研究人員喺 Wiley-VCH 同行評審期刊報告一種彈性聚合物電解質，幫助固態鋰金屬電池穩定循環。這種聚合物在循環令它變形後，會立即完全回復原來形狀，使電解質繼續緊貼鋰電極；它亦抑制鋰金屬與電解質中負離子的反應，令電解質與鋰金屬之間形成以氧化鋰為主的界面層。緊密接觸加上界面化學改變，有助鋰離子較均勻地通過界面，並減低該處電阻，鋰的沉積與剝離亦較平整，枝晶生長受到抑制。在電流密度 0.1 mA cm⁻² 下，兩邊都是鋰金屬的對稱電池穩定循環 8700 小時，接近一年。以磷酸鐵鋰（LiFePO₄）為正極的固態電池，在 1C 下循環 4100 次後，仍保持多於 90% 容量。",
+      "topic": "電和磁（電池與電能）、能量和能源的使用",
+      "source_name": "DexScience",
+      "source_url": "https://dexscience.eu/chemistry/elastic-electrolyte-helps-solid-state-lithium-metal-batteries-cycle/",
+      "source_date": "30/12"
+    },
+    {
+      "title": "矮星系與較大星系以 10:1 合併：錢德拉在 0.3–2.0 keV 錄得 31 ± 9 個淨 X 射線光子，薄吸積盤模型推算候選黑洞質量約 800 至 5000 個太陽質量",
+      "summary": "天文學家在《The Astrophysical Journal》報告，一個與較大伴星系以 10:1 質量比合併的矮星系位置上，有一個偏軟 X 射線的亮源，訊號符合黑洞正在吸積周圍物質。團隊合併錢德拉 X 射線天文台對這對星系的超過 100 次檔案觀測，在 0.3–2.0 keV 扣除背景後得到 31 ± 9 個淨光子；2.0–6.0 keV 的計數則與背景一致。由於光子太少，直接擬合 X 射線能譜並不可靠。在團隊的薄吸積盤模型下，訊號對應的黑洞質量約為 8 × 10² 至 5 × 10³ 個太陽質量，屬於恆星級黑洞與超大質量黑洞之間的中間質量範圍。這個質量是模型推算，不是直接測量；若這詮釋成立，不等質量星系合併可能是矮星系中難以探測的黑洞增長的途徑之一。",
+      "topic": "電磁波（X 射線）、力和運動（引力）",
+      "source_name": "DexScience",
+      "source_url": "https://dexscience.eu/space/soft-x-rays-linked-to-a-dwarf-galaxy-hint-at-a-feeding-intermediate/",
+      "source_date": "30/12"
+    }
+  ],
+  "question": {
+    "based_on": 1,
+    "topic": "mechanics",
+    "story": "東京農工大學等：部分盛載矽油的試管由 135 mm 高度自由落下並撞擊剛性底板，撞擊後向上噴出幼射流，約 2.3 ms 後射流底部周圍出現環狀液片",
+    "question_en": "In an experiment reported on 30 December 2026, a glass test tube partly filled with silicone oil was released from rest and fell freely until the bottom of the tube struck a rigid plate. The paper gives the dropping height, measured from the bottom of the tube to the plate, as $H = 135\\ \\mathrm{mm}$. Neglect air resistance.\nGiven:\n- $g = 9.81\\ \\mathrm{m\\ s^{-2}}$\n(a) Show that the speed of the tube just before impact is about $1.63\\ \\mathrm{m\\ s^{-1}}$. (2 marks)\n(b) Calculate the time taken for the tube to fall through this height. (2 marks)\n(c) The air–oil interface was filmed at $30\\,000$ frames per second. Calculate the time interval between successive frames, in $\\mu\\mathrm{s}$. (2 marks)\n(d) A thin annular liquid sheet formed around the base of the upward jet about $2.3\\ \\mathrm{ms}$ after impact. Taking this time as $2.3\\ \\mathrm{ms}$, calculate the number of frame intervals of the interface camera corresponding to it. (2 marks)\n(e) The impact suddenly decelerates the tube. Explain, in terms of a pressure disturbance in the oil, why a jet of oil can be driven upward from the free surface. (2 marks)",
+    "question_zh": "在一項於 2026 年 12 月 30 日報道的實驗中，一支部分盛載矽油的玻璃試管由靜止釋放，自由落下，直至管底撞擊一塊剛性平板。論文給出的跌落高度，由管底量度至平板，為 $H = 135\\ \\mathrm{mm}$。忽略空氣阻力。\n已知：\n- $g = 9.81\\ \\mathrm{m\\ s^{-2}}$\n(a) 證明試管在撞擊前瞬間的速率約為 $1.63\\ \\mathrm{m\\ s^{-1}}$。（2 分）\n(b) 計算試管落下這段高度所需的時間。（2 分）\n(c) 空氣與油的界面以每秒 $30\\,000$ 幅拍攝。計算相鄰兩幅之間的時間間隔，以 $\\mu\\mathrm{s}$ 表示。（2 分）\n(d) 撞擊後約 $2.3\\ \\mathrm{ms}$，向上射流的底部周圍形成一片薄環狀液片。把這段時間取為 $2.3\\ \\mathrm{ms}$，計算它所對應的界面攝影機幅間隔數目。（2 分）\n(e) 撞擊令試管突然減速。以油中的壓力擾動，解釋為何自由液面可以向上噴出油的射流。（2 分）",
+    "answer_en": "(a)\n- $v^2 = u^2 + 2as = 0 + 2gH = 2 \\times 9.81 \\times 0.135$ (1M)\n- $v = \\sqrt{2.6487} \\approx 1.63\\ \\mathrm{m\\ s^{-1}}$ (1A)\n(b)\n- $s = ut + \\frac{1}{2}at^2$ gives $0.135 = \\frac{1}{2} \\times 9.81 \\times t^2$, or $t = \\frac{v}{g}$ (1M)\n- $t = \\sqrt{\\frac{2 \\times 0.135}{9.81}} \\approx 0.166\\ \\mathrm{s}$ (1A)\n(c)\n- Time interval $= \\frac{1}{30\\,000}\\ \\mathrm{s}$ (1M)\n- $= 3.33 \\times 10^{-5}\\ \\mathrm{s} = 33.3\\ \\mu\\mathrm{s}$ (1A)\n(d)\n- Number of frame intervals $= \\frac{2.3 \\times 10^{-3}}{1/30\\,000} = 2.3 \\times 10^{-3} \\times 30\\,000$ (1M)\n- $= 69$ (1A)\n(e)\n- The sudden deceleration of the tube produces a pressure disturbance (pressure wave) in the oil column. (1)\n- When this pressure disturbance reaches the free surface, it drives oil upward and forms the jet. (1)",
+    "answer_zh": "(a)\n- $v^2 = u^2 + 2as = 0 + 2gH = 2 \\times 9.81 \\times 0.135$（1M）\n- $v = \\sqrt{2.6487} \\approx 1.63\\ \\mathrm{m\\ s^{-1}}$（1A）\n(b)\n- 由 $s = ut + \\frac{1}{2}at^2$ 得 $0.135 = \\frac{1}{2} \\times 9.81 \\times t^2$，或 $t = \\frac{v}{g}$（1M）\n- $t = \\sqrt{\\frac{2 \\times 0.135}{9.81}} \\approx 0.166\\ \\mathrm{s}$（1A）\n(c)\n- 時間間隔 $= \\frac{1}{30\\,000}\\ \\mathrm{s}$（1M）\n- $= 3.33 \\times 10^{-5}\\ \\mathrm{s} = 33.3\\ \\mu\\mathrm{s}$（1A）\n(d)\n- 幅間隔數目 $= \\frac{2.3 \\times 10^{-3}}{1/30\\,000} = 2.3 \\times 10^{-3} \\times 30\\,000$（1M）\n- $= 69$（1A）\n(e)\n- 試管突然減速，在油柱中產生壓力擾動（壓力波）。（1）\n- 這壓力擾動傳到自由液面時，把油向上推動，形成射流。（1）"
+  }
+}
