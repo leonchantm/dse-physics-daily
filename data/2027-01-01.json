@@ -1,0 +1,64 @@
+{
+  "date": "2027-01-01",
+  "news": [
+    {
+      "title": "同一激光源驅動激光雷達同太赫茲雷達：同步掃描物件表面同內部，太赫茲測距精密度 1.78 mm，激光雷達測距精密度 6.25 mm",
+      "summary": "DexScience 喺 2026 年 12 月 31 日報道，研究人員喺《Nature Communications》發表一套整合感測系統：激光雷達用反射激光量度物件表面，太赫茲雷達則探測內部。兩個通道共用同一個光學源，因此可以同步收集數據，把外輪廓同內部特徵對應起來。太赫茲波位於電磁波譜上微波與紅外線之間，可以穿過部分會阻擋可見光同紅外光的物料；紙板、泡沫同部分塑膠對這些波可以是部分透明的。報道指太赫茲雷達的測距精密度為 1.78 mm，激光雷達為 6.25 mm。測距精密度描述重複距離測量彼此有幾一致，並不是準確度。另一篇轉述指出，泵浦光學梳的自注入鎖定激光波長為 1547.1 nm，太赫茲波可在 120 至 300 GHz 之間調諧；在一次激光雷達測試中，紙板目標放在距離儀器 46.0 cm 處。",
+      "topic": "波動（電磁波譜、反射）、光的反射",
+      "source_name": "DexScience",
+      "source_url": "https://dexscience.eu/physics/integrated-lidar-and-terahertz-radar-scan-surfaces-and-interiors/",
+      "source_date": "31/12",
+      "links": [
+        {
+          "label": "Nature Communications",
+          "url": "https://www.nature.com/articles/s41467-026-81359-x"
+        },
+        {
+          "label": "Bioscience report",
+          "url": "https://www.bioscience.com.pk/en/subject/physics/scientists-paired-laser-mapping-with-120-to-300-gigahertz-radar-yet-key-chip-hurdles-remain"
+        }
+      ]
+    },
+    {
+      "title": "重新設計的鋅電極表面，幫助水系鋅碘電池做到安培小時級：改良電極穩定循環超過 4000 小時，鋅碘電池超過 9000 次循環",
+      "summary": "研究人員在 Wiley-VCH 同行評審期刊報告，重新設計鋅電極表面，並用它製成安培小時級容量的水系鋅碘軟包電池。塗層由帶酰胺基的聚苯乙烯微球組成，微球之間的空隙形成有序通道，並在固定間隔收窄。這種受文丘里管收窄啟發的形狀，幫助鋅離子較快而均勻地通過塗層，令沉積較均勻，從而針對枝晶這種分枝狀鋅沉積。酰胺基亦改變電極附近水分子之間的氫鍵，抑制涉及水的副反應，並與可腐蝕鋅的多碘離子相互作用。改良鋅電極穩定循環超過 4000 小時，用它製成的鋅碘電池運行超過 9000 次循環。",
+      "topic": "電和磁（電池與電能）、能量和能源的使用",
+      "source_name": "DexScience",
+      "source_url": "https://dexscience.eu/chemistry/a-redesigned-zinc-surface-helps-water-based-zinc-iodine-batteries-reach/",
+      "source_date": "31/12"
+    },
+    {
+      "title": "羅曼太空望遠鏡影像揭示銀河核球行星狀星雲的精細結構：圖集涵蓋該中心銀場內全部 76 個已知行星狀星雲，並找出 24 個新的中心星候選體",
+      "summary": "研究人員利用南希·格雷斯·羅曼太空望遠鏡的公開近紅外影像，為其中心銀場內全部 76 個已確認行星狀星雲建立圖集。行星狀星雲是垂死恆星拋出的發光氣體殼。在銀河核球內側，這些殼可以顯得細小，前景塵埃和擁擠星場令可見光巡天難以辨認輪廓和中心星；近紅外光則能穿透塵埃。影像顯示一些先前被分類為緻密或星狀的星雲具有精細結構，包括向相反方向延伸的外流。團隊找出 24 個新的中心星候選體，這些仍是候選辨認，並非已確認的中心星。這項工作以 arXiv 預印本發表，尚未經過同行評審。",
+      "topic": "波動（紅外線、電磁波譜）、原子世界",
+      "source_name": "DexScience",
+      "source_url": "https://dexscience.eu/space/roman-images-reveal-fine-structure-in-the-galactic-bulges-planetary/",
+      "source_date": "30/12"
+    },
+    {
+      "title": "八個大質量年輕恆星天體的一氧化碳測量顯示氧-16 相對氧-17 和氧-18 過量：氣體溫度與運動指向電離氫區周圍的延伸氣殼",
+      "summary": "天文學家用 IRTF-iSHELL 觀測八個大質量年輕恆星天體方向的一氧化碳，發現樣本中氧-16 相對氧-17 和氧-18 過量。他們以氣體對近紅外光的吸收，區分帶有不同氧同位素的一氧化碳。氧-16、氧-17 和氧-18 的比例，偏離了若位移只取決於質量差異時預期的模式。研究人員把這模式歸因於一氧化碳的自屏蔽：較豐富的分子吸收那些會把它們分解的波長，保護更深處的同類分子，較稀有的一氧化碳則較暴露於這些光。氣體溫度與運動顯示，吸收物質位於電離氫區周圍的延伸氣殼。在 Mon R2 的 IRS3 雙星中，兩個成員的氧同位素比相差兩倍。這項工作是尚未同行評審的預印本。",
+      "topic": "放射現象和核能（同位素）、波動（紅外線）",
+      "source_name": "DexScience",
+      "source_url": "https://dexscience.eu/space/survey-of-eight-massive-young-stellar-objects-finds-an-oxygen-16-excess/",
+      "source_date": "30/12"
+    },
+    {
+      "title": "TOI-2285 兩顆行星的新觀測只給出質量上限：軌道週期分別為 13.64 日和 9.67 日，半徑分別為 1.7 和 1.5 個地球半徑",
+      "summary": "M. Perger 等利用 M 型矮星 TOI-2285 的新觀測，為它兩顆已知行星的質量設定上限，以研究超級地球與迷你海王星之間的大小分界。觀測歷時約 600 日，包括 CARMENES 光譜儀的光譜，以及 Telescopi Joan Oró 的亮度測量。團隊把新觀測與檔案數據結合，尋找恆星朝向或遠離地球的運動變化；行星引力可以造成這種變化。結果在這些運動測量中，兩顆行星都沒有統計上顯著的訊號，因此只能為各自質量設定上限，而不是測得質量。TOI-2285 b 的軌道週期為 13.64 日，TOI-2285 c 為 9.67 日；半徑分別為 1.7 和 1.5 個地球半徑。研究以預印本發布，尚未經過同行評審。",
+      "topic": "波動（多普勒效應）、力和運動（引力）",
+      "source_name": "DexScience",
+      "source_url": "https://dexscience.eu/space/new-observations-set-mass-limits-for-two-planets-orbiting-toi-2285/",
+      "source_date": "30/12"
+    }
+  ],
+  "question": {
+    "based_on": 1,
+    "topic": "waves",
+    "story": "同一激光源驅動激光雷達同太赫茲雷達：同步掃描物件表面同內部，太赫茲測距精密度 1.78 mm，激光雷達測距精密度 6.25 mm",
+    "question_en": "In a study reported on 31 December 2026, researchers built an integrated sensing system in which lidar maps a target's surface while terahertz radar probes its interior. The two channels share one optical source. The self-injection-locked laser that pumps the optical comb has a measured wavelength of 1547.1 nm. By adjusting the laser temperatures, the team tuned the terahertz waves across 120 to 300 GHz.\nTake the speed of electromagnetic waves in air to be $3.00 \\times 10^{8}\\ \\mathrm{m\\ s^{-1}}$.\n(a) Calculate the frequency of this 1547.1 nm laser light. (2 marks)\n(b) Calculate the wavelength, in mm, of terahertz waves of frequency 120 GHz, and of terahertz waves of frequency 300 GHz. (3 marks)\n(c) In one lidar test, a paperboard target was placed 46.0 cm from the instrument. Calculate the time taken for the laser light to travel from the instrument to the paperboard and back. (2 marks)\n(d) The reported ranging precision was 1.78 mm for the terahertz radar and 6.25 mm for the lidar. Explain what a smaller ranging precision indicates about repeated distance measurements, and state which of these two channels was more precise. (2 marks)\n(e) In cargo tests, a metal wrench and a utility knife were placed separately behind paperboard sheets. Explain why the terahertz radar can detect a metal object behind the paperboard, whereas the lidar mainly records the paperboard surface. (2 marks)",
+    "question_zh": "在一項於 2026 年 12 月 31 日報道的研究中，研究人員建造了一套整合感測系統：激光雷達描繪目標表面，太赫茲雷達則探測其內部。兩個通道共用同一個光學源。泵浦光學梳的自注入鎖定激光，測得的波長為 1547.1 nm。團隊調節激光溫度，把太赫茲波在 120 至 300 GHz 之間調諧。\n取電磁波在空氣中的速率為 $3.00 \\times 10^{8}\\ \\mathrm{m\\ s^{-1}}$。\n(a) 計算這束 1547.1 nm 激光的頻率。（2 分）\n(b) 分別計算頻率為 120 GHz 及 300 GHz 的太赫茲波的波長，以 mm 表示。（3 分）\n(c) 在一次激光雷達測試中，紙板目標放在距離儀器 46.0 cm 處。計算激光由儀器傳到紙板再返回所需的時間。（2 分）\n(d) 報道的測距精密度，太赫茲雷達為 1.78 mm，激光雷達為 6.25 mm。解釋較小的測距精密度對重複距離測量表示甚麼，並指出這兩個通道中哪一個較精密。（2 分）\n(e) 在貨物測試中，金屬扳手和工具刀分別放在紙板後面。解釋為何太赫茲雷達可以偵測紙板後面的金屬物件，而激光雷達主要記錄紙板表面。（2 分）",
+    "answer_en": "(a)\n- $f = \\frac{c}{\\lambda} = \\frac{3.00 \\times 10^{8}}{1547.1 \\times 10^{-9}}$ (1M)\n- $f = 1.94 \\times 10^{14}\\ \\mathrm{Hz}$ (1A)\n(b)\n- $\\lambda = \\frac{c}{f}$ (1M)\n- For 120 GHz, $\\lambda = \\frac{3.00 \\times 10^{8}}{120 \\times 10^{9}} = 2.50 \\times 10^{-3}\\ \\mathrm{m} = 2.50\\ \\mathrm{mm}$ (1A)\n- For 300 GHz, $\\lambda = \\frac{3.00 \\times 10^{8}}{300 \\times 10^{9}} = 1.00 \\times 10^{-3}\\ \\mathrm{m} = 1.00\\ \\mathrm{mm}$ (1A)\n(c)\n- Distance travelled $= 2 \\times 0.460\\ \\mathrm{m}$ (1M)\n- $t = \\frac{2 \\times 0.460}{3.00 \\times 10^{8}} = 3.07 \\times 10^{-9}\\ \\mathrm{s}$ (1A)\n(d)\n- A smaller ranging precision means that repeated distance measurements are more consistent with one another. (1)\n- The terahertz radar was more precise, because 1.78 mm is smaller than 6.25 mm. (1)\n(e)\n- Paperboard can be partially transparent to terahertz waves, so the waves can pass through it and reflect from the metal object behind it. (1)\n- The near-infrared light used by lidar is reflected by the paperboard surface, so lidar mainly records the exterior. (1)",
+    "answer_zh": "(a)\n- $f = \\frac{c}{\\lambda} = \\frac{3.00 \\times 10^{8}}{1547.1 \\times 10^{-9}}$（1M）\n- $f = 1.94 \\times 10^{14}\\ \\mathrm{Hz}$（1A）\n(b)\n- $\\lambda = \\frac{c}{f}$（1M）\n- 120 GHz：$\\lambda = \\frac{3.00 \\times 10^{8}}{120 \\times 10^{9}} = 2.50 \\times 10^{-3}\\ \\mathrm{m} = 2.50\\ \\mathrm{mm}$（1A）\n- 300 GHz：$\\lambda = \\frac{3.00 \\times 10^{8}}{300 \\times 10^{9}} = 1.00 \\times 10^{-3}\\ \\mathrm{m} = 1.00\\ \\mathrm{mm}$（1A）\n(c)\n- 經過的距離 $= 2 \\times 0.460\\ \\mathrm{m}$（1M）\n- $t = \\frac{2 \\times 0.460}{3.00 \\times 10^{8}} = 3.07 \\times 10^{-9}\\ \\mathrm{s}$（1A）\n(d)\n- 較小的測距精密度表示重複的距離測量彼此較為一致。（1）\n- 太赫茲雷達較精密，因為 1.78 mm 小於 6.25 mm。（1）\n(e)\n- 紙板對太赫茲波可以是部分透明的，因此這些波可以穿過紙板，再由後面的金屬物件反射。（1）\n- 激光雷達所用的近紅外光被紙板表面反射，所以激光雷達主要記錄外部。（1）"
+  }
+}
