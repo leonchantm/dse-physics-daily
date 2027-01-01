@@ -1,0 +1,78 @@
+{
+  "date": "2027-01-02",
+  "news": [
+    {
+      "title": "浸滿水凝膠的海綿保護雞蛋：約 13 m 跌落中 6 隻有 5 隻保持完整，落錘測試峰值力由普通海綿約 13 kN 降至 3 kN",
+      "summary": "Phys.org 喺 2026 年 12 月 31 日報道，中國一個研究團隊喺《Advanced Functional Materials》發表一種受力急劇加載時會變硬的水凝膠。凝膠浸入普通海綿並用膠膜密封後，1.0 cm 厚的內襯（不足半英寸）放在小盒內保護雞蛋。由約 13 m 高、即約四層樓的位置跌落時，6 次跌落中有 5 次蛋殼同蛋黃保持完整；同一高度下，所有比較材料的雞蛋都在第一次撞擊時破裂。落錘測試中，凝膠海綿複合材料把峰值力由普通海綿的約 13 kN 降至 3 kN，而且幾乎沒有回彈。由 2 m 跌落時，落在聚苯乙烯泡沫和發泡聚乙烯上的雞蛋第一次撞擊沒有破裂，但彈起再跌下後破裂。密封樣本六個月後仍保持約 97% 的減衝擊表現，但微生物生長仍是限制。",
+      "topic": "力和運動（自由落體、撞擊）、能量",
+      "source_name": "Phys.org",
+      "source_url": "https://phys.org/news/2026-12-eggs-survive-story-inch-gel.html",
+      "source_date": "31/12",
+      "links": [
+        {
+          "label": "Advanced Functional Materials",
+          "url": "https://doi.org/10.1002/adfm.80485"
+        }
+      ]
+    },
+    {
+      "title": "DEAP-3600 找到太陽電子中微子被氬-40 吸收的首次證據：六個候選事件，預期背景事件少於一個",
+      "summary": "Phys.org 喺 2026 年 12 月 31 日報道，DEAP 合作組分析 DEAP-3600 探測器在 2016 至 2020 年間收集、超過 800 日的液氬數據，找到六個太陽電子中微子被氬-40 吸收的候選事件。團隊在沉積能量 10.5 至 13.0 MeV 的範圍內尋找訊號，預期背景事件少於一個。這是首次找到太陽中微子被氬吸收的證據。這個能量範圍對應入射中微子能量 12.0 至 14.5 MeV；在此範圍內，估計的能量平均相互作用截面是參考理論預測的 2.4 倍，但測量的不確定度很大，仍須進一步研究確認。",
+      "topic": "放射現象（中微子）、原子世界",
+      "source_name": "Phys.org",
+      "source_url": "https://phys.org/news/2026-12-evidence-solar-neutrino-absorption-argon.html",
+      "source_date": "31/12"
+    },
+    {
+      "title": "彈性分子晶體受壓後發光向較短波長移動：放大自發輻射峰值由常壓 630 nm 移至 2.2 GPa 的 598 nm",
+      "summary": "DexScience 喺 2027 年 1 月 1 日報道，一種稱為 DBHAT 的彈性單苯分子晶體，在受壓至 15.3 GPa 時，發光可逆地向較短波長移動，同時仍能放大光。放大自發輻射的峰值由常壓下的 630 nm，穩定移至 2.2 GPa 下的 598 nm；卸去壓力後，峰值回到原來的波長。這種藍移並不常見，因為壓力通常令有機晶體的發光向較長波長移動並減弱。研究人員把向較短波長的移動，聯繫到分子輕微扭轉，以及分子之間弱接觸的改變。這些變化在沒有結構相變的情況下出現。研究發表於 Wiley-VCH 的同行評審期刊。",
+      "topic": "波動（光的波長、光譜）",
+      "source_name": "DexScience",
+      "source_url": "https://dexscience.eu/chemistry/pressure-shifts-light-from-an-elastic-molecular-crystal-to-shorter",
+      "source_date": "1/1",
+      "links": [
+        {
+          "label": "Angewandte Chemie",
+          "url": "https://doi.org/10.1002/anie-26-23828"
+        }
+      ]
+    },
+    {
+      "title": "重複快速電波暴指向大質量恆星風中的毫秒團塊：較早觀測的團塊穿越特徵時間為 10 至 10³ s",
+      "summary": "DexScience 喺 2027 年 1 月 1 日報道一篇 arXiv 預印本：重複快速電波暴，即短暫的無線電波閃光，被解釋為指向大質量恆星風中毫秒時標的團塊。研究人員根據電波暴旋轉量在毫秒時標上的變化作出這個推斷；旋轉量追蹤無線電波經過磁化氣體時偏振轉動的程度。較早的光譜和 X 射線觀測，把團塊穿越的特徵時間定在 10 至 10³ s。恆星風不穩定性的模擬，重現了數小時至數日內旋轉量的不規則起伏，但產生的結構太大，解釋不了最快的變化。這項工作尚未經過同行評審。",
+      "topic": "波動（無線電波、偏振）",
+      "source_name": "DexScience",
+      "source_url": "https://dexscience.eu/space/repeating-radio-bursts-point-to-millisecond-clumps-in-massive-stars",
+      "source_date": "1/1",
+      "links": [
+        {
+          "label": "arXiv preprint",
+          "url": "https://arxiv.org/abs/2612.49189"
+        }
+      ]
+    },
+    {
+      "title": "磁星爆發的 X 射線譜符合兩個發射區：最佳擬合模型指向一個較小較熱的區域和一個較大較暖的區域",
+      "summary": "DexScience 喺 2027 年 1 月 1 日報道，天文學家用 IXPE 和愛因斯坦探針分析磁星 EP J223759.5+531421 爆發期間的 X 射線。磁星是磁場極強的中子星。愛因斯坦探針最初把這個天體記錄為一個短暫 X 射線源；跟進觀測錄得短爆發，並幫助確立 6 s 的自轉週期。其後監測給出表面磁場的估計，支持把它辨認為磁星。團隊把時間重疊的 IXPE 和愛因斯坦探針觀測合起來分析。在他們測試的模型中，用兩個溫度的熱輻射表示 X 射線的雙黑體模型擬合最佳，指向溫度和發射半徑不同的兩個區域；發射半徑是推算的大小。另一個把熱輻射與強度按冪律變化的 X 射線成分結合的模型，也在團隊的統計準則內擬合數據。這是模型擬合結果，不是直接拍到兩個發射區。研究發表於《The Astrophysical Journal Letters》。",
+      "topic": "電磁波（X 射線）、電和磁（磁場）",
+      "source_name": "DexScience",
+      "source_url": "https://dexscience.eu/space/x-rays-point-to-two-emitting-regions-in-a-magnetar-outburst",
+      "source_date": "1/1",
+      "links": [
+        {
+          "label": "The Astrophysical Journal Letters",
+          "url": "https://doi.org/10.3847/2041-8213/aeb4aa"
+        }
+      ]
+    }
+  ],
+  "question": {
+    "based_on": 1,
+    "topic": "mechanics",
+    "story": "浸滿水凝膠的海綿保護雞蛋：約 13 m 跌落中 6 隻有 5 隻保持完整，落錘測試峰值力由普通海綿約 13 kN 降至 3 kN",
+    "question_en": "On 31 December 2026, researchers reported a hydrogel that stiffens under rapid loading. Soaked into a sponge and sealed in plastic film, a lining of thickness 1.0 cm was placed in a small box containing an egg. In drops from a four-story building, about 13 m high, the eggshells and yolks stayed intact in 5 of 6 drops. Take the drop height as 13 m. The box is released from rest and falls freely. Neglect air resistance.\nGiven:\n- $g = 9.81\\ \\mathrm{m\\ s^{-2}}$\n(a) Show that the speed of the box just before the box strikes the ground is about $16.0\\ \\mathrm{m\\ s^{-1}}$. (2 marks)\n(b) Calculate the time taken for the box to fall through this height. (2 marks)\n(c) Model the cushioning as follows. Assume that the egg falls with the box, so that just before impact it has the same speed as the box, and that the egg is then brought to rest relative to the ground while the lining is compressed by its full thickness of 1.0 cm. Assume also that the deceleration of the egg is constant. Take the speed just before impact to be $16.0\\ \\mathrm{m\\ s^{-1}}$. Calculate the magnitude of this average deceleration. (3 marks)\n(d) In a drop-hammer test, the peak force was about 13 kN for a plain sponge and about 3 kN for the gel-sponge composite. Calculate the ratio of the peak force with the plain sponge to the peak force with the composite. Explain why a smaller peak force can help protect an egg. (3 marks)\n(e) In drops from 2 m, eggs that landed on polystyrene foam and on expanded polyethylene did not break on the first impact, but broke after bouncing and falling again. The gel-sponge composite showed almost no rebound. Explain why almost no rebound can help protect an egg. (2 marks)",
+    "question_zh": "在 2026 年 12 月 31 日的報道中，研究人員發表一種受力急劇加載時會變硬的水凝膠。凝膠浸入海綿並用膠膜密封後，一塊厚度為 1.0 cm 的內襯放在盛載雞蛋的小盒內。由約 13 m 高、即約四層樓的位置跌落時，6 次跌落中有 5 次蛋殼和蛋黃保持完整。把跌落高度取為 13 m。小盒由靜止釋放並自由落下。忽略空氣阻力。\n已知：\n- $g = 9.81\\ \\mathrm{m\\ s^{-2}}$\n(a) 證明小盒在撞擊地面前瞬間的速率約為 $16.0\\ \\mathrm{m\\ s^{-1}}$。（2 分）\n(b) 計算小盒落下這段高度所需的時間。（2 分）\n(c) 把緩衝過程模型化如下。假設雞蛋與小盒一起落下，因此在撞擊前瞬間雞蛋的速率與小盒相同，其後雞蛋在內襯被壓縮其全部厚度 1.0 cm 的過程中，相對地面停下來。並假設雞蛋的減速度恆定。把撞擊前瞬間的速率取為 $16.0\\ \\mathrm{m\\ s^{-1}}$。計算這個平均減速度的大小。（3 分）\n(d) 在一次落錘測試中，普通海綿的峰值力約為 13 kN，凝膠海綿複合材料的峰值力約為 3 kN。計算普通海綿的峰值力與複合材料的峰值力之比。解釋為何較小的峰值力可以幫助保護雞蛋。（3 分）\n(e) 由 2 m 跌落時，落在聚苯乙烯泡沫和發泡聚乙烯上的雞蛋在第一次撞擊時沒有破裂，但在彈起再跌下後破裂。凝膠海綿複合材料幾乎沒有回彈。解釋為何幾乎沒有回彈可以幫助保護雞蛋。（2 分）",
+    "answer_en": "(a)\n- $v^{2} = u^{2} + 2as = 0 + 2 \\times 9.81 \\times 13$ (1M)\n- $v = \\sqrt{2 \\times 9.81 \\times 13} = 16.0\\ \\mathrm{m\\ s^{-1}}$ (1A)\n(b)\n- $v = u + at$, so $t = \\frac{v}{g}$ (1M)\n- $t = \\frac{16.0}{9.81} = 1.63\\ \\mathrm{s}$ (accept $1.63\\ \\mathrm{s}$ from $t = \\sqrt{\\frac{2 \\times 13}{9.81}}$) (1A)\n(c)\n- $v^{2} = u^{2} + 2as$, with final speed $0$, initial speed $16.0\\ \\mathrm{m\\ s^{-1}}$ and stopping distance $0.010\\ \\mathrm{m}$ (1M)\n- $0 = 16.0^{2} + 2a(0.010)$, so $a = -\\frac{16.0^{2}}{2 \\times 0.010}$ (1M)\n- Magnitude of the average deceleration $= 1.28 \\times 10^{4}\\ \\mathrm{m\\ s^{-2}}$ (1A)\n(d)\n- Ratio $= \\frac{13}{3}$ (1M)\n- Ratio $= 4.33$ (1A)\n- A smaller peak force means the greatest force on the egg during the impact is smaller, so the eggshell is less likely to crack. (1)\n(e)\n- After bouncing, an egg falls again and can break on a later impact. (1)\n- Almost no rebound means the egg is less likely to undergo a second impact, so it is less likely to break after the first landing. (1)",
+    "answer_zh": "(a)\n- $v^{2} = u^{2} + 2as = 0 + 2 \\times 9.81 \\times 13$ （1M）\n- $v = \\sqrt{2 \\times 9.81 \\times 13} = 16.0\\ \\mathrm{m\\ s^{-1}}$ （1A）\n(b)\n- $v = u + at$，所以 $t = \\frac{v}{g}$ （1M）\n- $t = \\frac{16.0}{9.81} = 1.63\\ \\mathrm{s}$（若用 $t = \\sqrt{\\frac{2 \\times 13}{9.81}}$ 亦接受 $1.63\\ \\mathrm{s}$）（1A）\n(c)\n- $v^{2} = u^{2} + 2as$，末速率為 $0$，初速率為 $16.0\\ \\mathrm{m\\ s^{-1}}$，停下的距離為 $0.010\\ \\mathrm{m}$ （1M）\n- $0 = 16.0^{2} + 2a(0.010)$，所以 $a = -\\frac{16.0^{2}}{2 \\times 0.010}$ （1M）\n- 平均減速度的大小 $= 1.28 \\times 10^{4}\\ \\mathrm{m\\ s^{-2}}$ （1A）\n(d)\n- 比值 $= \\frac{13}{3}$ （1M）\n- 比值 $= 4.33$ （1A）\n- 較小的峰值力表示撞擊期間作用在雞蛋上的最大力較小，因此蛋殼較不容易破裂。（1）\n(e)\n- 雞蛋彈起後會再跌下，並可能在其後的撞擊中破裂。（1）\n- 幾乎沒有回彈，表示雞蛋較不容易再受到第二次撞擊，因此在第一次着陸後較不容易破裂。（1）"
+  }
+}
